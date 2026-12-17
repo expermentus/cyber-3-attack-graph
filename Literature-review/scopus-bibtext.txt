@@ -1,0 +1,830 @@
+@CONFERENCE{Qin2025564,
+	author = {Qin, Zhendong and Liu, Rui and Luo, Rui},
+	title = {Penetration-Testing Path Planning Using a Graph-Attention-Network-Enhanced Ant Colony Optimization},
+	year = {2025},
+	journal = {2025 International Conference on Signal Processing, Computer Networks and Communications, SPCNC 2025},
+	pages = {564 - 568},
+	doi = {10.1109/SPCNC68200.2025.11406292},
+	url = {https://www.scopus.com/pages/publications/105035828241?origin=resultslist},
+	author_keywords = {Ant Colony Optimization; Graph Attention Network; Network Security; Path Planning; Penetration Testing},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Mishra2022345,
+	author = {Mishra, Shailendra and Alotaibi, Waleed Bander and Alshehri, Mohammed and Saxena, Sharad},
+	title = {Cyber-attacks visualisation and prediction in complex multi-stage network},
+	year = {2022},
+	journal = {International Journal of Computer Applications in Technology},
+	volume = {68},
+	number = {4},
+	pages = {345 - 356},
+	doi = {10.1504/ijcat.2022.125180},
+	url = {https://www.scopus.com/pages/publications/85138054708?origin=resultslist},
+	author_keywords = {adjacency matrix; attack graph; clustering technique; cyber defence; network vulnerability},
+	publisher = {Inderscience Publishers},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Cai2025,
+	author = {Cai, Hui and Xiong, Qiang and Lian, Shuai},
+	title = {Research on network security vulnerability risk contagion in software supply chain based on system dynamics},
+	year = {2025},
+	journal = {PLOS ONE},
+	volume = {20},
+	number = {11 November},
+	pages = {},
+	doi = {10.1371/journal.pone.0335128},
+	url = {https://www.scopus.com/pages/publications/105022635445?origin=resultslist},
+	publisher = {Public Library of Science},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access; Green Open Access}
+}
+
+@CONFERENCE{Dinesh20261592,
+	author = {Dinesh, K. and Prakash Royal, B. and Manikandan, R. and Sri, R. Sai Kavya and Keerthana, C. Sai},
+	title = {Intelligent Multi-Layer Penetration Testing System using Hybrid AI Models},
+	year = {2026},
+	journal = {Proceedings of the International Conference on Smart Electronic Devices and Intelligent Systems, ICSEDIS 2026},
+	pages = {1592 - 1598},
+	doi = {10.1109/ICSEDIS68157.2026.11518386},
+	url = {https://www.scopus.com/pages/publications/105041835177?origin=resultslist},
+	author_keywords = {attack path planning; Autonomous penetration testing; hybrid AI; reinforcement learning; security validation; vulnerability prioritization},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Su2026,
+	author = {Su, Haohui and Zhang, Xuan and Li, Lincheng and Zheng, Lvjun},
+	title = {Correlation Analysis of APT Attack Organizations Based on Knowledge Graphs},
+	year = {2026},
+	journal = {Electronics (Switzerland)},
+	volume = {15},
+	number = {1},
+	pages = {},
+	doi = {10.3390/electronics15010087},
+	url = {https://www.scopus.com/pages/publications/105027932098?origin=resultslist},
+	author_keywords = {APT groups; graph embedding; industry defense; knowledge graph; relation extraction; threat intelligence analysis},
+	publisher = {Multidisciplinary Digital Publishing Institute (MDPI)},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access}
+}
+
+@ARTICLE{Zhang20261217,
+	author = {Zhang, Lei and Shen, Quanjiang},
+	title = {Research on Network Attack Path Modeling and Risk Quantitative Assessment Algorithm for Electric Power UAV Inspection System},
+	year = {2026},
+	journal = {IET Conference Proceedings},
+	volume = {2025},
+	number = {47},
+	pages = {1217 - 1222},
+	doi = {10.1049/icp.2026.0391},
+	url = {https://www.scopus.com/pages/publications/105040515445?origin=resultslist},
+	author_keywords = {AHP FUZZY COMPREHENSIVE EVALUATION; ELECTRIC POWER; NETWORK ATTACK PATH; RISK QUANTITATIVE ASSESSMENT; UAV INSPECTION SYSTEM},
+	publisher = {Institution of Engineering and Technology},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Mishra2023268,
+	author = {Mishra, Shailendra},
+	title = {Cyber defence using attack graphs prediction and visualisation},
+	year = {2023},
+	journal = {International Journal of Communication Networks and Distributed Systems},
+	volume = {29},
+	number = {3},
+	pages = {268 - 289},
+	doi = {10.1504/IJCNDS.2023.130566},
+	url = {https://www.scopus.com/pages/publications/85162756431?origin=resultslist},
+	author_keywords = {adjacency matrix; attack graph; cyber defence; IDS network security; intrusion detection system; machine learning},
+	publisher = {Inderscience Publishers},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Xie2027451,
+	author = {Xie, Jing and Fang, Junhao and Zhang, Weijuan and Jia, Xiaoqi and Chen, Haiming and Su, Yi and Nie, Dongsheng and Huang, Qingjia},
+	title = {Detecting Container Escape Attacks via Graph Neural Networks on System Call Graphs},
+	year = {2027},
+	journal = {Lecture Notes of the Institute for Computer Sciences, Social-Informatics and Telecommunications Engineering, LNICST},
+	volume = {685 LNICST},
+	pages = {451 - 468},
+	doi = {10.1007/978-3-032-22542-9_27},
+	url = {https://www.scopus.com/pages/publications/105046860300?origin=resultslist},
+	author_keywords = {Container escape detection; Graph neural networks; Kernel vulnerabilities; System call graphs},
+	publisher = {Springer Science and Business Media Deutschland GmbH},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Shukla202619,
+	author = {Shukla, Sandeep Girijashankar and Bhatnagar, Monika},
+	title = {CONTEXT-AWARE, GRAPH-CENTRIC AND ROBUSTNESS-GOVERNED INTRUSION DETECTION FRAMEWORK FOR VEHICULAR NETWORKS},
+	year = {2026},
+	journal = {International Journal of Computer Networks and Communications},
+	volume = {18},
+	number = {5},
+	pages = {19 - 36},
+	doi = {10.5121/ijcnc.2026.18502},
+	url = {https://www.scopus.com/pages/publications/105052898235?origin=resultslist},
+	author_keywords = {Context-Aware Learning; Multi-View Distillation; Process; Robustness-Governed Security; Threat Graph Mining; Vehicular Intrusion Detection},
+	publisher = {Academy and Industry Research Collaboration Center (AIRCC)},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access; Green Open Access}
+}
+
+@ARTICLE{Fang2021,
+	author = {Fang, Zheng and Fu, Hao and Gu, Tianbo and Qian, Zhiyun and Jaeger, Trent and Hu, Pengfei and Mohapatra, Prasant},
+	title = {A model checking-based security analysis framework for IoT systems},
+	year = {2021},
+	journal = {High-Confidence Computing},
+	volume = {1},
+	number = {1},
+	pages = {},
+	doi = {10.1016/j.hcc.2021.100004},
+	url = {https://www.scopus.com/pages/publications/85123629770?origin=resultslist},
+	author_keywords = {Hypothesis graph; IoT; Model checking; Security and privacy},
+	publisher = {Elsevier B.V.},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access; Green Open Access}
+}
+
+@ARTICLE{Dai2026518,
+	author = {Dai, Qingyang and Zhang, Qiong and Wu, Qiong and Tan, Yuntian},
+	title = {Accurate Identification of Smart Contract Attack Paths Based on Large Language Models},
+	year = {2026},
+	journal = {Mechanisms and Machine Science},
+	volume = {201 MMS},
+	pages = {518 - 538},
+	doi = {10.1007/978-3-032-17313-3_39},
+	url = {https://www.scopus.com/pages/publications/105040587779?origin=resultslist},
+	author_keywords = {Attack Path Identification; Blockchain Security; Large Language Models; Security Analysis; Smart Contracts},
+	publisher = {Springer Science and Business Media B.V.},
+	publication_stage = {Final}
+}
+
+@CONFERENCE{Vu2022165,
+	author = {Vu, Thi-Huong-Giang and Hoang, Trung-Hieu and Nguyen, Manh-Tuan},
+	title = {Assessing web security risks using dynamic Bayesian network},
+	year = {2022},
+	journal = {ACM International Conference Proceeding Series},
+	pages = {165 - 172},
+	doi = {10.1145/3568562.3568591},
+	url = {https://www.scopus.com/pages/publications/85143793652?origin=resultslist},
+	author_keywords = {Attack graph; Dynamic Bayesian network; Risk assessment; Web deployment scenario},
+	publisher = {Association for Computing Machinery},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Xiong2026,
+	author = {Xiong, Lei and Sun, Yanggao},
+	title = {Privacy protection and network security reinforcement strategies for digital information platforms driven by artificial intelligence},
+	year = {2026},
+	journal = {Neural Computing and Applications},
+	volume = {38},
+	number = {7},
+	pages = {},
+	doi = {10.1007/s00521-026-11918-2},
+	url = {https://www.scopus.com/pages/publications/105034459513?origin=resultslist},
+	author_keywords = {AI security; Blockchain; Differential privacy; Digital platform; Intrusion detection},
+	publisher = {Springer Science and Business Media Deutschland GmbH},
+	publication_stage = {Final}
+}
+
+@CONFERENCE{Alfageh202311,
+	author = {Alfageh, Alyah and Adepu, Sridhar and Konstantinou, Charalambos},
+	title = {Water Risk-Proofed: Risk Assessment in Water Desalination},
+	year = {2023},
+	journal = {CPSIoTSec 2023 - Proceedings of the 5th Workshop on CPS and IoT Security and Privacy},
+	pages = {11 - 23},
+	doi = {10.1145/3605758.3623500},
+	url = {https://www.scopus.com/pages/publications/85179549618?origin=resultslist},
+	author_keywords = {bayesian networks; discrete graphical modeling.; dynamic programming; industrial control systems security; risk assessment; water desalination},
+	publisher = {Association for Computing Machinery, Inc},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access}
+}
+
+@CONFERENCE{Barbind2025,
+	author = {Barbind, Anand Achyutrao and William, P.},
+	title = {The Development of the Multi-Layer Security Network Authentication System using Machine Learning},
+	year = {2025},
+	journal = {AIP Conference Proceedings},
+	volume = {3175},
+	number = {1},
+	pages = {},
+	doi = {10.1063/5.0254147},
+	url = {https://www.scopus.com/pages/publications/105000297116?origin=resultslist},
+	author_keywords = {Cyber Security; Machine Learning (ML); Network architecture; Security; Wireless networks},
+	publisher = {American Institute of Physics},
+	publication_stage = {Final}
+}
+
+@CONFERENCE{Zhang2026216,
+	author = {Zhang, Li and Fei, Minrui and Wu, Jingsong and Wang, Peng},
+	title = {Risk Assessment of Cross-Domain Attacks in Industrial Cyber-Physical System Based on Dual Reinforcement Learning},
+	year = {2026},
+	journal = {2026 9th International Conference on Communication Engineering and Technology, ICCET 2026},
+	pages = {216 - 221},
+	doi = {10.1109/ICCET70051.2026.11659014},
+	url = {https://www.scopus.com/pages/publications/105049145314?origin=resultslist},
+	author_keywords = {Cross-domain attack paths; Dual reinforcement learning; Industrial control systems; Security assessment},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Kholidy2022,
+	author = {Kholidy, Hisham A.},
+	title = {Multi‐layer attack graph analysis in the 5g edge network using a dynamic hexagonal fuzzy method},
+	year = {2022},
+	journal = {Sensors},
+	volume = {22},
+	number = {1},
+	pages = {},
+	doi = {10.3390/s22010009},
+	url = {https://www.scopus.com/pages/publications/85121345915?origin=resultslist},
+	author_keywords = {5G Edge security; 5G security testbed; Attack graphs; Decision‐making technique; Dynamic vulnerability analysis; Hexagonal fuzzy number},
+	publisher = {MDPI},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access; Green Open Access}
+}
+
+@CONFERENCE{Feng2024,
+	author = {Feng, Chao and Alomari, Zakaria and Wang, Zhihong and Zhang, Connie and Zakia, Umme},
+	title = {Systemic Implications of CVE-2023-33246 A Closer Look at Remote Code Exploitation Mechanisms},
+	year = {2024},
+	journal = {2024 15th International Conference on Information and Communication Systems, ICICS 2024},
+	pages = {},
+	doi = {10.1109/ICICS63486.2024.10638289},
+	url = {https://www.scopus.com/pages/publications/85203708138?origin=resultslist},
+	author_keywords = {Apache RocketMQ; Attack Vectors; CVE-2023-33246; Cyber Threats; Cybersecurity; Defense Mechanisms; Mitigation Strategies; Patch Management; Remote Code Execution (RCE); Vulnerability Analysis},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Dang2026126,
+	author = {Dang, Tran Tri and Van Nguyen, Tam},
+	title = {CIDIX: Collaborative Intrusion Detection Through Human–AI Interaction and Explainable Visual Analytics},
+	year = {2026},
+	journal = {Communications in Computer and Information Science},
+	volume = {2708 CCIS},
+	pages = {126 - 141},
+	doi = {10.1007/978-981-95-4721-0_9},
+	url = {https://www.scopus.com/pages/publications/105023640609?origin=resultslist},
+	author_keywords = {Explainable AI; Human-AI Interaction; Intrusion Detection; Security Visualization},
+	publisher = {Springer Science and Business Media Deutschland GmbH},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Kim2026,
+	author = {Kim, Sungbeen and Kim, Dohoon},
+	title = {BRIGID: A TTP-driven threat modeling framework for cross-layer attack analysis in blockchain systems},
+	year = {2026},
+	journal = {Journal of Information Security and Applications},
+	volume = {103},
+	pages = {},
+	doi = {10.1016/j.jisa.2026.104670},
+	url = {https://www.scopus.com/pages/publications/105052952306?origin=resultslist},
+	author_keywords = {Attack propagation; Attack surface; Blockchain security; Cross-layer analysis; Peer-to-peer networks; TTP-driven threat modeling},
+	publisher = {Elsevier Ltd},
+	publication_stage = {Final},
+	note = {All Open Access; Hybrid Gold Open Access}
+}
+
+@ARTICLE{Jafari2025,
+	author = {Jafari, Amirreza and Özkan, Can and Ergun, Hakan and Van Hertem, Dirk and Singelee, Dave},
+	title = {An advanced cybersecurity risk assessment framework: Integrating vulnerabilities and exploitation techniques for systematic attack path analysis in multilayered power system networks},
+	year = {2025},
+	journal = {Sustainable Energy, Grids and Networks},
+	volume = {43},
+	pages = {},
+	doi = {10.1016/j.segan.2025.101876},
+	url = {https://www.scopus.com/pages/publications/105012187394?origin=resultslist},
+	author_keywords = {Attack persistence rate; Common vulnerability exposure; Cyber security risk assessment; Multilayered communication networks; Purdue reference model; Set-point adjustment attack},
+	publisher = {Elsevier Ltd},
+	publication_stage = {Final},
+	note = {All Open Access; Green Open Access}
+}
+
+@ARTICLE{Zhang2025,
+	author = {Zhang, Luyao and Tang, Gaigai and He, Xin and Qi, Kaiyuan and Su, Guangfeng and Zhang, Huiyun},
+	title = {Automatic generation of industrial internet attack graphs with graph neural networks and Bayesian models},
+	year = {2025},
+	journal = {Computer Networks},
+	volume = {272},
+	pages = {},
+	doi = {10.1016/j.comnet.2025.111736},
+	url = {https://www.scopus.com/pages/publications/105017744003?origin=resultslist},
+	author_keywords = {Attack graph generation; Bayesian methods; Graph neural networks; Industrial internet security; Network attack paths},
+	publisher = {Elsevier B.V.},
+	publication_stage = {Final},
+	note = {All Open Access; Green Open Access}
+}
+
+@ARTICLE{Angelini2021171,
+	author = {Angelini, Marco and Bonomi, Silvia and Ciccotelli, Claudio and Palma, Alessandro},
+	title = {Toward a Context-Aware Methodology for Information Security Governance Assessment Validation},
+	year = {2021},
+	journal = {Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)},
+	volume = {12618 LNCS},
+	pages = {171 - 187},
+	doi = {10.1007/978-3-030-69781-5_12},
+	url = {https://www.scopus.com/pages/publications/85102735468?origin=resultslist},
+	author_keywords = {Information Security Governance; ISO 27001; Multi-layer model; Risk assessment},
+	publisher = {Springer Science and Business Media Deutschland GmbH},
+	publication_stage = {Final},
+	note = {All Open Access; Green Open Access}
+}
+
+@CONFERENCE{Homidov2026398,
+	author = {Homidov, Hamdam and Vafoev, Boburjon and Sayfullaev, Sherzod and Avalova, Gulshod},
+	title = {Intellectual System for Analysis of Corporate Network Protection},
+	year = {2026},
+	journal = {ICFNDS 2025 - 2025 the 9th International Conference on Future Networks and Distributed Systems},
+	pages = {398 - 403},
+	doi = {10.1145/3789692.3789746},
+	url = {https://www.scopus.com/pages/publications/105039898019?origin=resultslist},
+	author_keywords = {attack graph; Corporate network security; intelligent systems; risk assessment; security indicators; vulnerability analysis},
+	publisher = {Association for Computing Machinery, Inc},
+	publication_stage = {Final},
+	note = {All Open Access; Hybrid Gold Open Access}
+}
+
+@CONFERENCE{Nutkumhang2026569,
+	author = {Nutkumhang, Harid and Huansuriya, Woraphol and Thitikawin, Jenwit and Limotai, Krittin and Fugkeaw, Somchart},
+	title = {SSRFense: A Multi-Layered SSRF Detection and Defense System for Kubernetes Microservices},
+	year = {2026},
+	journal = {KST 2026 - 18th International Conference on Knowledge and Smart Technology},
+	pages = {569 - 575},
+	doi = {10.1109/KST67832.2026.11432077},
+	url = {https://www.scopus.com/pages/publications/105036852381?origin=resultslist},
+	author_keywords = {Kubernetes; machine learning; microservice; Neo4j; post-incident response; SSRF; unsupervised},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Akaiwa2027,
+	author = {Akaiwa, Nanami and Yabe, Kaito and Takita, Makoto and Kuzuno, Hiroki and Shiraishi, Yoshiaki},
+	title = {CROP: Surfacing attack-relevant vulnerabilities across products via CPE-rooted ontology and node pruning},
+	year = {2027},
+	journal = {Computers and Security},
+	volume = {172},
+	pages = {},
+	doi = {10.1016/j.cose.2026.105142},
+	url = {https://www.scopus.com/pages/publications/105050664047?origin=resultslist},
+	author_keywords = {Cross-product attack path; Cybersecurity ontology; Graph reduction; MITRE ATT&CK; Vulnerability prioritization},
+	publisher = {Elsevier Ltd},
+	publication_stage = {Final},
+	note = {All Open Access; Hybrid Gold Open Access}
+}
+
+@ARTICLE{Sammartino2026,
+	author = {Sammartino, Vincenzo and Schneider, Michael},
+	title = {Model-driven security analysis of SD-Access fabrics using digital twins: A probabilistic framework in software-defined campus and cyber–physical networks},
+	year = {2026},
+	journal = {Future Generation Computer Systems},
+	volume = {185},
+	pages = {},
+	doi = {10.1016/j.future.2026.108698},
+	url = {https://www.scopus.com/pages/publications/105044089156?origin=resultslist},
+	author_keywords = {Attack graphs; CVSS; Cybersecurity; Cyber–physical systems; Differential privacy; Digital twins; Federated learning; Industrial IoT; Intrusion detection; Lateral movement; LISP; Monte Carlo simulation; Scalable Group Tags; SD-Access; Software-defined networking; TrustSec; VxLAN; Zero trust architecture},
+	publisher = {Elsevier B.V.},
+	publication_stage = {Final}
+}
+
+@CONFERENCE{Jiao2024870,
+	author = {Jiao, Jie and Liu, Shenglin and Wang, Guanfu and Liu, Shuxin and Wang, Lipeng and Wang, Peng and Cao, Shuangpeng},
+	title = {Adjustable Potential Attack Paths Analysis Method Based on Electricity Consumption Patterns},
+	year = {2024},
+	journal = {2024 4th International Conference on New Energy and Power Engineering, ICNEPE 2024},
+	pages = {870 - 874},
+	doi = {10.1109/ICNEPE64067.2024.10860531},
+	url = {https://www.scopus.com/pages/publications/85218499164?origin=resultslist},
+	author_keywords = {Coupling Mode; Critical Node Identification; Denfense Mechanism; Network Robustness; Smart Grid; Threat Mode},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Zixuan2027,
+	author = {Zixuan, Gong and Guohua, Chen and Yimeng, Zhao and Wei, Zhou and Honghao, Chen},
+	title = {Consequence-driven active defense resource allocation for chemical park cyber-physical systems},
+	year = {2027},
+	journal = {Reliability Engineering and System Safety},
+	volume = {278},
+	pages = {},
+	doi = {10.1016/j.ress.2026.113562},
+	url = {https://www.scopus.com/pages/publications/105052193274?origin=resultslist},
+	author_keywords = {Attack graph; Bayesian network; Cyber-physical systems; Game theory; Honeypot deployment},
+	publisher = {Elsevier Ltd},
+	publication_stage = {Final}
+}
+
+@ARTICLE{He2026,
+	author = {He, Guanghui and Wang, Jinjiang and Wang, Zheng and Zhang, Laibin},
+	title = {Resilience assessment of industrial cyber-physical systems under cyberattacks},
+	year = {2026},
+	journal = {Process Safety and Environmental Protection},
+	volume = {219},
+	pages = {},
+	doi = {10.1016/j.psep.2026.109514},
+	url = {https://www.scopus.com/pages/publications/105048858748?origin=resultslist},
+	author_keywords = {Cyber-physical system; Dynamic simulation; GSPN; Resilience; STPA-Sec},
+	publisher = {Institution of Chemical Engineers},
+	publication_stage = {Final}
+}
+
+@CONFERENCE{Pitchaimani2025229,
+	author = {Pitchaimani, Ramakrishnan and Canard, Sébastien and Hammi, Badis and Spornic, Aurel Sorin},
+	title = {Systematic Risk Analysis of Multi-Stage Attacks in Zonal Automotive E/E Architecture},
+	year = {2025},
+	journal = {Proceedings - 2025 23rd IEEE International Symposium on Network Computing and Applications, NCA 2025},
+	pages = {229 - 238},
+	doi = {10.1109/NCA67271.2025.00044},
+	url = {https://www.scopus.com/pages/publications/105031777771?origin=resultslist},
+	author_keywords = {Automotive Kill Chain; Automotive Threat Matrix (ATM); Cross-Layer Correlation; Dynamic Threat Response; ISO/SAE 21434; Zonal Architecture},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final},
+	note = {All Open Access; Green Open Access}
+}
+
+@CONFERENCE{Qiao2025963,
+	author = {Qiao, Wei and Feng, Yebo and Li, Teng and Ma, Zhuo and Shen, Yulong and Ma, Jianfeng and Liu, Yang},
+	title = {Slot: Provenance-Driven APT Detection through Graph Reinforcement Learning},
+	year = {2025},
+	journal = {CCS 2025 - Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security},
+	pages = {963 - 977},
+	doi = {10.1145/3719027.3744788},
+	url = {https://www.scopus.com/pages/publications/105023853952?origin=resultslist},
+	author_keywords = {advanced persistent threat (APT); APT Detection; graph neural network; intrusion detection; reinforcement learning},
+	publisher = {Association for Computing Machinery, Inc},
+	publication_stage = {Final},
+	note = {All Open Access; Green Open Access}
+}
+
+@ARTICLE{Viticchié2025,
+	author = {Viticchié, Alessio and Colletto, Alberto Salvatore and Sunder, Giulio and Basile, Cataldo and Aliberti, Alessandro},
+	title = {Advanced attack graph framework for operational technology: scalable modeling, validation, and risk mitigation},
+	year = {2025},
+	journal = {Cluster Computing},
+	volume = {28},
+	number = {8},
+	pages = {},
+	doi = {10.1007/s10586-025-05288-y},
+	url = {https://www.scopus.com/pages/publications/105013661881?origin=resultslist},
+	author_keywords = {Attack graphs; Cybersecurity; Industrial internet connectivity; Operational technology; Vulnerability assessment},
+	publisher = {Springer},
+	publication_stage = {Final},
+	note = {All Open Access; Green Open Access}
+}
+
+@ARTICLE{Yang2024,
+	author = {Yang, Peng and Wang, Xiaofeng},
+	title = {Vulnerability extraction and prediction method based on improved information gain algorithm},
+	year = {2024},
+	journal = {PLoS ONE},
+	volume = {19},
+	number = {9},
+	pages = {},
+	doi = {10.1371/journal.pone.0309809},
+	url = {https://www.scopus.com/pages/publications/85203537595?origin=resultslist},
+	publisher = {Public Library of Science},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access; Green Open Access}
+}
+
+@ARTICLE{Svanov20262387,
+	author = {Svanov, Assylzhan and Omarbekova, Assel and Bekmanova, Gulmira and Barlybayev, Alibek and Razakhova, Bibigul and Zhetkenbay, Lena and Saukhanova, Magripa and Nazyrova, Aizhan and Lamasheva, Zhanar},
+	title = {A Hybrid Intelligent Cybersecurity Assessment System For Electronic Document Management Systems},
+	year = {2026},
+	journal = {Journal of Applied Data Sciences},
+	volume = {7},
+	number = {3},
+	pages = {2387 - 2402},
+	doi = {10.47738/jads.v7i3.1492},
+	url = {https://www.scopus.com/pages/publications/105048097107?origin=resultslist},
+	author_keywords = {Bayesian Network; Cybersecurity; Electronic Document Management System; Explainable AI; Fuzzy AHP; Fuzzy Logic; Machine Learning; Risk Assessment},
+	publisher = {Bright Publisher},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access}
+}
+
+@CONFERENCE{Dagnas2024634,
+	author = {Dagnas, Romain and Barbeau, Michel and Garcia-Alfaro, Joaquin and Yaich, Reda},
+	title = {Resilience Assessment of Multi-Layered Cyber-Physical Systems},
+	year = {2024},
+	journal = {2024 IFIP Networking Conference, IFIP Networking 2024},
+	pages = {634 - 639},
+	doi = {10.23919/IFIPNetworking62109.2024.10619809},
+	url = {https://www.scopus.com/pages/publications/85202438060?origin=resultslist},
+	author_keywords = {Attack Path; Attack Propagation; Cascading Effect; Complex System; Cyber Re-silience; Cyber Threat; Cyber-Physical System; Knowledge Graph; Remediation Path; Resilience Enhancement; Resilience Quantification; Semantic Network},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final},
+	note = {All Open Access; Green Open Access}
+}
+
+@CONFERENCE{Tang2026738,
+	author = {Tang, Binhui and Lu, Yishan and Li, Caiyun},
+	title = {A Multi-World Collaborative Approach for Evolutionary Analysis of APT Attack Behaviors},
+	year = {2026},
+	journal = {2026 11th International Conference on Cloud Computing and Big Data Analytics, ICCCBDA 2026},
+	pages = {738 - 747},
+	doi = {10.1109/ICCCBDA69573.2026.11676527},
+	url = {https://www.scopus.com/pages/publications/105051546272?origin=resultslist},
+	author_keywords = {APT attacks; Attack paths; Attack stage prediction; Evolutionary analysis of attack behaviors; Multi-World knowledge collaboration},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Wang202335,
+	author = {Wang, Zibo and Zhang, Yaofang and Chen, Yilu and Liu, Hongri and Wang, Bailing and Wang, Chonghua},
+	title = {Hierarchical Task Network Planning Based Attack Path Discovery; [基于分层任务网络的攻击路径发现方法]},
+	year = {2023},
+	journal = {Computer Science},
+	volume = {50},
+	number = {9},
+	pages = {35 - 43},
+	doi = {10.11896/jsjkx.230500025},
+	url = {https://www.scopus.com/pages/publications/105019972357?origin=resultslist},
+	author_keywords = {Artificial intelligence planning; Attack path discovery; Attack path extension; Hierarchical task network; Multi-level K-way partitioning algorithm},
+	publisher = {Editorial office of Computer Science},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Agarwal2026,
+	author = {Agarwal, Swati and Sodhi, Ranjana},
+	title = {A Fast Multilevel Vulnerability Assessment Strategy for Power Systems Cyber Security},
+	year = {2026},
+	journal = {IEEE Transactions on Industry Applications},
+	pages = {},
+	doi = {10.1109/TIA.2026.3678236},
+	url = {https://www.scopus.com/pages/publications/105034398686?origin=resultslist},
+	author_keywords = {Cyber-physical power systems; Effective attack path; Load flow studies; Newton Raphson load flow; Nodal betweenness centrality; Node load capacity; Vulnerability assessment},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Article in press}
+}
+
+@CONFERENCE{Huang20212012,
+	author = {Huang, Weigui and Sun, Yifeng and Ou, Wang and Wang, Yubin},
+	title = {A Flow Scheduling Model for SDN Honeypot Using Multi-Layer Attack Graphs and Signaling Game},
+	year = {2021},
+	journal = {2021 7th International Conference on Computer and Communications, ICCC 2021},
+	pages = {2012 - 2020},
+	doi = {10.1109/ICCC54389.2021.9674241},
+	url = {https://www.scopus.com/pages/publications/85125342687?origin=resultslist},
+	author_keywords = {attack graph; deception defence; flow scheduling; SDN honeypot; Signaling game},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@CONFERENCE{Wang2022142,
+	author = {Wang, Binbin and Wu, Yi and Guo, Naiwang and Zhang, Lei and Liu, Chang},
+	title = {A cross-layer attack path detection method for smart grid dynamics},
+	year = {2022},
+	journal = {Proceedings - 2022 5th International Conference on Advanced Electronic Materials, Computers and Software Engineering, AEMCSE 2022},
+	pages = {142 - 146},
+	doi = {10.1109/AEMCSE55572.2022.00036},
+	url = {https://www.scopus.com/pages/publications/85143136847?origin=resultslist},
+	author_keywords = {bidirectional detection; cross-layer attack; forward-backward; Smart grid},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@CONFERENCE{Dutta2022,
+	author = {Dutta, Ashutosh and Purohit, Sumit and Bhattacharya, Arnab and Bel, Oceane},
+	title = {Cyber Attack Sequences Generation for Electric Power Grid},
+	year = {2022},
+	journal = {2022 10th Workshop on Modelling and Simulation of Cyber-Physical Energy Systems, MSCPES 2022},
+	pages = {},
+	doi = {10.1109/MSCPES55116.2022.9770105},
+	url = {https://www.scopus.com/pages/publications/85130697333?origin=resultslist},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Tang2026668,
+	author = {Tang, Mingsheng and Yi, Xiaoyun and Yuan, Bintao and Luo, Hongbin},
+	title = {SAT-DEF: satellite Internet security threat analysis and dynamic evolution framework; [SAT-DEF: 面向卫星互联网安全的威胁分析与动态演化框架]},
+	year = {2026},
+	journal = {Scientia Sinica Informationis},
+	volume = {56},
+	number = {3},
+	pages = {668 - 683},
+	doi = {10.1360/SSI-2025-0434},
+	url = {https://www.scopus.com/pages/publications/105032787209?origin=resultslist},
+	author_keywords = {attack chain; SAT-DEF framework; satellite Internet security; threat modeling},
+	publisher = {Science Press},
+	publication_stage = {Final},
+	note = {All Open Access; Bronze Open Access}
+}
+
+@ARTICLE{Ma2022125,
+	author = {Ma, Qiang and Cong, Zhipeng and Shi, Zhenyu and Chen, Fen and Li, Jianpo},
+	title = {Design of Cyber Security Monitoring System for Smart Substation},
+	year = {2022},
+	journal = {Lecture Notes in Electrical Engineering},
+	volume = {833 LNEE},
+	pages = {125 - 136},
+	doi = {10.1007/978-981-16-8430-2_12},
+	url = {https://www.scopus.com/pages/publications/85123278103?origin=resultslist},
+	author_keywords = {Attack path analysis; Cyber security; Smart substation},
+	publisher = {Springer Science and Business Media Deutschland GmbH},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Lin202630115,
+	author = {Lin, Jing and Chen, Zhide and Lin, Chao and Yang, Xu and Yang, Wencheng and Yang, Xuechao},
+	title = {Smart Lock Cybersecurity: A Comprehensive Review of Cross-Layer Threats and Defense Mechanisms},
+	year = {2026},
+	journal = {IEEE Internet of Things Journal},
+	volume = {13},
+	number = {14},
+	pages = {30115 - 30132},
+	doi = {10.1109/JIOT.2026.3701067},
+	url = {https://www.scopus.com/pages/publications/105041945396?origin=resultslist},
+	author_keywords = {Internet of Things (IoT) security; mobile application security; protocol security; smart devices; smart locks},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@CONFERENCE{Liu2025616,
+	author = {Liu, Shiqing},
+	title = {MGF-GNN: A Multi-Granularity Graph Fusion-based Graph Neural Network Method for Network Intrusion Detection},
+	year = {2025},
+	journal = {Proceedings of the 2025 2nd International Conference on Generative Artificial Intelligence and Information Security, GAIIS 2025},
+	pages = {616 - 620},
+	doi = {10.1145/3728725.3728822},
+	url = {https://www.scopus.com/pages/publications/105015521115?origin=resultslist},
+	author_keywords = {Graph Neural Network; Hierarchical Message Passing; Multi-Granularity Graph; Network Intrusion Detection},
+	publisher = {Association for Computing Machinery, Inc},
+	publication_stage = {Final},
+	note = {All Open Access; Hybrid Gold Open Access}
+}
+
+@CONFERENCE{Yakupov2025,
+	author = {Yakupov, Nurbek and Bazhayev, Nurzhan and Tashenova, Zhuldyz and Shaikhanova, Aigul},
+	title = {Cybersecurity as a Business Process: Developing a Multi-Level Dashboard System for Information Security Risk Management},
+	year = {2025},
+	journal = {Proceedings of the 2nd International Symposium on Parallel Computing and Distributed Systems, PCDS 2025},
+	pages = {},
+	doi = {10.1109/PCDS68697.2025.11415286},
+	url = {https://www.scopus.com/pages/publications/105036177204?origin=resultslist},
+	author_keywords = {business processes; cyber-resilience; cybersecurity; dashboard architecture; dashboards; GRC systems; information security; KPI; KRI; process-based approach; risk management; strategic metrics; visual analytics},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@CONFERENCE{Liu2026685,
+	author = {Liu, Wenhao and Jiang, Wenqi and Li, Zhongwei and Jin, Xianji and Tong, Weiming and Gu, Li Nyu},
+	title = {Multilayer Cyber Risk Assessment for Wind Farm SCADA Systems with Cyclic Propagation Analysis},
+	year = {2026},
+	journal = {2026 5th International Conference on Smart Grid and Energy Systems, SGES 2026},
+	pages = {685 - 689},
+	doi = {10.1109/SGES70879.2026.11662549},
+	url = {https://www.scopus.com/pages/publications/105050633514?origin=resultslist},
+	author_keywords = {attack graph; cybersecurity; multilayer network; Noisy-OR; risk propagation; wind farm SCADA},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Rajesh Kanna20243211,
+	author = {Rajesh Kanna, P. and Santhi, P.},
+	title = {Exploring the landscape of network security: a comparative analysis of attack detection strategies},
+	year = {2024},
+	journal = {Journal of Ambient Intelligence and Humanized Computing},
+	volume = {15},
+	number = {8},
+	pages = {3211 - 3228},
+	doi = {10.1007/s12652-024-04794-y},
+	url = {https://www.scopus.com/pages/publications/85192062972?origin=resultslist},
+	author_keywords = {Attack detection; Cloud environment; Intrusion detection; Network security},
+	publisher = {Springer Science and Business Media Deutschland GmbH},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Bartwal202589,
+	author = {Bartwal, Himanshu and Sivaraman, Himani and Kumar, Jogendra},
+	title = {A CLUSTER-BASED TRUSTED SECURE MULTIPATH ROUTING PROTOCOL FOR MOBILE AD HOC NETWORKS},
+	year = {2025},
+	journal = {International Journal of Computer Networks and Communications},
+	volume = {17},
+	number = {3},
+	pages = {89 - 109},
+	doi = {10.5121/ijcnc.2025.17306},
+	url = {https://www.scopus.com/pages/publications/105007322212?origin=resultslist},
+	author_keywords = {Enhanced Seeker Search Optimization(ESSO); Mobile Ad-Hoc Networks (MANET); Modified Proportional Topology Optimization(MPTO); Multi-Layer Deep Recurrent Neural Network (ML-DRNN)},
+	publisher = {Academy and Industry Research Collaboration Center (AIRCC)},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access}
+}
+
+@CONFERENCE{Bhuiyan202415,
+	author = {Bhuiyan, Md. Olid Hasan and Das, Souvik and Majumder, Shafayat Hossain and Majumdar, Suryadipta and Hossain, Md. Shohrab},
+	title = {On Detecting Malicious Code Injection by Monitoring Multi-Level Container Activities},
+	year = {2024},
+	journal = {International Conference on Cloud Computing and Services Science, CLOSER - Proceedings},
+	pages = {15 - 26},
+	doi = {10.5220/0012509400003711},
+	url = {https://www.scopus.com/pages/publications/85194187571?origin=resultslist},
+	author_keywords = {Container Security; Kubernetes; Malicious Code Injection; Multi-Level Monitoring},
+	publisher = {Science and Technology Publications, Lda},
+	publication_stage = {Final},
+	note = {All Open Access; Hybrid Gold Open Access}
+}
+
+@ARTICLE{Xing20265059,
+	author = {Xing, Fangyuan and Liu, Zhantao and Tong, Fei and He, Shibo and Cheng, Guang},
+	title = {TS-VulA: A Triple-Stage Vulnerability Analysis Framework for Industrial Internet of Things},
+	year = {2026},
+	journal = {IEEE Transactions on Information Forensics and Security},
+	volume = {21},
+	pages = {5059 - 5074},
+	doi = {10.1109/TIFS.2026.3695432},
+	url = {https://www.scopus.com/pages/publications/105039597770?origin=resultslist},
+	author_keywords = {attack graph; Industrial Internet of Things; ModernBERT; multi-layer heterogeneous networks; vulnerability analysis},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@CONFERENCE{Zhao2021,
+	author = {Zhao, Lianying and Oshman, Muhammad Shafayat and Zhang, Mengyuan and Moghaddam, Fereydoun Farrahi and Chander, Shubham and Pourzandi, Makan},
+	title = {Towards 5G-ready Security Metrics},
+	year = {2021},
+	journal = {IEEE International Conference on Communications},
+	pages = {},
+	doi = {10.1109/ICC42927.2021.9500349},
+	url = {https://www.scopus.com/pages/publications/85115722180?origin=resultslist},
+	author_keywords = {5G; Attack Graph; Cloud; Network Function Virtualization; Security Metrics},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Herttuainen202680912,
+	author = {Herttuainen, Joni and Kuikka, Vesa and Kaski, Kimmo K.},
+	title = {Integrating Network and Attack Graphs for Service-Centric Impact Analysis},
+	year = {2026},
+	journal = {IEEE Access},
+	volume = {14},
+	pages = {80912 - 80927},
+	doi = {10.1109/ACCESS.2026.3696825},
+	url = {https://www.scopus.com/pages/publications/105040137750?origin=resultslist},
+	author_keywords = {Attack graph; attack modeling technique; attack surface; directed acyclic graph; lateral movement; multilayer network},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access; Green Open Access}
+}
+
+@ARTICLE{Lal2027,
+	author = {Lal, Vivek Kumar and Mishra, Sudeepta},
+	title = {From sensor trust to swarm resilience: TinyML-guided integrity-aware communication scheduling for low-altitude UAV networks},
+	year = {2027},
+	journal = {Ad Hoc Networks},
+	volume = {195},
+	pages = {},
+	doi = {10.1016/j.adhoc.2026.104449},
+	url = {https://www.scopus.com/pages/publications/105053461588?origin=resultslist},
+	author_keywords = {GPS; Resilience; Scheduling; Spoofing; TinyML; UAV},
+	publisher = {Elsevier B.V.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Chen20252818,
+	author = {Chen, Zhenya and Yao, Rongbin and Liu, Chensheng and Yang, Ming and Wu, Xiaoming and Wang, Wenting},
+	title = {A Cross-Layer Attribution Method Based on Cyber-Physical Coupling Under Load Redistribution Attack},
+	year = {2025},
+	journal = {Proceedings of the IEEE International Conference on Trust, Security and Privacy in Computing and Communications, TrustCom},
+	number = {2025},
+	pages = {2818 - 2826},
+	doi = {10.1109/Trustcom66490.2025.00334},
+	url = {https://www.scopus.com/pages/publications/105033630650?origin=resultslist},
+	author_keywords = {cross-layer attack attribution; cyber-physical coupling; cyber-physical power system; load redistribution attack},
+	publisher = {Institute of Electrical and Electronics Engineers Inc.},
+	publication_stage = {Final}
+}
+
+@ARTICLE{Yan2026,
+	author = {Yan, Minrui and Crane, George and Suillivan, Dean and Shan, Haoqi},
+	title = {Driving into the Unknown: Investigating and Addressing Security Breaches in Vehicle Infotainment Systems},
+	year = {2026},
+	journal = {Sensors},
+	volume = {26},
+	number = {1},
+	pages = {},
+	doi = {10.3390/s26010077},
+	url = {https://www.scopus.com/pages/publications/105027275284?origin=resultslist},
+	author_keywords = {automotive security; fuzzing; internet of vehicles (IoV); network security; symbolic execution; vehicle infotainment systems; vehicle security},
+	publisher = {Multidisciplinary Digital Publishing Institute (MDPI)},
+	publication_stage = {Final},
+	note = {All Open Access; Gold Open Access; Green Open Access}
+}
+
+@ARTICLE{Yao2025,
+	author = {Yao, Pengchao and Yang, Qiang and Wang, Wenhai},
+	title = {Dynamic cross-layer security risk assessment and mitigation for cyber-physical power systems},
+	year = {2025},
+	journal = {Reliability Engineering and System Safety},
+	volume = {261},
+	pages = {},
+	doi = {10.1016/j.ress.2025.111027},
+	url = {https://www.scopus.com/pages/publications/105001578906?origin=resultslist},
+	author_keywords = {Bayesian network; Cyber-attack; Cyber-physical power system (CPPS); Decision-making; Risk management},
+	publisher = {Elsevier Ltd},
+	publication_stage = {Final}
+}
+

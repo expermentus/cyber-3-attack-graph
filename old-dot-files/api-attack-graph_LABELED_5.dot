@@ -1,0 +1,1486 @@
+digraph attack_graph {
+  rankdir=LR;
+  compound=true;
+  node [shape=ellipse, fontsize=10];
+
+  subgraph cluster_1 {
+    label="Component 1: 192.168.252.1, default, 10.0.0.0/24 (heuristic), +2 more  [HIGH-VALUE TARGET INSIDE]";
+    fontsize=12;
+    color="gold";
+    "10.0.0.4" [label="10.0.0.4 0\nACS 5.0", style="filled,bold", fillcolor="#ffffff", color="gold", penwidth=4, peripheries=2, fontsize=11];
+    "10.0.0.5" [label="10.0.0.5 0\nACS 4.0", style="filled,bold", fillcolor="#ffffff", color="gold", penwidth=4, peripheries=2, fontsize=11];
+    "10.1.0.4" [label="10.1.0.4 0\nACS 5.0", style="filled,bold", fillcolor="#ffffff", color="gold", penwidth=4, peripheries=2, fontsize=11];
+    "10.2.0.4" [label="10.2.0.4 0", style="filled", fillcolor="#ffffff"];
+    "10.3.0.4" [label="10.3.0.4 0", style="filled", fillcolor="#ffffff"];
+    "192.168.0.159" [label="192.168.0.159 20", style="filled", fillcolor="#ff8b8b"];
+    "192.168.0.182" [label="192.168.0.182 0", style="filled", fillcolor="#ffffff"];
+    "192.168.252.117" [label="192.168.252.117 9", style="filled", fillcolor="#ffcbcb"];
+    "192.168.252.129" [label="192.168.252.129 13", style="filled", fillcolor="#ffb3b3"];
+    "192.168.252.131" [label="192.168.252.131 2", style="filled", fillcolor="#fff3f3"];
+    "192.168.252.172" [label="192.168.252.172 2", style="filled", fillcolor="#fff3f3"];
+    "192.168.252.201" [label="192.168.252.201 8", style="filled", fillcolor="#ffd0d0"];
+    "192.168.252.209" [label="192.168.252.209 13", style="filled", fillcolor="#ffb3b3"];
+    "192.168.252.252" [label="192.168.252.252 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.252.50" [label="192.168.252.50 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.253.150" [label="192.168.253.150 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.253.151" [label="192.168.253.151 4", style="filled", fillcolor="#ffe8e8"];
+    "192.168.253.16" [label="192.168.253.16 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.253.194" [label="192.168.253.194 28", style="filled", fillcolor="#ff5c5c"];
+    "192.168.253.211" [label="192.168.253.211 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.253.51" [label="192.168.253.51 12", style="filled", fillcolor="#ffb9b9"];
+    "192.168.3.145" [label="192.168.3.145 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.3.30" [label="192.168.3.30 4", style="filled", fillcolor="#ffe8e8"];
+    "gw:192.168.252.1" [label="192.168.252.1", shape=box, style="filled", fillcolor="#87ceeb"];
+    "gw:default" [label="default", shape=box, style="filled", fillcolor="#87ceeb"];
+    "net24:10.0.0.0/24" [label="10.0.0.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+    "net24:192.168.252.0/24" [label="192.168.252.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+    "net24:192.168.3.0/24" [label="192.168.3.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_2 {
+    label="Component 2: snet-norwayeast-1  [HIGH-VALUE TARGET INSIDE]";
+    fontsize=12;
+    color="gold";
+    "172.17.0.4" [label="172.17.0.4 3\nACS 4.0", style="filled,bold", fillcolor="#ffeeee", color="gold", penwidth=4, peripheries=2, fontsize=11];
+    "gw:snet-norwayeast-1" [label="snet-norwayeast-1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_3 {
+    label="Component 3: 192.168.0.1";
+    fontsize=12;
+    color="black";
+    "192.168.0.175" [label="192.168.0.175 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.0.194" [label="192.168.0.194 0", style="filled", fillcolor="#ffffff"];
+    "192.168.0.243" [label="192.168.0.243 21", style="filled", fillcolor="#ff8585"];
+    "192.168.0.245" [label="192.168.0.245 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.0.30" [label="192.168.0.30 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.0.77" [label="192.168.0.77 3", style="filled", fillcolor="#ffeeee"];
+    "192.168.252.236" [label="192.168.252.236 4", style="filled", fillcolor="#ffe8e8"];
+    "gw:192.168.0.1" [label="192.168.0.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_4 {
+    label="Component 4: 104.26.14.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "104.26.14.3" [label="104.26.14.3 0", style="filled", fillcolor="#ffffff"];
+    "104.26.14.90" [label="104.26.14.90 0", style="filled", fillcolor="#ffffff"];
+    "net24:104.26.14.0/24" [label="104.26.14.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_5 {
+    label="Component 5: 188.114.96.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "188.114.96.0" [label="188.114.96.0 0", style="filled", fillcolor="#ffffff"];
+    "188.114.96.3" [label="188.114.96.3 0", style="filled", fillcolor="#ffffff"];
+    "net24:188.114.96.0/24" [label="188.114.96.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_6 {
+    label="Component 6: default1";
+    fontsize=12;
+    color="black";
+    "192.168.0.36" [label="192.168.0.36 0", style="filled", fillcolor="#ffffff"];
+    "192.168.0.4" [label="192.168.0.4 0", style="filled", fillcolor="#ffffff"];
+    "gw:default1" [label="default1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_7 {
+    label="Component 7: 188.114.97.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "188.114.97.0" [label="188.114.97.0 0", style="filled", fillcolor="#ffffff"];
+    "188.114.97.3" [label="188.114.97.3 0", style="filled", fillcolor="#ffffff"];
+    "net24:188.114.97.0/24" [label="188.114.97.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_8 {
+    label="Component 8: 104.21.36.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "104.21.36.122" [label="104.21.36.122 0", style="filled", fillcolor="#ffffff"];
+    "104.21.36.153" [label="104.21.36.153 0", style="filled", fillcolor="#ffffff"];
+    "net24:104.21.36.0/24" [label="104.21.36.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_9 {
+    label="Component 9: 152.115.105.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "152.115.105.118" [label="152.115.105.118 0", style="filled", fillcolor="#ffffff"];
+    "152.115.105.134" [label="152.115.105.134 0", style="filled", fillcolor="#ffffff"];
+    "152.115.105.226" [label="152.115.105.226 0", style="filled", fillcolor="#ffffff"];
+    "152.115.105.230" [label="152.115.105.230 0", style="filled", fillcolor="#ffffff"];
+    "net24:152.115.105.0/24" [label="152.115.105.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_10 {
+    label="Component 10: 40.126.53.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "40.126.53.0" [label="40.126.53.0 0", style="filled", fillcolor="#ffffff"];
+    "40.126.53.1" [label="40.126.53.1 0", style="filled", fillcolor="#ffffff"];
+    "40.126.53.2" [label="40.126.53.2 0", style="filled", fillcolor="#ffffff"];
+    "40.126.53.23" [label="40.126.53.23 0", style="filled", fillcolor="#ffffff"];
+    "40.126.53.3" [label="40.126.53.3 0", style="filled", fillcolor="#ffffff"];
+    "40.126.53.4" [label="40.126.53.4 0", style="filled", fillcolor="#ffffff"];
+    "40.126.53.5" [label="40.126.53.5 0", style="filled", fillcolor="#ffffff"];
+    "net24:40.126.53.0/24" [label="40.126.53.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_11 {
+    label="Component 11: 2603:1000::/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "2603:1026:207:177:0:0:0:2" [label="2603:1026:207:177:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:207:18b:0:0:0:8" [label="2603:1026:207:18b:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:3000:0:0:0:8" [label="2603:1026:c03:3000:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:3030:0:0:0:2" [label="2603:1026:c03:3030:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:3031:0:0:0:2" [label="2603:1026:c03:3031:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:3031:0:0:0:8" [label="2603:1026:c03:3031:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:5818:0:0:0:2" [label="2603:1026:c03:5818:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:5818:0:0:0:8" [label="2603:1026:c03:5818:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:581a:0:0:0:2" [label="2603:1026:c03:581a:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:581b:0:0:0:2" [label="2603:1026:c03:581b:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:581b:0:0:0:8" [label="2603:1026:c03:581b:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:6024:0:0:0:2" [label="2603:1026:c03:6024:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:6026:0:0:0:2" [label="2603:1026:c03:6026:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:7065:0:0:0:2" [label="2603:1026:c03:7065:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:7067:0:0:0:2" [label="2603:1026:c03:7067:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:7069:0:0:0:8" [label="2603:1026:c03:7069:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:706a:0:0:0:8" [label="2603:1026:c03:706a:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:706b:0:0:0:8" [label="2603:1026:c03:706b:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:7072:0:0:0:8" [label="2603:1026:c03:7072:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:7073:0:0:0:8" [label="2603:1026:c03:7073:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:7075:0:0:0:8" [label="2603:1026:c03:7075:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:7076:0:0:0:2" [label="2603:1026:c03:7076:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:7077:0:0:0:8" [label="2603:1026:c03:7077:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:7078:0:0:0:2" [label="2603:1026:c03:7078:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:7079:0:0:0:8" [label="2603:1026:c03:7079:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:707c:0:0:0:8" [label="2603:1026:c03:707c:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:707d:0:0:0:2" [label="2603:1026:c03:707d:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:707d:0:0:0:8" [label="2603:1026:c03:707d:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c03:707e:0:0:0:8" [label="2603:1026:c03:707e:0:0:0:8 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c0d:1001:0:0:0:2" [label="2603:1026:c0d:1001:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c0d:1003:0:0:0:2" [label="2603:1026:c0d:1003:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c0d:100b:0:0:0:2" [label="2603:1026:c0d:100b:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c0d:1027:0:0:0:2" [label="2603:1026:c0d:1027:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c0d:2a:0:0:0:2" [label="2603:1026:c0d:2a:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c0d:71:0:0:0:2" [label="2603:1026:c0d:71:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c0d:73:0:0:0:2" [label="2603:1026:c0d:73:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1026:c0d:74:0:0:0:2" [label="2603:1026:c0d:74:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1027:1:28:0:0:0:0" [label="2603:1027:1:28:0:0:0:0 0", style="filled", fillcolor="#ffffff"];
+    "2603:1027:1:28:0:0:0:14" [label="2603:1027:1:28:0:0:0:14 0", style="filled", fillcolor="#ffffff"];
+    "2603:1027:1:28:0:0:0:15" [label="2603:1027:1:28:0:0:0:15 0", style="filled", fillcolor="#ffffff"];
+    "2603:1027:1:28:0:0:0:16" [label="2603:1027:1:28:0:0:0:16 0", style="filled", fillcolor="#ffffff"];
+    "2603:1027:1:28:0:0:0:17" [label="2603:1027:1:28:0:0:0:17 0", style="filled", fillcolor="#ffffff"];
+    "2603:1027:1:28:0:0:0:18" [label="2603:1027:1:28:0:0:0:18 0", style="filled", fillcolor="#ffffff"];
+    "2603:1027:1:28:0:0:0:19" [label="2603:1027:1:28:0:0:0:19 0", style="filled", fillcolor="#ffffff"];
+    "2603:1027:1:28:0:0:0:2" [label="2603:1027:1:28:0:0:0:2 0", style="filled", fillcolor="#ffffff"];
+    "2603:1027:1:28:0:0:0:3" [label="2603:1027:1:28:0:0:0:3 0", style="filled", fillcolor="#ffffff"];
+    "2603:1027:1:28:0:0:0:b" [label="2603:1027:1:28:0:0:0:b 0", style="filled", fillcolor="#ffffff"];
+    "net24:2603:1000::/24" [label="2603:1000::/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_12 {
+    label="Component 12: 152.115.106.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "152.115.106.2" [label="152.115.106.2 0", style="filled", fillcolor="#ffffff"];
+    "152.115.106.22" [label="152.115.106.22 0", style="filled", fillcolor="#ffffff"];
+    "net24:152.115.106.0/24" [label="152.115.106.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_13 {
+    label="Component 13: 192.168.1.254";
+    fontsize=12;
+    color="black";
+    "192.168.1.39" [label="192.168.1.39 1", style="filled", fillcolor="#fff9f9"];
+    "gw:192.168.1.254" [label="192.168.1.254", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_14 {
+    label="Component 14: 40.99.149.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "40.99.149.104" [label="40.99.149.104 0", style="filled", fillcolor="#ffffff"];
+    "40.99.149.136" [label="40.99.149.136 0", style="filled", fillcolor="#ffffff"];
+    "net24:40.99.149.0/24" [label="40.99.149.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_15 {
+    label="Component 15: 202.0.156.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "202.0.156.100" [label="202.0.156.100 0", style="filled", fillcolor="#ffffff"];
+    "202.0.156.20" [label="202.0.156.20 0", style="filled", fillcolor="#ffffff"];
+    "202.0.156.9" [label="202.0.156.9 0", style="filled", fillcolor="#ffffff"];
+    "net24:202.0.156.0/24" [label="202.0.156.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_16 {
+    label="Component 16: 104.21.69.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "104.21.69.139" [label="104.21.69.139 0", style="filled", fillcolor="#ffffff"];
+    "104.21.69.224" [label="104.21.69.224 0", style="filled", fillcolor="#ffffff"];
+    "net24:104.21.69.0/24" [label="104.21.69.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_17 {
+    label="Component 17: 40.99.205.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "40.99.205.18" [label="40.99.205.18 0", style="filled", fillcolor="#ffffff"];
+    "40.99.205.2" [label="40.99.205.2 0", style="filled", fillcolor="#ffffff"];
+    "40.99.205.34" [label="40.99.205.34 0", style="filled", fillcolor="#ffffff"];
+    "40.99.205.40" [label="40.99.205.40 0", style="filled", fillcolor="#ffffff"];
+    "net24:40.99.205.0/24" [label="40.99.205.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_18 {
+    label="Component 18: 20.190.181.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "20.190.181.19" [label="20.190.181.19 0", style="filled", fillcolor="#ffffff"];
+    "20.190.181.21" [label="20.190.181.21 0", style="filled", fillcolor="#ffffff"];
+    "20.190.181.22" [label="20.190.181.22 0", style="filled", fillcolor="#ffffff"];
+    "net24:20.190.181.0/24" [label="20.190.181.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_19 {
+    label="Component 19: 52.97.250.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "52.97.250.194" [label="52.97.250.194 0", style="filled", fillcolor="#ffffff"];
+    "52.97.250.242" [label="52.97.250.242 0", style="filled", fillcolor="#ffffff"];
+    "net24:52.97.250.0/24" [label="52.97.250.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_20 {
+    label="Component 20: 10.27.0.1";
+    fontsize=12;
+    color="black";
+    "192.168.1.103" [label="192.168.1.103 15", style="filled", fillcolor="#ffa8a8"];
+    "gw:10.27.0.1" [label="10.27.0.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_21 {
+    label="Component 21: 104.26.15.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "104.26.15.3" [label="104.26.15.3 0", style="filled", fillcolor="#ffffff"];
+    "104.26.15.90" [label="104.26.15.90 0", style="filled", fillcolor="#ffffff"];
+    "net24:104.26.15.0/24" [label="104.26.15.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_22 {
+    label="Component 22: 2606:5000::/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "2606:50c0:8000:0:0:0:0:153" [label="2606:50c0:8000:0:0:0:0:153 0", style="filled", fillcolor="#ffffff"];
+    "2606:50c0:8001:0:0:0:0:153" [label="2606:50c0:8001:0:0:0:0:153 0", style="filled", fillcolor="#ffffff"];
+    "2606:50c0:8002:0:0:0:0:153" [label="2606:50c0:8002:0:0:0:0:153 0", style="filled", fillcolor="#ffffff"];
+    "2606:50c0:8003:0:0:0:0:153" [label="2606:50c0:8003:0:0:0:0:153 0", style="filled", fillcolor="#ffffff"];
+    "net24:2606:5000::/24" [label="2606:5000::/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_23 {
+    label="Component 23: 100.82.210.1";
+    fontsize=12;
+    color="black";
+    "192.168.3.33" [label="192.168.3.33 9", style="filled", fillcolor="#ffcbcb"];
+    "gw:100.82.210.1" [label="100.82.210.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_24 {
+    label="Component 24: 18.64.211.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "18.64.211.23" [label="18.64.211.23 0", style="filled", fillcolor="#ffffff"];
+    "18.64.211.59" [label="18.64.211.59 0", style="filled", fillcolor="#ffffff"];
+    "18.64.211.91" [label="18.64.211.91 0", style="filled", fillcolor="#ffffff"];
+    "18.64.211.96" [label="18.64.211.96 0", style="filled", fillcolor="#ffffff"];
+    "net24:18.64.211.0/24" [label="18.64.211.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_25 {
+    label="Component 25: 202.0.157.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "202.0.157.116" [label="202.0.157.116 0", style="filled", fillcolor="#ffffff"];
+    "202.0.157.24" [label="202.0.157.24 0", style="filled", fillcolor="#ffffff"];
+    "202.0.157.3" [label="202.0.157.3 0", style="filled", fillcolor="#ffffff"];
+    "202.0.157.6" [label="202.0.157.6 0", style="filled", fillcolor="#ffffff"];
+    "net24:202.0.157.0/24" [label="202.0.157.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_26 {
+    label="Component 26: 192.168.88.1";
+    fontsize=12;
+    color="black";
+    "192.168.88.21" [label="192.168.88.21 9", style="filled", fillcolor="#ffcbcb"];
+    "gw:192.168.88.1" [label="192.168.88.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_27 {
+    label="Component 27: 104.21.81.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "104.21.81.243" [label="104.21.81.243 0", style="filled", fillcolor="#ffffff"];
+    "104.21.81.249" [label="104.21.81.249 0", style="filled", fillcolor="#ffffff"];
+    "104.21.81.61" [label="104.21.81.61 0", style="filled", fillcolor="#ffffff"];
+    "net24:104.21.81.0/24" [label="104.21.81.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_28 {
+    label="Component 28: 77.233.250.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "77.233.250.14" [label="77.233.250.14 1", style="filled", fillcolor="#fff9f9"];
+    "net24:77.233.250.0/24" [label="77.233.250.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_29 {
+    label="Component 29: 172.20.10.1, 192.168.1.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "172.20.10.2" [label="172.20.10.2 2", style="filled", fillcolor="#fff3f3"];
+    "172.20.10.8" [label="172.20.10.8 0", style="filled", fillcolor="#ffffff"];
+    "192.168.1.11" [label="192.168.1.11 8", style="filled", fillcolor="#ffd0d0"];
+    "192.168.73.17" [label="192.168.73.17 15", style="filled", fillcolor="#ffa8a8"];
+    "gw:172.20.10.1" [label="172.20.10.1", shape=box, style="filled", fillcolor="#87ceeb"];
+    "net24:192.168.1.0/24" [label="192.168.1.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_30 {
+    label="Component 30: 172.67.194.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "172.67.194.1" [label="172.67.194.1 0", style="filled", fillcolor="#ffffff"];
+    "172.67.194.143" [label="172.67.194.143 0", style="filled", fillcolor="#ffffff"];
+    "net24:172.67.194.0/24" [label="172.67.194.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_31 {
+    label="Component 31: 10.0.0.1";
+    fontsize=12;
+    color="black";
+    "10.0.0.28" [label="10.0.0.28 4", style="filled", fillcolor="#ffe8e8"];
+    "gw:10.0.0.1" [label="10.0.0.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_32 {
+    label="Component 32: 202.0.159.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "202.0.159.15" [label="202.0.159.15 0", style="filled", fillcolor="#ffffff"];
+    "202.0.159.240" [label="202.0.159.240 0", style="filled", fillcolor="#ffffff"];
+    "net24:202.0.159.0/24" [label="202.0.159.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_33 {
+    label="Component 33: 52.97.200.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "52.97.200.136" [label="52.97.200.136 0", style="filled", fillcolor="#ffffff"];
+    "52.97.200.146" [label="52.97.200.146 0", style="filled", fillcolor="#ffffff"];
+    "52.97.200.168" [label="52.97.200.168 0", style="filled", fillcolor="#ffffff"];
+    "net24:52.97.200.0/24" [label="52.97.200.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_34 {
+    label="Component 34: 149.28.173.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "149.28.173.76" [label="149.28.173.76 0", style="filled", fillcolor="#ffffff"];
+    "149.28.173.88" [label="149.28.173.88 0", style="filled", fillcolor="#ffffff"];
+    "net24:149.28.173.0/24" [label="149.28.173.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_35 {
+    label="Component 35: 2a06:9800::/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "2a06:98c1:310d:0:0:0:6812:282f" [label="2a06:98c1:310d:0:0:0:6812:282f 0", style="filled", fillcolor="#ffffff"];
+    "2a06:98c1:3120:0:0:0:0:0" [label="2a06:98c1:3120:0:0:0:0:0 0", style="filled", fillcolor="#ffffff"];
+    "2a06:98c1:3120:0:0:0:0:3" [label="2a06:98c1:3120:0:0:0:0:3 0", style="filled", fillcolor="#ffffff"];
+    "2a06:98c1:3121:0:0:0:0:0" [label="2a06:98c1:3121:0:0:0:0:0 0", style="filled", fillcolor="#ffffff"];
+    "2a06:98c1:3121:0:0:0:0:3" [label="2a06:98c1:3121:0:0:0:0:3 0", style="filled", fillcolor="#ffffff"];
+    "net24:2a06:9800::/24" [label="2a06:9800::/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_36 {
+    label="Component 36: 2600:9000::/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "2600:9000:20ab:0:10:e7af:8500:93a1" [label="2600:9000:20ab:0:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:1e00:10:e7af:8500:93a1" [label="2600:9000:20ab:1e00:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:2600:10:e7af:8500:93a1" [label="2600:9000:20ab:2600:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:3400:10:e7af:8500:93a1" [label="2600:9000:20ab:3400:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:3a00:10:e7af:8500:93a1" [label="2600:9000:20ab:3a00:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:5200:10:e7af:8500:93a1" [label="2600:9000:20ab:5200:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:5c00:10:e7af:8500:93a1" [label="2600:9000:20ab:5c00:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:600:10:e7af:8500:93a1" [label="2600:9000:20ab:600:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:6200:10:e7af:8500:93a1" [label="2600:9000:20ab:6200:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:6400:10:e7af:8500:93a1" [label="2600:9000:20ab:6400:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:6800:10:e7af:8500:93a1" [label="2600:9000:20ab:6800:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:6c00:10:e7af:8500:93a1" [label="2600:9000:20ab:6c00:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:6e00:10:e7af:8500:93a1" [label="2600:9000:20ab:6e00:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:7000:10:e7af:8500:93a1" [label="2600:9000:20ab:7000:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:7800:10:e7af:8500:93a1" [label="2600:9000:20ab:7800:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:7a00:10:e7af:8500:93a1" [label="2600:9000:20ab:7a00:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:800:10:e7af:8500:93a1" [label="2600:9000:20ab:800:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:8400:10:e7af:8500:93a1" [label="2600:9000:20ab:8400:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:b000:10:e7af:8500:93a1" [label="2600:9000:20ab:b000:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:b400:10:e7af:8500:93a1" [label="2600:9000:20ab:b400:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:b800:10:e7af:8500:93a1" [label="2600:9000:20ab:b800:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:be00:10:e7af:8500:93a1" [label="2600:9000:20ab:be00:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:c600:10:e7af:8500:93a1" [label="2600:9000:20ab:c600:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:cc00:10:e7af:8500:93a1" [label="2600:9000:20ab:cc00:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:d600:10:e7af:8500:93a1" [label="2600:9000:20ab:d600:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:e000:10:e7af:8500:93a1" [label="2600:9000:20ab:e000:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:e600:10:e7af:8500:93a1" [label="2600:9000:20ab:e600:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "2600:9000:20ab:fc00:10:e7af:8500:93a1" [label="2600:9000:20ab:fc00:10:e7af:8500:93a1 0", style="filled", fillcolor="#ffffff"];
+    "net24:2600:9000::/24" [label="2600:9000::/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_37 {
+    label="Component 37: 52.98.213.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "52.98.213.184" [label="52.98.213.184 0", style="filled", fillcolor="#ffffff"];
+    "52.98.213.40" [label="52.98.213.40 0", style="filled", fillcolor="#ffffff"];
+    "net24:52.98.213.0/24" [label="52.98.213.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_38 {
+    label="Component 38: snet-westeurope-1";
+    fontsize=12;
+    color="black";
+    "172.16.0.4" [label="172.16.0.4 8", style="filled", fillcolor="#ffd0d0"];
+    "gw:snet-westeurope-1" [label="snet-westeurope-1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_39 {
+    label="Component 39: 152.115.221.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "152.115.221.70" [label="152.115.221.70 1", style="filled", fillcolor="#fff9f9"];
+    "net24:152.115.221.0/24" [label="152.115.221.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_40 {
+    label="Component 40: 40.99.204.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "40.99.204.104" [label="40.99.204.104 0", style="filled", fillcolor="#ffffff"];
+    "40.99.204.114" [label="40.99.204.114 0", style="filled", fillcolor="#ffffff"];
+    "40.99.204.130" [label="40.99.204.130 0", style="filled", fillcolor="#ffffff"];
+    "40.99.204.146" [label="40.99.204.146 0", style="filled", fillcolor="#ffffff"];
+    "40.99.204.162" [label="40.99.204.162 0", style="filled", fillcolor="#ffffff"];
+    "40.99.204.178" [label="40.99.204.178 0", style="filled", fillcolor="#ffffff"];
+    "40.99.204.66" [label="40.99.204.66 0", style="filled", fillcolor="#ffffff"];
+    "40.99.204.72" [label="40.99.204.72 0", style="filled", fillcolor="#ffffff"];
+    "net24:40.99.204.0/24" [label="40.99.204.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_41 {
+    label="Component 41: 192.168.3.1";
+    fontsize=12;
+    color="black";
+    "192.168.3.133" [label="192.168.3.133 24", style="filled", fillcolor="#ff7373"];
+    "192.168.3.154" [label="192.168.3.154 10", style="filled", fillcolor="#ffc5c5"];
+    "192.168.3.160" [label="192.168.3.160 4", style="filled", fillcolor="#ffe8e8"];
+    "gw:192.168.3.1" [label="192.168.3.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_42 {
+    label="Component 42: 18.239.50.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "18.239.50.109" [label="18.239.50.109 0", style="filled", fillcolor="#ffffff"];
+    "18.239.50.122" [label="18.239.50.122 0", style="filled", fillcolor="#ffffff"];
+    "18.239.50.14" [label="18.239.50.14 0", style="filled", fillcolor="#ffffff"];
+    "18.239.50.54" [label="18.239.50.54 0", style="filled", fillcolor="#ffffff"];
+    "net24:18.239.50.0/24" [label="18.239.50.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_43 {
+    label="Component 43: 152.115.137.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "152.115.137.10" [label="152.115.137.10 0", style="filled", fillcolor="#ffffff"];
+    "152.115.137.170" [label="152.115.137.170 0", style="filled", fillcolor="#ffffff"];
+    "152.115.137.74" [label="152.115.137.74 0", style="filled", fillcolor="#ffffff"];
+    "net24:152.115.137.0/24" [label="152.115.137.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_44 {
+    label="Component 44: 192.168.1.1";
+    fontsize=12;
+    color="black";
+    "192.168.1.175" [label="192.168.1.175 12", style="filled", fillcolor="#ffb9b9"];
+    "192.168.1.195" [label="192.168.1.195 3", style="filled", fillcolor="#ffeeee"];
+    "192.168.1.236" [label="192.168.1.236 5", style="filled", fillcolor="#ffe2e2"];
+    "192.168.1.238" [label="192.168.1.238 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.1.241" [label="192.168.1.241 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.1.36" [label="192.168.1.36 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.1.61" [label="192.168.1.61 12", style="filled", fillcolor="#ffb9b9"];
+    "192.168.1.76" [label="192.168.1.76 21", style="filled", fillcolor="#ff8585"];
+    "192.168.1.86" [label="192.168.1.86 1", style="filled", fillcolor="#fff9f9"];
+    "192.168.253.198" [label="192.168.253.198 12", style="filled", fillcolor="#ffb9b9"];
+    "192.168.253.22" [label="192.168.253.22 12", style="filled", fillcolor="#ffb9b9"];
+    "gw:192.168.1.1" [label="192.168.1.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_45 {
+    label="Component 45: 2606:4700::/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "2606:4700:10:0:0:0:6814:162f" [label="2606:4700:10:0:0:0:6814:162f 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:10:0:0:0:6814:1828" [label="2606:4700:10:0:0:0:6814:1828 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:10:0:0:0:6814:2ff3" [label="2606:4700:10:0:0:0:6814:2ff3 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:10:0:0:0:ac42:8662" [label="2606:4700:10:0:0:0:ac42:8662 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:10:0:0:0:ac42:8898" [label="2606:4700:10:0:0:0:ac42:8898 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:10:0:0:0:ac42:92ee" [label="2606:4700:10:0:0:0:ac42:92ee 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:10:0:0:0:ac42:9f7a" [label="2606:4700:10:0:0:0:ac42:9f7a 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:10:0:0:0:ac42:a1f1" [label="2606:4700:10:0:0:0:ac42:a1f1 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:130:436c:6f75:6466:6c61:7265" [label="2606:4700:130:436c:6f75:6466:6c61:7265 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:20:0:0:0:681a:a6a" [label="2606:4700:20:0:0:0:681a:a6a 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:20:0:0:0:681a:b6a" [label="2606:4700:20:0:0:0:681a:b6a 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:20:0:0:0:681a:e03" [label="2606:4700:20:0:0:0:681a:e03 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:20:0:0:0:681a:e5a" [label="2606:4700:20:0:0:0:681a:e5a 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:20:0:0:0:681a:f03" [label="2606:4700:20:0:0:0:681a:f03 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:20:0:0:0:681a:f5a" [label="2606:4700:20:0:0:0:681a:f5a 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:20:0:0:0:ac43:44a4" [label="2606:4700:20:0:0:0:ac43:44a4 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:20:0:0:0:ac43:47f9" [label="2606:4700:20:0:0:0:ac43:47f9 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:20:0:0:0:ac43:4952" [label="2606:4700:20:0:0:0:ac43:4952 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3030:0:0:0:6815:51f3" [label="2606:4700:3030:0:0:0:6815:51f3 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3030:0:0:0:ac43:927f" [label="2606:4700:3030:0:0:0:ac43:927f 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3030:0:0:0:ac43:95e5" [label="2606:4700:3030:0:0:0:ac43:95e5 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3030:0:0:0:ac43:9bd8" [label="2606:4700:3030:0:0:0:ac43:9bd8 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3031:0:0:0:6815:4223" [label="2606:4700:3031:0:0:0:6815:4223 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3031:0:0:0:6815:513d" [label="2606:4700:3031:0:0:0:6815:513d 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3031:0:0:0:6815:51f3" [label="2606:4700:3031:0:0:0:6815:51f3 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3031:0:0:0:ac43:8926" [label="2606:4700:3031:0:0:0:ac43:8926 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3031:0:0:0:ac43:c475" [label="2606:4700:3031:0:0:0:ac43:c475 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3032:0:0:0:6815:2770" [label="2606:4700:3032:0:0:0:6815:2770 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3032:0:0:0:ac43:99c2" [label="2606:4700:3032:0:0:0:ac43:99c2 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3032:0:0:0:ac43:9bd8" [label="2606:4700:3032:0:0:0:ac43:9bd8 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3033:0:0:0:6815:1a6c" [label="2606:4700:3033:0:0:0:6815:1a6c 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3033:0:0:0:6815:2f64" [label="2606:4700:3033:0:0:0:6815:2f64 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3033:0:0:0:6815:4dd8" [label="2606:4700:3033:0:0:0:6815:4dd8 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3033:0:0:0:6815:549a" [label="2606:4700:3033:0:0:0:6815:549a 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3033:0:0:0:ac43:82a0" [label="2606:4700:3033:0:0:0:ac43:82a0 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3033:0:0:0:ac43:9d2e" [label="2606:4700:3033:0:0:0:ac43:9d2e 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3033:0:0:0:ac43:a842" [label="2606:4700:3033:0:0:0:ac43:a842 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3033:0:0:0:ac43:c201" [label="2606:4700:3033:0:0:0:ac43:c201 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3034:0:0:0:6815:22f4" [label="2606:4700:3034:0:0:0:6815:22f4 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3034:0:0:0:6815:8cd" [label="2606:4700:3034:0:0:0:6815:8cd 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3034:0:0:0:ac43:ab74" [label="2606:4700:3034:0:0:0:ac43:ab74 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3034:0:0:0:ac43:c020" [label="2606:4700:3034:0:0:0:ac43:c020 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3034:0:0:0:ac43:d3e7" [label="2606:4700:3034:0:0:0:ac43:d3e7 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3035:0:0:0:6815:1d6b" [label="2606:4700:3035:0:0:0:6815:1d6b 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3035:0:0:0:6815:247a" [label="2606:4700:3035:0:0:0:6815:247a 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3035:0:0:0:6815:2499" [label="2606:4700:3035:0:0:0:6815:2499 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3035:0:0:0:6815:4223" [label="2606:4700:3035:0:0:0:6815:4223 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3035:0:0:0:6815:458b" [label="2606:4700:3035:0:0:0:6815:458b 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3035:0:0:0:ac43:aca2" [label="2606:4700:3035:0:0:0:ac43:aca2 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3035:0:0:0:ac43:d21b" [label="2606:4700:3035:0:0:0:ac43:d21b 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3036:0:0:0:6815:37c6" [label="2606:4700:3036:0:0:0:6815:37c6 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3036:0:0:0:6815:45e0" [label="2606:4700:3036:0:0:0:6815:45e0 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3036:0:0:0:6815:51f9" [label="2606:4700:3036:0:0:0:6815:51f9 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3036:0:0:0:6815:58dc" [label="2606:4700:3036:0:0:0:6815:58dc 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3036:0:0:0:6815:7b4" [label="2606:4700:3036:0:0:0:6815:7b4 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3036:0:0:0:ac43:c28f" [label="2606:4700:3036:0:0:0:ac43:c28f 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3036:0:0:0:ac43:d0fa" [label="2606:4700:3036:0:0:0:ac43:d0fa 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3036:0:0:0:ac43:d4a7" [label="2606:4700:3036:0:0:0:ac43:d4a7 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3036:0:0:0:ac43:d695" [label="2606:4700:3036:0:0:0:ac43:d695 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3037:0:0:0:6815:296a" [label="2606:4700:3037:0:0:0:6815:296a 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3037:0:0:0:6815:2d58" [label="2606:4700:3037:0:0:0:6815:2d58 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3037:0:0:0:ac43:90de" [label="2606:4700:3037:0:0:0:ac43:90de 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3037:0:0:0:ac43:928f" [label="2606:4700:3037:0:0:0:ac43:928f 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3037:0:0:0:ac43:c020" [label="2606:4700:3037:0:0:0:ac43:c020 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:3037:0:0:0:ac43:d21b" [label="2606:4700:3037:0:0:0:ac43:d21b 0", style="filled", fillcolor="#ffffff"];
+    "2606:4700:4401:0:0:0:ac40:93d1" [label="2606:4700:4401:0:0:0:ac40:93d1 0", style="filled", fillcolor="#ffffff"];
+    "net24:2606:4700::/24" [label="2606:4700::/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_46 {
+    label="Component 46: 52.98.179.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "52.98.179.104" [label="52.98.179.104 0", style="filled", fillcolor="#ffffff"];
+    "52.98.179.184" [label="52.98.179.184 0", style="filled", fillcolor="#ffffff"];
+    "52.98.179.216" [label="52.98.179.216 0", style="filled", fillcolor="#ffffff"];
+    "net24:52.98.179.0/24" [label="52.98.179.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_47 {
+    label="Component 47: 52.98.253.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "52.98.253.40" [label="52.98.253.40 0", style="filled", fillcolor="#ffffff"];
+    "52.98.253.8" [label="52.98.253.8 0", style="filled", fillcolor="#ffffff"];
+    "net24:52.98.253.0/24" [label="52.98.253.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_48 {
+    label="Component 48: 52.98.232.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "52.98.232.2" [label="52.98.232.2 0", style="filled", fillcolor="#ffffff"];
+    "52.98.232.50" [label="52.98.232.50 0", style="filled", fillcolor="#ffffff"];
+    "net24:52.98.232.0/24" [label="52.98.232.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_49 {
+    label="Component 49: 52.98.214.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "52.98.214.72" [label="52.98.214.72 0", style="filled", fillcolor="#ffffff"];
+    "52.98.214.8" [label="52.98.214.8 0", style="filled", fillcolor="#ffffff"];
+    "net24:52.98.214.0/24" [label="52.98.214.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_50 {
+    label="Component 50: 192.168.10.1";
+    fontsize=12;
+    color="black";
+    "192.168.10.194" [label="192.168.10.194 5", style="filled", fillcolor="#ffe2e2"];
+    "gw:192.168.10.1" [label="192.168.10.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_51 {
+    label="Component 51: 172.67.146.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "172.67.146.127" [label="172.67.146.127 0", style="filled", fillcolor="#ffffff"];
+    "172.67.146.143" [label="172.67.146.143 0", style="filled", fillcolor="#ffffff"];
+    "net24:172.67.146.0/24" [label="172.67.146.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_52 {
+    label="Component 52: 192.168.73.1";
+    fontsize=12;
+    color="black";
+    "192.168.73.13" [label="192.168.73.13 7", style="filled", fillcolor="#ffd6d6"];
+    "gw:192.168.73.1" [label="192.168.73.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_53 {
+    label="Component 53: goat-vm-subnet";
+    fontsize=12;
+    color="black";
+    "192.168.56.10" [label="192.168.56.10 0", style="filled", fillcolor="#ffffff"];
+    "192.168.56.100" [label="192.168.56.100 0", style="filled", fillcolor="#ffffff"];
+    "192.168.56.11" [label="192.168.56.11 0", style="filled", fillcolor="#ffffff"];
+    "192.168.56.12" [label="192.168.56.12 0", style="filled", fillcolor="#ffffff"];
+    "192.168.56.22" [label="192.168.56.22 0", style="filled", fillcolor="#ffffff"];
+    "192.168.56.23" [label="192.168.56.23 0", style="filled", fillcolor="#ffffff"];
+    "192.168.56.31" [label="192.168.56.31 0", style="filled", fillcolor="#ffffff"];
+    "192.168.56.32" [label="192.168.56.32 0", style="filled", fillcolor="#ffffff"];
+    "gw:goat-vm-subnet" [label="goat-vm-subnet", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_54 {
+    label="Component 54: sn-avd";
+    fontsize=12;
+    color="black";
+    "172.31.0.4" [label="172.31.0.4 0", style="filled", fillcolor="#ffffff"];
+    "172.31.0.5" [label="172.31.0.5 0", style="filled", fillcolor="#ffffff"];
+    "gw:sn-avd" [label="sn-avd", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_55 {
+    label="Component 55: 10.255.132.1";
+    fontsize=12;
+    color="black";
+    "10.255.132.187" [label="10.255.132.187 1", style="filled", fillcolor="#fff9f9"];
+    "gw:10.255.132.1" [label="10.255.132.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_56 {
+    label="Component 56: 10.255.142.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "10.255.142.33" [label="10.255.142.33 1", style="filled", fillcolor="#fff9f9"];
+    "net24:10.255.142.0/24" [label="10.255.142.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_57 {
+    label="Component 57: 10.255.141.0/24 (heuristic)";
+    fontsize=12;
+    color="black";
+    "10.255.141.31" [label="10.255.141.31 1", style="filled", fillcolor="#fff9f9"];
+    "10.255.141.32" [label="10.255.141.32 1", style="filled", fillcolor="#fff9f9"];
+    "net24:10.255.141.0/24" [label="10.255.141.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc"];
+  }
+
+  subgraph cluster_58 {
+    label="Component 58: 192.168.178.1";
+    fontsize=12;
+    color="black";
+    "192.168.178.28" [label="192.168.178.28 9", style="filled", fillcolor="#ffcbcb"];
+    "gw:192.168.178.1" [label="192.168.178.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_59 {
+    label="Component 59: 192.168.3.254";
+    fontsize=12;
+    color="black";
+    "192.168.2.246" [label="192.168.2.246 24", style="filled", fillcolor="#ff7373"];
+    "gw:192.168.3.254" [label="192.168.3.254", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_60 {
+    label="Component 60: 10.255.131.1";
+    fontsize=12;
+    color="black";
+    "10.255.131.143" [label="10.255.131.143 5", style="filled", fillcolor="#ffe2e2"];
+    "gw:10.255.131.1" [label="10.255.131.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_61 {
+    label="Component 61: 192.168.8.1";
+    fontsize=12;
+    color="black";
+    "192.168.8.5" [label="192.168.8.5 22", style="filled", fillcolor="#ff7f7f"];
+    "gw:192.168.8.1" [label="192.168.8.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  "192.168.32.2" [label="192.168.32.2 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:192.168.32.1" [label="192.168.32.1", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "192.168.68.68" [label="192.168.68.68 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:192.168.68.1" [label="192.168.68.1", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "192.168.255.5" [label="192.168.255.5 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:sn-avd-sac" [label="sn-avd-sac", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "10.0.1.4" [label="10.0.1.4 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:soc-itsm-subnet" [label="soc-itsm-subnet", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "10.1.0.12" [label="10.1.0.12 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:10.1.0.0/24" [label="10.1.0.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "103.1.183.133" [label="103.1.183.133 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:103.1.183.0/24" [label="103.1.183.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "103.43.75.86" [label="103.43.75.86 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:103.43.75.0/24" [label="103.43.75.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.18.40.47" [label="104.18.40.47 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.18.40.0/24" [label="104.18.40.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.20.22.47" [label="104.20.22.47 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.20.22.0/24" [label="104.20.22.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.20.24.40" [label="104.20.24.40 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.20.24.0/24" [label="104.20.24.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.20.47.243" [label="104.20.47.243 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.20.47.0/24" [label="104.20.47.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.26.108" [label="104.21.26.108 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.26.0/24" [label="104.21.26.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.29.107" [label="104.21.29.107 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.29.0/24" [label="104.21.29.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.34.244" [label="104.21.34.244 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.34.0/24" [label="104.21.34.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.39.112" [label="104.21.39.112 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.39.0/24" [label="104.21.39.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.41.106" [label="104.21.41.106 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.41.0/24" [label="104.21.41.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.45.88" [label="104.21.45.88 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.45.0/24" [label="104.21.45.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.47.100" [label="104.21.47.100 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.47.0/24" [label="104.21.47.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.55.198" [label="104.21.55.198 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.55.0/24" [label="104.21.55.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.66.35" [label="104.21.66.35 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.66.0/24" [label="104.21.66.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.7.180" [label="104.21.7.180 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.7.0/24" [label="104.21.7.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.77.216" [label="104.21.77.216 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.77.0/24" [label="104.21.77.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.8.205" [label="104.21.8.205 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.8.0/24" [label="104.21.8.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.84.154" [label="104.21.84.154 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.84.0/24" [label="104.21.84.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.21.88.220" [label="104.21.88.220 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.21.88.0/24" [label="104.21.88.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.26.10.106" [label="104.26.10.106 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.26.10.0/24" [label="104.26.10.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "104.26.11.106" [label="104.26.11.106 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:104.26.11.0/24" [label="104.26.11.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "107.191.57.62" [label="107.191.57.62 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:107.191.57.0/24" [label="107.191.57.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "128.199.225.57" [label="128.199.225.57 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:128.199.225.0/24" [label="128.199.225.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "13.211.201.138" [label="13.211.201.138 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:13.211.201.0/24" [label="13.211.201.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "13.211.91.107" [label="13.211.91.107 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:13.211.91.0/24" [label="13.211.91.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "13.70.72.33" [label="13.70.72.33 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:13.70.72.0/24" [label="13.70.72.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "13.74.111.192" [label="13.74.111.192 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:13.74.111.0/24" [label="13.74.111.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "136.243.123.133" [label="136.243.123.133 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:136.243.123.0/24" [label="136.243.123.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "149.28.170.186" [label="149.28.170.186 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:149.28.170.0/24" [label="149.28.170.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "149.28.172.25" [label="149.28.172.25 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:149.28.172.0/24" [label="149.28.172.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "15.197.148.33" [label="15.197.148.33 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:15.197.148.0/24" [label="15.197.148.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "152.115.142.138" [label="152.115.142.138 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:152.115.142.0/24" [label="152.115.142.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "152.115.143.90" [label="152.115.143.90 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:152.115.143.0/24" [label="152.115.143.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "152.115.200.186" [label="152.115.200.186 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:152.115.200.0/24" [label="152.115.200.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "170.187.131.209" [label="170.187.131.209 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:170.187.131.0/24" [label="170.187.131.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.104.14.252" [label="172.104.14.252 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.104.14.0/24" [label="172.104.14.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.64.147.209" [label="172.64.147.209 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.64.147.0/24" [label="172.64.147.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.64.80.1" [label="172.64.80.1 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.64.80.0/24" [label="172.64.80.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.66.134.98" [label="172.66.134.98 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.66.134.0/24" [label="172.66.134.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.66.136.152" [label="172.66.136.152 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.66.136.0/24" [label="172.66.136.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.66.146.238" [label="172.66.146.238 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.66.146.0/24" [label="172.66.146.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.66.159.122" [label="172.66.159.122 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.66.159.0/24" [label="172.66.159.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.66.161.241" [label="172.66.161.241 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.66.161.0/24" [label="172.66.161.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.130.160" [label="172.67.130.160 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.130.0/24" [label="172.67.130.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.137.38" [label="172.67.137.38 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.137.0/24" [label="172.67.137.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.144.222" [label="172.67.144.222 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.144.0/24" [label="172.67.144.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.149.229" [label="172.67.149.229 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.149.0/24" [label="172.67.149.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.153.194" [label="172.67.153.194 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.153.0/24" [label="172.67.153.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.155.216" [label="172.67.155.216 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.155.0/24" [label="172.67.155.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.157.46" [label="172.67.157.46 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.157.0/24" [label="172.67.157.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.168.66" [label="172.67.168.66 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.168.0/24" [label="172.67.168.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.171.116" [label="172.67.171.116 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.171.0/24" [label="172.67.171.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.172.162" [label="172.67.172.162 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.172.0/24" [label="172.67.172.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.192.32" [label="172.67.192.32 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.192.0/24" [label="172.67.192.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.196.117" [label="172.67.196.117 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.196.0/24" [label="172.67.196.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.208.250" [label="172.67.208.250 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.208.0/24" [label="172.67.208.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.210.27" [label="172.67.210.27 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.210.0/24" [label="172.67.210.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.211.231" [label="172.67.211.231 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.211.0/24" [label="172.67.211.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.212.167" [label="172.67.212.167 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.212.0/24" [label="172.67.212.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.214.149" [label="172.67.214.149 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.214.0/24" [label="172.67.214.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.68.164" [label="172.67.68.164 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.68.0/24" [label="172.67.68.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.71.249" [label="172.67.71.249 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.71.0/24" [label="172.67.71.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "172.67.73.82" [label="172.67.73.82 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:172.67.73.0/24" [label="172.67.73.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "173.255.221.194" [label="173.255.221.194 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:173.255.221.0/24" [label="173.255.221.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "174.129.25.170" [label="174.129.25.170 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:174.129.25.0/24" [label="174.129.25.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "176.9.106.11" [label="176.9.106.11 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:176.9.106.0/24" [label="176.9.106.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "185.199.108.153" [label="185.199.108.153 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:185.199.108.0/24" [label="185.199.108.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "185.199.109.153" [label="185.199.109.153 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:185.199.109.0/24" [label="185.199.109.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "185.199.110.153" [label="185.199.110.153 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:185.199.110.0/24" [label="185.199.110.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "185.199.111.153" [label="185.199.111.153 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:185.199.111.0/24" [label="185.199.111.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "185.3.93.228" [label="185.3.93.228 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:185.3.93.0/24" [label="185.3.93.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "192.168.255.4" [label="192.168.255.4 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:192.168.255.0/24" [label="192.168.255.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "20.105.232.10" [label="20.105.232.10 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:20.105.232.0/24" [label="20.105.232.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "20.5.199.223" [label="20.5.199.223 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:20.5.199.0/24" [label="20.5.199.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "202.22.156.133" [label="202.22.156.133 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:202.22.156.0/24" [label="202.22.156.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "207.148.83.48" [label="207.148.83.48 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:207.148.83.0/24" [label="207.148.83.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "212.237.249.17" [label="212.237.249.17 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:212.237.249.0/24" [label="212.237.249.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "3.25.119.180" [label="3.25.119.180 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:3.25.119.0/24" [label="3.25.119.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "3.33.130.190" [label="3.33.130.190 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:3.33.130.0/24" [label="3.33.130.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "34.208.151.104" [label="34.208.151.104 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:34.208.151.0/24" [label="34.208.151.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "34.210.230.184" [label="34.210.230.184 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:34.210.230.0/24" [label="34.210.230.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "34.211.241.158" [label="34.211.241.158 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:34.211.241.0/24" [label="34.211.241.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "34.211.93.170" [label="34.211.93.170 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:34.211.93.0/24" [label="34.211.93.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "34.215.157.228" [label="34.215.157.228 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:34.215.157.0/24" [label="34.215.157.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "34.218.168.190" [label="34.218.168.190 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:34.218.168.0/24" [label="34.218.168.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "35.160.27.234" [label="35.160.27.234 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:35.160.27.0/24" [label="35.160.27.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "4.200.115.2" [label="4.200.115.2 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:4.200.115.0/24" [label="4.200.115.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "44.233.66.55" [label="44.233.66.55 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:44.233.66.0/24" [label="44.233.66.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "44.237.59.92" [label="44.237.59.92 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:44.237.59.0/24" [label="44.237.59.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "44.239.148.36" [label="44.239.148.36 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:44.239.148.0/24" [label="44.239.148.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "45.32.191.116" [label="45.32.191.116 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:45.32.191.0/24" [label="45.32.191.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "45.33.14.122" [label="45.33.14.122 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:45.33.14.0/24" [label="45.33.14.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "45.63.31.226" [label="45.63.31.226 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:45.63.31.0/24" [label="45.63.31.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "45.64.60.8" [label="45.64.60.8 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:45.64.60.0/24" [label="45.64.60.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "45.77.50.200" [label="45.77.50.200 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:45.77.50.0/24" [label="45.77.50.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "45.79.81.153" [label="45.79.81.153 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:45.79.81.0/24" [label="45.79.81.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "5.179.89.74" [label="5.179.89.74 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:5.179.89.0/24" [label="5.179.89.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "5.56.153.194" [label="5.56.153.194 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:5.56.153.0/24" [label="5.56.153.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.26.114.48" [label="52.26.114.48 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.26.114.0/24" [label="52.26.114.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.41.87.179" [label="52.41.87.179 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.41.87.0/24" [label="52.41.87.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.62.80.135" [label="52.62.80.135 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.62.80.0/24" [label="52.62.80.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.97.179.200" [label="52.97.179.200 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.97.179.0/24" [label="52.97.179.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.97.183.194" [label="52.97.183.194 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.97.183.0/24" [label="52.97.183.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.97.201.82" [label="52.97.201.82 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.97.201.0/24" [label="52.97.201.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.97.218.88" [label="52.97.218.88 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.97.218.0/24" [label="52.97.218.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.98.208.8" [label="52.98.208.8 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.98.208.0/24" [label="52.98.208.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.98.212.216" [label="52.98.212.216 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.98.212.0/24" [label="52.98.212.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.98.223.168" [label="52.98.223.168 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.98.223.0/24" [label="52.98.223.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.98.231.242" [label="52.98.231.242 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.98.231.0/24" [label="52.98.231.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "52.98.252.120" [label="52.98.252.120 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:52.98.252.0/24" [label="52.98.252.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "54.252.34.160" [label="54.252.34.160 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:54.252.34.0/24" [label="54.252.34.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "54.79.9.134" [label="54.79.9.134 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:54.79.9.0/24" [label="54.79.9.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "64.191.90.69" [label="64.191.90.69 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:64.191.90.0/24" [label="64.191.90.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "66.96.239.149" [label="66.96.239.149 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:66.96.239.0/24" [label="66.96.239.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "77.66.21.147" [label="77.66.21.147 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:77.66.21.0/24" [label="77.66.21.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "82.192.175.46" [label="82.192.175.46 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:82.192.175.0/24" [label="82.192.175.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "83.151.142.82" [label="83.151.142.82 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:83.151.142.0/24" [label="83.151.142.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "87.116.0.234" [label="87.116.0.234 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:87.116.0.0/24" [label="87.116.0.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "87.49.147.247" [label="87.49.147.247 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:87.49.147.0/24" [label="87.49.147.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "87.49.43.247" [label="87.49.43.247 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:87.49.43.0/24" [label="87.49.43.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "87.49.45.103" [label="87.49.45.103 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:87.49.45.0/24" [label="87.49.45.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "93.176.75.10" [label="93.176.75.10 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:93.176.75.0/24" [label="93.176.75.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "93.191.155.240" [label="93.191.155.240 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:93.191.155.0/24" [label="93.191.155.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "93.191.158.48" [label="93.191.158.48 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:93.191.158.0/24" [label="93.191.158.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+  "97.107.135.178" [label="97.107.135.178 0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:97.107.135.0/24" [label="97.107.135.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+
+  "10.0.0.28" -> "gw:10.0.0.1" [color="red", penwidth=2];
+  "10.0.0.4" -> "gw:192.168.252.1" [color="gray40", penwidth=1];
+  "10.0.0.4" -> "gw:default" [color="gray40", penwidth=1];
+  "10.0.0.4" -> "gw:default" [color="gray40", penwidth=1];
+  "10.0.0.4" -> "gw:default" [color="gray40", penwidth=1];
+  "10.0.0.4" -> "net24:10.0.0.0/24" [color="gray40", penwidth=1];
+  "10.0.0.4" -> "net24:10.0.0.0/24" [color="gray40", penwidth=1];
+  "10.0.0.4" -> "net24:10.0.0.0/24" [color="gray40", penwidth=1];
+  "10.0.0.5" -> "gw:default" [color="gray40", penwidth=1];
+  "10.0.0.5" -> "net24:10.0.0.0/24" [color="gray40", penwidth=1];
+  "10.0.0.5" -> "net24:10.0.0.0/24" [color="gray40", penwidth=1];
+  "10.0.1.4" -> "gw:soc-itsm-subnet" [color="gray85", penwidth=1];
+  "10.1.0.12" -> "net24:10.1.0.0/24" [color="gray85", penwidth=1];
+  "10.1.0.4" -> "gw:default" [color="gray40", penwidth=1];
+  "10.2.0.4" -> "gw:default" [color="gray40", penwidth=1];
+  "10.255.131.143" -> "gw:10.255.131.1" [color="red", penwidth=2];
+  "10.255.132.187" -> "gw:10.255.132.1" [color="red", penwidth=2];
+  "10.255.141.31" -> "net24:10.255.141.0/24" [color="red", penwidth=2];
+  "10.255.141.32" -> "net24:10.255.141.0/24" [color="red", penwidth=2];
+  "10.255.142.33" -> "net24:10.255.142.0/24" [color="red", penwidth=2];
+  "10.3.0.4" -> "gw:default" [color="gray40", penwidth=1];
+  "103.1.183.133" -> "net24:103.1.183.0/24" [color="gray85", penwidth=1];
+  "103.43.75.86" -> "net24:103.43.75.0/24" [color="gray85", penwidth=1];
+  "104.18.40.47" -> "net24:104.18.40.0/24" [color="gray85", penwidth=1];
+  "104.20.22.47" -> "net24:104.20.22.0/24" [color="gray85", penwidth=1];
+  "104.20.24.40" -> "net24:104.20.24.0/24" [color="gray85", penwidth=1];
+  "104.20.47.243" -> "net24:104.20.47.0/24" [color="gray85", penwidth=1];
+  "104.21.26.108" -> "net24:104.21.26.0/24" [color="gray85", penwidth=1];
+  "104.21.29.107" -> "net24:104.21.29.0/24" [color="gray85", penwidth=1];
+  "104.21.34.244" -> "net24:104.21.34.0/24" [color="gray85", penwidth=1];
+  "104.21.36.122" -> "net24:104.21.36.0/24" [color="gray40", penwidth=1];
+  "104.21.36.153" -> "net24:104.21.36.0/24" [color="gray40", penwidth=1];
+  "104.21.39.112" -> "net24:104.21.39.0/24" [color="gray85", penwidth=1];
+  "104.21.41.106" -> "net24:104.21.41.0/24" [color="gray85", penwidth=1];
+  "104.21.45.88" -> "net24:104.21.45.0/24" [color="gray85", penwidth=1];
+  "104.21.47.100" -> "net24:104.21.47.0/24" [color="gray85", penwidth=1];
+  "104.21.55.198" -> "net24:104.21.55.0/24" [color="gray85", penwidth=1];
+  "104.21.66.35" -> "net24:104.21.66.0/24" [color="gray85", penwidth=1];
+  "104.21.69.139" -> "net24:104.21.69.0/24" [color="gray40", penwidth=1];
+  "104.21.69.224" -> "net24:104.21.69.0/24" [color="gray40", penwidth=1];
+  "104.21.7.180" -> "net24:104.21.7.0/24" [color="gray85", penwidth=1];
+  "104.21.77.216" -> "net24:104.21.77.0/24" [color="gray85", penwidth=1];
+  "104.21.8.205" -> "net24:104.21.8.0/24" [color="gray85", penwidth=1];
+  "104.21.81.243" -> "net24:104.21.81.0/24" [color="gray40", penwidth=1];
+  "104.21.81.249" -> "net24:104.21.81.0/24" [color="gray40", penwidth=1];
+  "104.21.81.61" -> "net24:104.21.81.0/24" [color="gray40", penwidth=1];
+  "104.21.84.154" -> "net24:104.21.84.0/24" [color="gray85", penwidth=1];
+  "104.21.88.220" -> "net24:104.21.88.0/24" [color="gray85", penwidth=1];
+  "104.26.10.106" -> "net24:104.26.10.0/24" [color="gray85", penwidth=1];
+  "104.26.11.106" -> "net24:104.26.11.0/24" [color="gray85", penwidth=1];
+  "104.26.14.3" -> "net24:104.26.14.0/24" [color="gray40", penwidth=1];
+  "104.26.14.90" -> "net24:104.26.14.0/24" [color="gray40", penwidth=1];
+  "104.26.15.3" -> "net24:104.26.15.0/24" [color="gray40", penwidth=1];
+  "104.26.15.90" -> "net24:104.26.15.0/24" [color="gray40", penwidth=1];
+  "107.191.57.62" -> "net24:107.191.57.0/24" [color="gray85", penwidth=1];
+  "128.199.225.57" -> "net24:128.199.225.0/24" [color="gray85", penwidth=1];
+  "13.211.201.138" -> "net24:13.211.201.0/24" [color="gray85", penwidth=1];
+  "13.211.91.107" -> "net24:13.211.91.0/24" [color="gray85", penwidth=1];
+  "13.70.72.33" -> "net24:13.70.72.0/24" [color="gray85", penwidth=1];
+  "13.74.111.192" -> "net24:13.74.111.0/24" [color="gray85", penwidth=1];
+  "136.243.123.133" -> "net24:136.243.123.0/24" [color="gray85", penwidth=1];
+  "149.28.170.186" -> "net24:149.28.170.0/24" [color="gray85", penwidth=1];
+  "149.28.172.25" -> "net24:149.28.172.0/24" [color="gray85", penwidth=1];
+  "149.28.173.76" -> "net24:149.28.173.0/24" [color="gray40", penwidth=1];
+  "149.28.173.88" -> "net24:149.28.173.0/24" [color="gray40", penwidth=1];
+  "15.197.148.33" -> "net24:15.197.148.0/24" [color="gray85", penwidth=1];
+  "152.115.105.118" -> "net24:152.115.105.0/24" [color="gray40", penwidth=1];
+  "152.115.105.134" -> "net24:152.115.105.0/24" [color="gray40", penwidth=1];
+  "152.115.105.226" -> "net24:152.115.105.0/24" [color="gray40", penwidth=1];
+  "152.115.105.230" -> "net24:152.115.105.0/24" [color="gray40", penwidth=1];
+  "152.115.106.2" -> "net24:152.115.106.0/24" [color="gray40", penwidth=1];
+  "152.115.106.22" -> "net24:152.115.106.0/24" [color="gray40", penwidth=1];
+  "152.115.137.10" -> "net24:152.115.137.0/24" [color="gray40", penwidth=1];
+  "152.115.137.170" -> "net24:152.115.137.0/24" [color="gray40", penwidth=1];
+  "152.115.137.74" -> "net24:152.115.137.0/24" [color="gray40", penwidth=1];
+  "152.115.142.138" -> "net24:152.115.142.0/24" [color="gray85", penwidth=1];
+  "152.115.143.90" -> "net24:152.115.143.0/24" [color="gray85", penwidth=1];
+  "152.115.200.186" -> "net24:152.115.200.0/24" [color="gray85", penwidth=1];
+  "152.115.221.70" -> "net24:152.115.221.0/24" [color="red", penwidth=2];
+  "170.187.131.209" -> "net24:170.187.131.0/24" [color="gray85", penwidth=1];
+  "172.104.14.252" -> "net24:172.104.14.0/24" [color="gray85", penwidth=1];
+  "172.16.0.4" -> "gw:snet-westeurope-1" [color="red", penwidth=2];
+  "172.16.0.4" -> "gw:snet-westeurope-1" [color="red", penwidth=2];
+  "172.17.0.4" -> "gw:snet-norwayeast-1" [color="red", penwidth=2];
+  "172.20.10.2" -> "gw:172.20.10.1" [color="red", penwidth=2];
+  "172.20.10.8" -> "gw:172.20.10.1" [color="gray40", penwidth=1];
+  "172.31.0.4" -> "gw:sn-avd" [color="gray40", penwidth=1];
+  "172.31.0.5" -> "gw:sn-avd" [color="gray40", penwidth=1];
+  "172.64.147.209" -> "net24:172.64.147.0/24" [color="gray85", penwidth=1];
+  "172.64.80.1" -> "net24:172.64.80.0/24" [color="gray85", penwidth=1];
+  "172.66.134.98" -> "net24:172.66.134.0/24" [color="gray85", penwidth=1];
+  "172.66.136.152" -> "net24:172.66.136.0/24" [color="gray85", penwidth=1];
+  "172.66.146.238" -> "net24:172.66.146.0/24" [color="gray85", penwidth=1];
+  "172.66.159.122" -> "net24:172.66.159.0/24" [color="gray85", penwidth=1];
+  "172.66.161.241" -> "net24:172.66.161.0/24" [color="gray85", penwidth=1];
+  "172.67.130.160" -> "net24:172.67.130.0/24" [color="gray85", penwidth=1];
+  "172.67.137.38" -> "net24:172.67.137.0/24" [color="gray85", penwidth=1];
+  "172.67.144.222" -> "net24:172.67.144.0/24" [color="gray85", penwidth=1];
+  "172.67.146.127" -> "net24:172.67.146.0/24" [color="gray40", penwidth=1];
+  "172.67.146.143" -> "net24:172.67.146.0/24" [color="gray40", penwidth=1];
+  "172.67.149.229" -> "net24:172.67.149.0/24" [color="gray85", penwidth=1];
+  "172.67.153.194" -> "net24:172.67.153.0/24" [color="gray85", penwidth=1];
+  "172.67.155.216" -> "net24:172.67.155.0/24" [color="gray85", penwidth=1];
+  "172.67.157.46" -> "net24:172.67.157.0/24" [color="gray85", penwidth=1];
+  "172.67.168.66" -> "net24:172.67.168.0/24" [color="gray85", penwidth=1];
+  "172.67.171.116" -> "net24:172.67.171.0/24" [color="gray85", penwidth=1];
+  "172.67.172.162" -> "net24:172.67.172.0/24" [color="gray85", penwidth=1];
+  "172.67.192.32" -> "net24:172.67.192.0/24" [color="gray85", penwidth=1];
+  "172.67.194.1" -> "net24:172.67.194.0/24" [color="gray40", penwidth=1];
+  "172.67.194.143" -> "net24:172.67.194.0/24" [color="gray40", penwidth=1];
+  "172.67.196.117" -> "net24:172.67.196.0/24" [color="gray85", penwidth=1];
+  "172.67.208.250" -> "net24:172.67.208.0/24" [color="gray85", penwidth=1];
+  "172.67.210.27" -> "net24:172.67.210.0/24" [color="gray85", penwidth=1];
+  "172.67.211.231" -> "net24:172.67.211.0/24" [color="gray85", penwidth=1];
+  "172.67.212.167" -> "net24:172.67.212.0/24" [color="gray85", penwidth=1];
+  "172.67.214.149" -> "net24:172.67.214.0/24" [color="gray85", penwidth=1];
+  "172.67.68.164" -> "net24:172.67.68.0/24" [color="gray85", penwidth=1];
+  "172.67.71.249" -> "net24:172.67.71.0/24" [color="gray85", penwidth=1];
+  "172.67.73.82" -> "net24:172.67.73.0/24" [color="gray85", penwidth=1];
+  "173.255.221.194" -> "net24:173.255.221.0/24" [color="gray85", penwidth=1];
+  "174.129.25.170" -> "net24:174.129.25.0/24" [color="gray85", penwidth=1];
+  "176.9.106.11" -> "net24:176.9.106.0/24" [color="gray85", penwidth=1];
+  "18.239.50.109" -> "net24:18.239.50.0/24" [color="gray40", penwidth=1];
+  "18.239.50.122" -> "net24:18.239.50.0/24" [color="gray40", penwidth=1];
+  "18.239.50.14" -> "net24:18.239.50.0/24" [color="gray40", penwidth=1];
+  "18.239.50.54" -> "net24:18.239.50.0/24" [color="gray40", penwidth=1];
+  "18.64.211.23" -> "net24:18.64.211.0/24" [color="gray40", penwidth=1];
+  "18.64.211.59" -> "net24:18.64.211.0/24" [color="gray40", penwidth=1];
+  "18.64.211.91" -> "net24:18.64.211.0/24" [color="gray40", penwidth=1];
+  "18.64.211.96" -> "net24:18.64.211.0/24" [color="gray40", penwidth=1];
+  "185.199.108.153" -> "net24:185.199.108.0/24" [color="gray85", penwidth=1];
+  "185.199.109.153" -> "net24:185.199.109.0/24" [color="gray85", penwidth=1];
+  "185.199.110.153" -> "net24:185.199.110.0/24" [color="gray85", penwidth=1];
+  "185.199.111.153" -> "net24:185.199.111.0/24" [color="gray85", penwidth=1];
+  "185.3.93.228" -> "net24:185.3.93.0/24" [color="gray85", penwidth=1];
+  "188.114.96.0" -> "net24:188.114.96.0/24" [color="gray40", penwidth=1];
+  "188.114.96.3" -> "net24:188.114.96.0/24" [color="gray40", penwidth=1];
+  "188.114.97.0" -> "net24:188.114.97.0/24" [color="gray40", penwidth=1];
+  "188.114.97.3" -> "net24:188.114.97.0/24" [color="gray40", penwidth=1];
+  "192.168.0.159" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.0.175" -> "gw:192.168.0.1" [color="red", penwidth=2];
+  "192.168.0.182" -> "gw:192.168.252.1" [color="gray40", penwidth=1];
+  "192.168.0.194" -> "gw:192.168.0.1" [color="gray40", penwidth=1];
+  "192.168.0.243" -> "gw:192.168.0.1" [color="red", penwidth=2];
+  "192.168.0.245" -> "gw:192.168.0.1" [color="red", penwidth=2];
+  "192.168.0.30" -> "gw:192.168.0.1" [color="red", penwidth=2];
+  "192.168.0.36" -> "gw:default1" [color="gray40", penwidth=1];
+  "192.168.0.4" -> "gw:default1" [color="gray40", penwidth=1];
+  "192.168.0.77" -> "gw:192.168.0.1" [color="red", penwidth=2];
+  "192.168.1.103" -> "gw:10.27.0.1" [color="red", penwidth=2];
+  "192.168.1.11" -> "gw:172.20.10.1" [color="red", penwidth=2];
+  "192.168.1.11" -> "net24:192.168.1.0/24" [color="red", penwidth=2];
+  "192.168.1.11" -> "net24:192.168.1.0/24" [color="red", penwidth=2];
+  "192.168.1.11" -> "net24:192.168.1.0/24" [color="red", penwidth=2];
+  "192.168.1.175" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.1.195" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.1.236" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.1.238" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.1.241" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.1.36" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.1.39" -> "gw:192.168.1.254" [color="red", penwidth=2];
+  "192.168.1.61" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.1.76" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.1.86" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.10.194" -> "gw:192.168.10.1" [color="red", penwidth=2];
+  "192.168.178.28" -> "gw:192.168.178.1" [color="red", penwidth=2];
+  "192.168.2.246" -> "gw:192.168.3.254" [color="red", penwidth=2];
+  "192.168.252.117" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.252.129" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.252.129" -> "net24:192.168.252.0/24" [color="red", penwidth=2];
+  "192.168.252.131" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.252.172" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.252.201" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.252.201" -> "net24:192.168.252.0/24" [color="red", penwidth=2];
+  "192.168.252.209" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.252.236" -> "gw:192.168.0.1" [color="red", penwidth=2];
+  "192.168.252.252" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.252.50" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.252.50" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.253.150" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.253.151" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.253.16" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.253.194" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.253.198" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.253.211" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.253.22" -> "gw:192.168.1.1" [color="red", penwidth=2];
+  "192.168.253.51" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.255.4" -> "net24:192.168.255.0/24" [color="gray85", penwidth=1];
+  "192.168.255.5" -> "gw:sn-avd-sac" [color="gray85", penwidth=1];
+  "192.168.3.133" -> "gw:192.168.3.1" [color="red", penwidth=2];
+  "192.168.3.145" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.3.154" -> "gw:192.168.3.1" [color="red", penwidth=2];
+  "192.168.3.160" -> "gw:192.168.3.1" [color="red", penwidth=2];
+  "192.168.3.30" -> "gw:192.168.252.1" [color="red", penwidth=2];
+  "192.168.3.30" -> "net24:192.168.3.0/24" [color="red", penwidth=2];
+  "192.168.3.33" -> "gw:100.82.210.1" [color="red", penwidth=2];
+  "192.168.32.2" -> "gw:192.168.32.1" [color="gray85", penwidth=1];
+  "192.168.56.10" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.10" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.100" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.100" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.11" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.11" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.12" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.12" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.22" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.22" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.23" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.23" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.31" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.56.32" -> "gw:goat-vm-subnet" [color="gray40", penwidth=1];
+  "192.168.68.68" -> "gw:192.168.68.1" [color="gray85", penwidth=1];
+  "192.168.73.13" -> "gw:192.168.73.1" [color="red", penwidth=2];
+  "192.168.73.17" -> "gw:172.20.10.1" [color="red", penwidth=2];
+  "192.168.8.5" -> "gw:192.168.8.1" [color="red", penwidth=2];
+  "192.168.88.21" -> "gw:192.168.88.1" [color="red", penwidth=2];
+  "20.105.232.10" -> "net24:20.105.232.0/24" [color="gray85", penwidth=1];
+  "20.190.181.19" -> "net24:20.190.181.0/24" [color="gray40", penwidth=1];
+  "20.190.181.21" -> "net24:20.190.181.0/24" [color="gray40", penwidth=1];
+  "20.190.181.22" -> "net24:20.190.181.0/24" [color="gray40", penwidth=1];
+  "20.5.199.223" -> "net24:20.5.199.0/24" [color="gray85", penwidth=1];
+  "202.0.156.100" -> "net24:202.0.156.0/24" [color="gray40", penwidth=1];
+  "202.0.156.20" -> "net24:202.0.156.0/24" [color="gray40", penwidth=1];
+  "202.0.156.9" -> "net24:202.0.156.0/24" [color="gray40", penwidth=1];
+  "202.0.157.116" -> "net24:202.0.157.0/24" [color="gray40", penwidth=1];
+  "202.0.157.24" -> "net24:202.0.157.0/24" [color="gray40", penwidth=1];
+  "202.0.157.3" -> "net24:202.0.157.0/24" [color="gray40", penwidth=1];
+  "202.0.157.6" -> "net24:202.0.157.0/24" [color="gray40", penwidth=1];
+  "202.0.159.15" -> "net24:202.0.159.0/24" [color="gray40", penwidth=1];
+  "202.0.159.240" -> "net24:202.0.159.0/24" [color="gray40", penwidth=1];
+  "202.22.156.133" -> "net24:202.22.156.0/24" [color="gray85", penwidth=1];
+  "207.148.83.48" -> "net24:207.148.83.0/24" [color="gray85", penwidth=1];
+  "212.237.249.17" -> "net24:212.237.249.0/24" [color="gray85", penwidth=1];
+  "2600:9000:20ab:0:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:1e00:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:2600:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:3400:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:3a00:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:5200:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:5c00:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:600:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:6200:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:6400:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:6800:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:6c00:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:6e00:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:7000:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:7800:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:7a00:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:800:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:8400:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:b000:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:b400:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:b800:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:be00:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:c600:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:cc00:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:d600:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:e000:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:e600:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2600:9000:20ab:fc00:10:e7af:8500:93a1" -> "net24:2600:9000::/24" [color="gray40", penwidth=1];
+  "2603:1026:207:177:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:207:18b:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:3000:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:3030:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:3031:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:3031:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:5818:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:5818:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:581a:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:581b:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:581b:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:6024:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:6026:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:7065:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:7067:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:7069:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:706a:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:706b:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:7072:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:7073:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:7075:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:7076:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:7077:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:7078:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:7079:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:707c:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:707d:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:707d:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c03:707e:0:0:0:8" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c0d:1001:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c0d:1003:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c0d:100b:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c0d:1027:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c0d:2a:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c0d:71:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c0d:73:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1026:c0d:74:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1027:1:28:0:0:0:0" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1027:1:28:0:0:0:14" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1027:1:28:0:0:0:15" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1027:1:28:0:0:0:16" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1027:1:28:0:0:0:17" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1027:1:28:0:0:0:18" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1027:1:28:0:0:0:19" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1027:1:28:0:0:0:2" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1027:1:28:0:0:0:3" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2603:1027:1:28:0:0:0:b" -> "net24:2603:1000::/24" [color="gray40", penwidth=1];
+  "2606:4700:10:0:0:0:6814:162f" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:10:0:0:0:6814:1828" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:10:0:0:0:6814:2ff3" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:10:0:0:0:ac42:8662" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:10:0:0:0:ac42:8898" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:10:0:0:0:ac42:92ee" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:10:0:0:0:ac42:9f7a" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:10:0:0:0:ac42:a1f1" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:130:436c:6f75:6466:6c61:7265" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:20:0:0:0:681a:a6a" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:20:0:0:0:681a:b6a" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:20:0:0:0:681a:e03" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:20:0:0:0:681a:e5a" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:20:0:0:0:681a:f03" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:20:0:0:0:681a:f5a" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:20:0:0:0:ac43:44a4" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:20:0:0:0:ac43:47f9" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:20:0:0:0:ac43:4952" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3030:0:0:0:6815:51f3" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3030:0:0:0:ac43:927f" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3030:0:0:0:ac43:95e5" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3030:0:0:0:ac43:9bd8" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3031:0:0:0:6815:4223" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3031:0:0:0:6815:513d" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3031:0:0:0:6815:51f3" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3031:0:0:0:ac43:8926" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3031:0:0:0:ac43:c475" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3032:0:0:0:6815:2770" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3032:0:0:0:ac43:99c2" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3032:0:0:0:ac43:9bd8" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3033:0:0:0:6815:1a6c" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3033:0:0:0:6815:2f64" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3033:0:0:0:6815:4dd8" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3033:0:0:0:6815:549a" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3033:0:0:0:ac43:82a0" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3033:0:0:0:ac43:9d2e" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3033:0:0:0:ac43:a842" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3033:0:0:0:ac43:c201" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3034:0:0:0:6815:22f4" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3034:0:0:0:6815:8cd" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3034:0:0:0:ac43:ab74" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3034:0:0:0:ac43:c020" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3034:0:0:0:ac43:d3e7" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3035:0:0:0:6815:1d6b" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3035:0:0:0:6815:247a" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3035:0:0:0:6815:2499" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3035:0:0:0:6815:4223" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3035:0:0:0:6815:458b" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3035:0:0:0:ac43:aca2" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3035:0:0:0:ac43:d21b" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3036:0:0:0:6815:37c6" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3036:0:0:0:6815:45e0" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3036:0:0:0:6815:51f9" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3036:0:0:0:6815:58dc" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3036:0:0:0:6815:7b4" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3036:0:0:0:ac43:c28f" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3036:0:0:0:ac43:d0fa" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3036:0:0:0:ac43:d4a7" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3036:0:0:0:ac43:d695" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3037:0:0:0:6815:296a" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3037:0:0:0:6815:2d58" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3037:0:0:0:ac43:90de" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3037:0:0:0:ac43:928f" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3037:0:0:0:ac43:c020" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:3037:0:0:0:ac43:d21b" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:4700:4401:0:0:0:ac40:93d1" -> "net24:2606:4700::/24" [color="gray40", penwidth=1];
+  "2606:50c0:8000:0:0:0:0:153" -> "net24:2606:5000::/24" [color="gray40", penwidth=1];
+  "2606:50c0:8001:0:0:0:0:153" -> "net24:2606:5000::/24" [color="gray40", penwidth=1];
+  "2606:50c0:8002:0:0:0:0:153" -> "net24:2606:5000::/24" [color="gray40", penwidth=1];
+  "2606:50c0:8003:0:0:0:0:153" -> "net24:2606:5000::/24" [color="gray40", penwidth=1];
+  "2a06:98c1:310d:0:0:0:6812:282f" -> "net24:2a06:9800::/24" [color="gray40", penwidth=1];
+  "2a06:98c1:3120:0:0:0:0:0" -> "net24:2a06:9800::/24" [color="gray40", penwidth=1];
+  "2a06:98c1:3120:0:0:0:0:3" -> "net24:2a06:9800::/24" [color="gray40", penwidth=1];
+  "2a06:98c1:3121:0:0:0:0:0" -> "net24:2a06:9800::/24" [color="gray40", penwidth=1];
+  "2a06:98c1:3121:0:0:0:0:3" -> "net24:2a06:9800::/24" [color="gray40", penwidth=1];
+  "3.25.119.180" -> "net24:3.25.119.0/24" [color="gray85", penwidth=1];
+  "3.33.130.190" -> "net24:3.33.130.0/24" [color="gray85", penwidth=1];
+  "34.208.151.104" -> "net24:34.208.151.0/24" [color="gray85", penwidth=1];
+  "34.210.230.184" -> "net24:34.210.230.0/24" [color="gray85", penwidth=1];
+  "34.211.241.158" -> "net24:34.211.241.0/24" [color="gray85", penwidth=1];
+  "34.211.93.170" -> "net24:34.211.93.0/24" [color="gray85", penwidth=1];
+  "34.215.157.228" -> "net24:34.215.157.0/24" [color="gray85", penwidth=1];
+  "34.218.168.190" -> "net24:34.218.168.0/24" [color="gray85", penwidth=1];
+  "35.160.27.234" -> "net24:35.160.27.0/24" [color="gray85", penwidth=1];
+  "4.200.115.2" -> "net24:4.200.115.0/24" [color="gray85", penwidth=1];
+  "40.126.53.0" -> "net24:40.126.53.0/24" [color="gray40", penwidth=1];
+  "40.126.53.1" -> "net24:40.126.53.0/24" [color="gray40", penwidth=1];
+  "40.126.53.2" -> "net24:40.126.53.0/24" [color="gray40", penwidth=1];
+  "40.126.53.23" -> "net24:40.126.53.0/24" [color="gray40", penwidth=1];
+  "40.126.53.3" -> "net24:40.126.53.0/24" [color="gray40", penwidth=1];
+  "40.126.53.4" -> "net24:40.126.53.0/24" [color="gray40", penwidth=1];
+  "40.126.53.5" -> "net24:40.126.53.0/24" [color="gray40", penwidth=1];
+  "40.99.149.104" -> "net24:40.99.149.0/24" [color="gray40", penwidth=1];
+  "40.99.149.136" -> "net24:40.99.149.0/24" [color="gray40", penwidth=1];
+  "40.99.204.104" -> "net24:40.99.204.0/24" [color="gray40", penwidth=1];
+  "40.99.204.114" -> "net24:40.99.204.0/24" [color="gray40", penwidth=1];
+  "40.99.204.130" -> "net24:40.99.204.0/24" [color="gray40", penwidth=1];
+  "40.99.204.146" -> "net24:40.99.204.0/24" [color="gray40", penwidth=1];
+  "40.99.204.162" -> "net24:40.99.204.0/24" [color="gray40", penwidth=1];
+  "40.99.204.178" -> "net24:40.99.204.0/24" [color="gray40", penwidth=1];
+  "40.99.204.66" -> "net24:40.99.204.0/24" [color="gray40", penwidth=1];
+  "40.99.204.72" -> "net24:40.99.204.0/24" [color="gray40", penwidth=1];
+  "40.99.205.18" -> "net24:40.99.205.0/24" [color="gray40", penwidth=1];
+  "40.99.205.2" -> "net24:40.99.205.0/24" [color="gray40", penwidth=1];
+  "40.99.205.34" -> "net24:40.99.205.0/24" [color="gray40", penwidth=1];
+  "40.99.205.40" -> "net24:40.99.205.0/24" [color="gray40", penwidth=1];
+  "44.233.66.55" -> "net24:44.233.66.0/24" [color="gray85", penwidth=1];
+  "44.237.59.92" -> "net24:44.237.59.0/24" [color="gray85", penwidth=1];
+  "44.239.148.36" -> "net24:44.239.148.0/24" [color="gray85", penwidth=1];
+  "45.32.191.116" -> "net24:45.32.191.0/24" [color="gray85", penwidth=1];
+  "45.33.14.122" -> "net24:45.33.14.0/24" [color="gray85", penwidth=1];
+  "45.63.31.226" -> "net24:45.63.31.0/24" [color="gray85", penwidth=1];
+  "45.64.60.8" -> "net24:45.64.60.0/24" [color="gray85", penwidth=1];
+  "45.77.50.200" -> "net24:45.77.50.0/24" [color="gray85", penwidth=1];
+  "45.79.81.153" -> "net24:45.79.81.0/24" [color="gray85", penwidth=1];
+  "5.179.89.74" -> "net24:5.179.89.0/24" [color="gray85", penwidth=1];
+  "5.56.153.194" -> "net24:5.56.153.0/24" [color="gray85", penwidth=1];
+  "52.26.114.48" -> "net24:52.26.114.0/24" [color="gray85", penwidth=1];
+  "52.41.87.179" -> "net24:52.41.87.0/24" [color="gray85", penwidth=1];
+  "52.62.80.135" -> "net24:52.62.80.0/24" [color="gray85", penwidth=1];
+  "52.97.179.200" -> "net24:52.97.179.0/24" [color="gray85", penwidth=1];
+  "52.97.183.194" -> "net24:52.97.183.0/24" [color="gray85", penwidth=1];
+  "52.97.200.136" -> "net24:52.97.200.0/24" [color="gray40", penwidth=1];
+  "52.97.200.146" -> "net24:52.97.200.0/24" [color="gray40", penwidth=1];
+  "52.97.200.168" -> "net24:52.97.200.0/24" [color="gray40", penwidth=1];
+  "52.97.201.82" -> "net24:52.97.201.0/24" [color="gray85", penwidth=1];
+  "52.97.218.88" -> "net24:52.97.218.0/24" [color="gray85", penwidth=1];
+  "52.97.250.194" -> "net24:52.97.250.0/24" [color="gray40", penwidth=1];
+  "52.97.250.242" -> "net24:52.97.250.0/24" [color="gray40", penwidth=1];
+  "52.98.179.104" -> "net24:52.98.179.0/24" [color="gray40", penwidth=1];
+  "52.98.179.184" -> "net24:52.98.179.0/24" [color="gray40", penwidth=1];
+  "52.98.179.216" -> "net24:52.98.179.0/24" [color="gray40", penwidth=1];
+  "52.98.208.8" -> "net24:52.98.208.0/24" [color="gray85", penwidth=1];
+  "52.98.212.216" -> "net24:52.98.212.0/24" [color="gray85", penwidth=1];
+  "52.98.213.184" -> "net24:52.98.213.0/24" [color="gray40", penwidth=1];
+  "52.98.213.40" -> "net24:52.98.213.0/24" [color="gray40", penwidth=1];
+  "52.98.214.72" -> "net24:52.98.214.0/24" [color="gray40", penwidth=1];
+  "52.98.214.8" -> "net24:52.98.214.0/24" [color="gray40", penwidth=1];
+  "52.98.223.168" -> "net24:52.98.223.0/24" [color="gray85", penwidth=1];
+  "52.98.231.242" -> "net24:52.98.231.0/24" [color="gray85", penwidth=1];
+  "52.98.232.2" -> "net24:52.98.232.0/24" [color="gray40", penwidth=1];
+  "52.98.232.50" -> "net24:52.98.232.0/24" [color="gray40", penwidth=1];
+  "52.98.252.120" -> "net24:52.98.252.0/24" [color="gray85", penwidth=1];
+  "52.98.253.40" -> "net24:52.98.253.0/24" [color="gray40", penwidth=1];
+  "52.98.253.8" -> "net24:52.98.253.0/24" [color="gray40", penwidth=1];
+  "54.252.34.160" -> "net24:54.252.34.0/24" [color="gray85", penwidth=1];
+  "54.79.9.134" -> "net24:54.79.9.0/24" [color="gray85", penwidth=1];
+  "64.191.90.69" -> "net24:64.191.90.0/24" [color="gray85", penwidth=1];
+  "66.96.239.149" -> "net24:66.96.239.0/24" [color="gray85", penwidth=1];
+  "77.233.250.14" -> "net24:77.233.250.0/24" [color="red", penwidth=2];
+  "77.66.21.147" -> "net24:77.66.21.0/24" [color="gray85", penwidth=1];
+  "82.192.175.46" -> "net24:82.192.175.0/24" [color="gray85", penwidth=1];
+  "83.151.142.82" -> "net24:83.151.142.0/24" [color="gray85", penwidth=1];
+  "87.116.0.234" -> "net24:87.116.0.0/24" [color="gray85", penwidth=1];
+  "87.49.147.247" -> "net24:87.49.147.0/24" [color="gray85", penwidth=1];
+  "87.49.43.247" -> "net24:87.49.43.0/24" [color="gray85", penwidth=1];
+  "87.49.45.103" -> "net24:87.49.45.0/24" [color="gray85", penwidth=1];
+  "93.176.75.10" -> "net24:93.176.75.0/24" [color="gray85", penwidth=1];
+  "93.191.155.240" -> "net24:93.191.155.0/24" [color="gray85", penwidth=1];
+  "93.191.158.48" -> "net24:93.191.158.0/24" [color="gray85", penwidth=1];
+  "97.107.135.178" -> "net24:97.107.135.0/24" [color="gray85", penwidth=1];
+}

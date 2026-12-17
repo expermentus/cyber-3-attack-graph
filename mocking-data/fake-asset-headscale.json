@@ -1,0 +1,137 @@
+{
+    "id": 377907594,
+    "assetUUID": "ce56030f-2a91-40e4-b706-41bb67c1aaad",
+    "ip": "10.3.0.4",
+    "hostId": null,
+    "netbiosName": null,
+    "externalAttack": false,
+    "truRisk": null,
+    "assetRisk": null,
+    "lastBootTime": null,
+    "softwareList": [],
+    "serviceList": [],
+    "acs": 3.0,
+    "network": [
+      {
+        "hostname": "srv-headscale",
+        "addressIpV4": "40.85.139.191, 10.3.0.4",
+        "addressIpV6": null,
+        "macAddress": "00-0D-3A-B8-1A-2E",
+        "interfaceName": "srv-headscale644",
+        "dnsAddress": null,
+        "gatewayAddress": "",
+        "manufacturer": "Microsoft",
+        "macVendorIntroDate": 1054425600000,
+        "netmask": null,
+        "type": "PUBLIC",
+        "addresses": null
+      }
+    ],
+    "vmNetwork": {
+      "imageOffer": "0001-com-ubuntu-server-focal",
+      "imagePublisher": "canonical",
+      "imageVersion": "latest",
+      "location": "northeurope",
+      "macAddress": "00-0D-3A-B8-1A-2E",
+      "name": "srv-headscale",
+      "platform": "Linux",
+      "privateIpAddress": "10.3.0.4",
+      "publicIpAddress": "40.85.139.191",
+      "resourceGroupName": "Bilal-RG",
+      "size": "Standard_D4s_v3",
+      "state": "DEALLOCATED",
+      "subnet": "default",
+      "subscriptionId": "df53b371-530a-422b-93c1-1ce2deeb0395",
+      "virtualNetwork": "phish-vnet",
+      "vmId": "daef8d5d-ab16-4008-a77e-00cae411f138"
+    },
+    "ports": [],
+    "detections": [
+      {
+        "UNIQUE_VULN_ID": "4380011965",
+        "QID": "387154",
+        "TYPE": "Confirmed",
+        "SEVERITY": "4",
+        "SSL": "0",
+        "RESULTS": "Application Name\tVersion\tLocation\t\nPython\t 3.9.6\t /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app",
+        "STATUS": "Active",
+        "FIRST_FOUND_DATETIME": "2026-07-02T19:29:50Z",
+        "LAST_FOUND_DATETIME": "2026-09-20T15:59:28Z",
+        "TIMES_FOUND": "201",
+        "LAST_TEST_DATETIME": "2026-09-20T15:59:28Z",
+        "LAST_UPDATE_DATETIME": "2026-09-20T15:59:28Z",
+        "IS_IGNORED": "0",
+        "IS_DISABLED": "0",
+        "LAST_PROCESSED_DATETIME": "2026-09-20T15:59:28Z",
+        "CVE": [
+          "CVE-2024-12718",
+          "CVE-2025-4138",
+          "CVE-2025-4330",
+          "CVE-2025-4517"
+        ],
+        "CVSS_VECTOR": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+        "CVSS3_VECTOR": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+        "CVSS_TEMPORAL": "8.4",
+        "cti": [
+          "Exploit_Public",
+          "High_Lateral_Movement",
+          "High_Data_Loss"
+        ],
+        "TITLE": "Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517)",
+        "CATEGORY": "Local",
+        "SOFTWARE": [
+          "python"
+        ],
+        "INFERRED_PORTS": [
+          {
+            "port": 8000,
+            "protocol": "tcp",
+            "service": "python"
+          }
+        ]
+      },
+      {
+        "UNIQUE_VULN_ID": "4380011965",
+        "QID": "387154",
+        "TYPE": "Confirmed",
+        "SEVERITY": "4",
+        "SSL": "0",
+        "RESULTS": "Application Name\tVersion\tLocation\t\nPython\t 3.9.6\t /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app",
+        "STATUS": "Active",
+        "FIRST_FOUND_DATETIME": "2026-07-02T19:29:50Z",
+        "LAST_FOUND_DATETIME": "2026-09-20T15:59:28Z",
+        "TIMES_FOUND": "201",
+        "LAST_TEST_DATETIME": "2026-09-20T15:59:28Z",
+        "LAST_UPDATE_DATETIME": "2026-09-20T15:59:28Z",
+        "IS_IGNORED": "0",
+        "IS_DISABLED": "0",
+        "LAST_PROCESSED_DATETIME": "2026-09-20T15:59:28Z",
+        "CVE": [
+          "CVE-2024-12718",
+          "CVE-2025-4138",
+          "CVE-2025-4330",
+          "CVE-2025-4517"
+        ],
+        "CVSS_VECTOR": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+        "CVSS3_VECTOR": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+        "CVSS_TEMPORAL": "8.4",
+        "cti": [
+          "Exploit_Public",
+          "High_Lateral_Movement",
+          "High_Data_Loss"
+        ],
+        "TITLE": "Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517)",
+        "CATEGORY": "Local",
+        "SOFTWARE": [
+          "python"
+        ],
+        "INFERRED_PORTS": [
+          {
+            "port": 8000,
+            "protocol": "tcp",
+            "service": "python"
+          }
+        ]
+      }
+    ]
+  }

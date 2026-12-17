@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {"from": "192.168.1.1",   "to": "192.168.252.1", "bidirectional": true,  "ports": [443, 8000, 445]},
+    {"from": "192.168.252.1", "to": "192.168.0.1",   "bidirectional": false, "ports": [135, 445, 3389]},
+    {"from": "192.168.73.1",  "to": "192.168.252.1", "bidirectional": false, "ports": [445, 8000]},
+    {"from": "192.168.88.1",  "to": "192.168.252.1", "bidirectional": false, "ports": [445, 8000]},
+    {"from": "192.168.8.1",   "to": "192.168.1.1",   "bidirectional": true,  "ports": [443, 8000]},
+    {"from": "10.0.0.1",      "to": "10.255.132.1",  "bidirectional": true,  "ports": [22, 443, 8000]},
+    {"from": "10.255.132.1",  "to": "192.168.1.1",   "bidirectional": false, "ports": [443, 8000]},
+    {"from": "192.168.252.1", "to": "default",       "to_resourceGroupName": "bilal-rg", "bidirectional": false, "ports": [443, 8000]},
+    {"from": "192.168.50.1",  "to": "10.0.0.1",      "bidirectional": false, "ports": [443, 8000]}
+  ]
+}

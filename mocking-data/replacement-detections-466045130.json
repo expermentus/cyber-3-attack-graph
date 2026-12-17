@@ -1,0 +1,124 @@
+[
+      {
+        "UNIQUE_VULN_ID": "4380011965",
+        "QID": "387154",
+        "TYPE": "Confirmed",
+        "SEVERITY": "4",
+        "SSL": "0",
+        "RESULTS": "Application Name\tVersion\tLocation\t\nPython\t 3.9.6\t /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app",
+        "STATUS": "Active",
+        "FIRST_FOUND_DATETIME": "2026-07-02T19:29:50Z",
+        "LAST_FOUND_DATETIME": "2026-09-20T15:59:28Z",
+        "TIMES_FOUND": "201",
+        "LAST_TEST_DATETIME": "2026-09-20T15:59:28Z",
+        "LAST_UPDATE_DATETIME": "2026-09-20T15:59:28Z",
+        "IS_IGNORED": "0",
+        "IS_DISABLED": "0",
+        "LAST_PROCESSED_DATETIME": "2026-09-20T15:59:28Z",
+        "CVE": [
+          "CVE-2024-12718",
+          "CVE-2025-4138",
+          "CVE-2025-4330",
+          "CVE-2025-4517"
+        ],
+        "CVSS_VECTOR": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+        "CVSS3_VECTOR": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+        "CVSS_TEMPORAL": "8.4",
+        "cti": [
+          "Exploit_Public",
+          "High_Lateral_Movement",
+          "High_Data_Loss"
+        ],
+        "TITLE": "Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517)",
+        "CATEGORY": "Local",
+        "SOFTWARE": [
+          "python"
+        ],
+        "INFERRED_PORTS": [
+          {
+            "port": 8000,
+            "protocol": "tcp",
+            "service": "python"
+          }
+        ]
+      },
+      {
+        "UNIQUE_VULN_ID": "4380011965",
+        "QID": "387154",
+        "TYPE": "Confirmed",
+        "SEVERITY": "4",
+        "SSL": "0",
+        "RESULTS": "Application Name\tVersion\tLocation\t\nPython\t 3.9.6\t /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app",
+        "STATUS": "Active",
+        "FIRST_FOUND_DATETIME": "2026-07-02T19:29:50Z",
+        "LAST_FOUND_DATETIME": "2026-09-20T15:59:28Z",
+        "TIMES_FOUND": "201",
+        "LAST_TEST_DATETIME": "2026-09-20T15:59:28Z",
+        "LAST_UPDATE_DATETIME": "2026-09-20T15:59:28Z",
+        "IS_IGNORED": "0",
+        "IS_DISABLED": "0",
+        "LAST_PROCESSED_DATETIME": "2026-09-20T15:59:28Z",
+        "CVE": [
+          "CVE-2024-12718",
+          "CVE-2025-4138",
+          "CVE-2025-4330",
+          "CVE-2025-4517"
+        ],
+        "CVSS_VECTOR": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+        "CVSS3_VECTOR": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+        "CVSS_TEMPORAL": "8.4",
+        "cti": [
+          "Exploit_Public",
+          "High_Lateral_Movement",
+          "High_Data_Loss"
+        ],
+        "TITLE": "Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517)",
+        "CATEGORY": "Local",
+        "SOFTWARE": [
+          "python"
+        ],
+        "INFERRED_PORTS": [
+          {
+            "port": 8000,
+            "protocol": "tcp",
+            "service": "python"
+          }
+        ]
+      },
+      {
+        "UNIQUE_VULN_ID": "4826549272",
+        "QID": "105484",
+        "TYPE": "Potential",
+        "SEVERITY": "3",
+        "SSL": "0",
+        "RESULTS": "Service Name\tImage Path\t\nDefenderUpdateSvc\tC:\\ProgramData\\Microsoft\\Microsoft Defender\\Defender Update\\Platform\\10.8838.26060.15013-0\\DefenderUpdateService.exe",
+        "STATUS": "Active",
+        "FIRST_FOUND_DATETIME": "2026-09-16T09:05:23Z",
+        "LAST_FOUND_DATETIME": "2026-09-17T12:58:59Z",
+        "TIMES_FOUND": "2",
+        "LAST_TEST_DATETIME": "2026-09-17T12:58:59Z",
+        "LAST_UPDATE_DATETIME": "2026-09-17T12:58:59Z",
+        "IS_IGNORED": "0",
+        "IS_DISABLED": "0",
+        "LAST_PROCESSED_DATETIME": "2026-09-17T12:58:59Z",
+        "CVE": [],
+        "CVSS_VECTOR": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:U/RC:C",
+        "CVSS3_VECTOR": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:U/RC:C",
+        "CVSS_TEMPORAL": "7.6",
+        "cti": [
+          "Exploit_Public",
+          "High_Lateral_Movement",
+          "Easy_Exploit",
+          "High_Data_Loss",
+          "Denial_of_Service",
+          "No_Patch",
+          "Privilege_Escalation"
+        ],
+        "TITLE": "Windows Unquoted/Trusted Service Paths Privilege Escalation Security Issue",
+        "CATEGORY": "Security Policy",
+        "SOFTWARE": [
+          "none"
+        ],
+        "INFERRED_PORTS": []
+      }
+    ]

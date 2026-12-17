@@ -1,0 +1,808 @@
+{
+    "data": [
+        {
+            "GPOChanges": {
+                "LocalAdmins": [],
+                "RemoteDesktopUsers": [],
+                "DcomUsers": [],
+                "PSRemoteUsers": [],
+                "AffectedComputers": []
+            },
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "RIVERLANDS@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "OU=RIVERLANDS,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "organizationalUnit"
+                ],
+                "whencreated": 1727962094,
+                "objectguid": "D6BE3FDC-7B58-466D-BA01-6A6C3BC82ECB",
+                "blocksinheritance": false
+            },
+            "Links": [],
+            "ChildObjects": [],
+            "InheritanceHashes": [],
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "D6BE3FDC-7B58-466D-BA01-6A6C3BC82ECB",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "S-1-5-21-4223565575-3842095293-1677691473",
+                "ObjectType": "Domain"
+            }
+        },
+        {
+            "GPOChanges": {
+                "LocalAdmins": [],
+                "RemoteDesktopUsers": [],
+                "DcomUsers": [],
+                "PSRemoteUsers": [],
+                "AffectedComputers": []
+            },
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "STORMLANDS@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "OU=STORMLANDS,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "organizationalUnit"
+                ],
+                "whencreated": 1727962102,
+                "objectguid": "CB12CB41-538D-4518-97D7-26651D465D48",
+                "blocksinheritance": false
+            },
+            "Links": [],
+            "ChildObjects": [],
+            "InheritanceHashes": [],
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "CB12CB41-538D-4518-97D7-26651D465D48",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "S-1-5-21-4223565575-3842095293-1677691473",
+                "ObjectType": "Domain"
+            }
+        },
+        {
+            "GPOChanges": {
+                "LocalAdmins": [],
+                "RemoteDesktopUsers": [],
+                "DcomUsers": [],
+                "PSRemoteUsers": [],
+                "AffectedComputers": []
+            },
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "WESTERLANDS@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "OU=WESTERLANDS,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "organizationalUnit"
+                ],
+                "whencreated": 1727962107,
+                "objectguid": "CC79D8ED-7C35-4111-AAE4-0BD5030128D2",
+                "blocksinheritance": false
+            },
+            "Links": [],
+            "ChildObjects": [],
+            "InheritanceHashes": [],
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "CC79D8ED-7C35-4111-AAE4-0BD5030128D2",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "S-1-5-21-4223565575-3842095293-1677691473",
+                "ObjectType": "Domain"
+            }
+        },
+        {
+            "GPOChanges": {
+                "LocalAdmins": [],
+                "RemoteDesktopUsers": [],
+                "DcomUsers": [],
+                "PSRemoteUsers": [],
+                "AffectedComputers": []
+            },
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "REACH@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "OU=REACH,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "organizationalUnit"
+                ],
+                "whencreated": 1727962111,
+                "objectguid": "5F49CD22-8757-4203-8C3F-95170848620D",
+                "blocksinheritance": false
+            },
+            "Links": [],
+            "ChildObjects": [],
+            "InheritanceHashes": [],
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "5F49CD22-8757-4203-8C3F-95170848620D",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "S-1-5-21-4223565575-3842095293-1677691473",
+                "ObjectType": "Domain"
+            }
+        },
+        {
+            "GPOChanges": {
+                "LocalAdmins": [],
+                "RemoteDesktopUsers": [],
+                "DcomUsers": [],
+                "PSRemoteUsers": [],
+                "AffectedComputers": []
+            },
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "DORNE@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "OU=DORNE,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "organizationalUnit"
+                ],
+                "whencreated": 1727962115,
+                "objectguid": "B397AAC2-6E67-43A2-B965-653028C0A048",
+                "blocksinheritance": false
+            },
+            "Links": [],
+            "ChildObjects": [],
+            "InheritanceHashes": [],
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "B397AAC2-6E67-43A2-B965-653028C0A048",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "S-1-5-21-4223565575-3842095293-1677691473",
+                "ObjectType": "Domain"
+            }
+        },
+        {
+            "GPOChanges": {
+                "LocalAdmins": [],
+                "RemoteDesktopUsers": [],
+                "DcomUsers": [],
+                "PSRemoteUsers": [],
+                "AffectedComputers": []
+            },
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "VALE@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "OU=VALE,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "organizationalUnit"
+                ],
+                "whencreated": 1727962086,
+                "objectguid": "56B405E4-9E74-4DE4-B056-6D55222B6B93",
+                "blocksinheritance": false
+            },
+            "Links": [],
+            "ChildObjects": [],
+            "InheritanceHashes": [],
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "56B405E4-9E74-4DE4-B056-6D55222B6B93",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "S-1-5-21-4223565575-3842095293-1677691473",
+                "ObjectType": "Domain"
+            }
+        },
+        {
+            "GPOChanges": {
+                "LocalAdmins": [],
+                "RemoteDesktopUsers": [],
+                "DcomUsers": [],
+                "PSRemoteUsers": [],
+                "AffectedComputers": []
+            },
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "IRONISLANDS@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "OU=IRONISLANDS,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "organizationalUnit"
+                ],
+                "whencreated": 1727962090,
+                "objectguid": "3D90E022-FC77-48E6-889F-C681CE639CD3",
+                "blocksinheritance": false
+            },
+            "Links": [],
+            "ChildObjects": [],
+            "InheritanceHashes": [],
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "3D90E022-FC77-48E6-889F-C681CE639CD3",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "S-1-5-21-4223565575-3842095293-1677691473",
+                "ObjectType": "Domain"
+            }
+        },
+        {
+            "GPOChanges": {
+                "LocalAdmins": [],
+                "RemoteDesktopUsers": [],
+                "DcomUsers": [],
+                "PSRemoteUsers": [],
+                "AffectedComputers": []
+            },
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "CROWNLANDS@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "OU=CROWNLANDS,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "organizationalUnit"
+                ],
+                "whencreated": 1727962098,
+                "objectguid": "71C3BC9B-9B50-4841-ABB3-DC910DCBF79B",
+                "blocksinheritance": false
+            },
+            "Links": [],
+            "ChildObjects": [],
+            "InheritanceHashes": [],
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-1122",
+                    "PrincipalType": "User",
+                    "RightName": "WriteDacl",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "71C3BC9B-9B50-4841-ABB3-DC910DCBF79B",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "S-1-5-21-4223565575-3842095293-1677691473",
+                "ObjectType": "Domain"
+            }
+        },
+        {
+            "GPOChanges": {
+                "LocalAdmins": [],
+                "RemoteDesktopUsers": [],
+                "DcomUsers": [],
+                "PSRemoteUsers": [],
+                "AffectedComputers": [
+                    {
+                        "ObjectIdentifier": "S-1-5-21-4223565575-3842095293-1677691473-1002",
+                        "ObjectType": "Computer"
+                    }
+                ]
+            },
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "DOMAIN CONTROLLERS@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "OU=DOMAIN CONTROLLERS,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "organizationalUnit"
+                ],
+                "description": "Default container for domain controllers",
+                "whencreated": 1727960473,
+                "objectguid": "6E87FAB6-8C5E-4FDD-BEC8-8B4A521E37B9",
+                "blocksinheritance": false
+            },
+            "Links": [
+                {
+                    "IsEnforced": true,
+                    "GUID": "8B231894-5C09-45E2-B3F5-CB1250649CFA"
+                },
+                {
+                    "IsEnforced": true,
+                    "GUID": "6E34F90E-AA51-4E2D-B06A-0271631B3E6A"
+                },
+                {
+                    "IsEnforced": true,
+                    "GUID": "976D2D97-2A31-4079-A2D0-3499200EDD5E"
+                },
+                {
+                    "IsEnforced": false,
+                    "GUID": "BD0B1A6D-BCB6-4C44-ACBF-A05E0FC9D09D"
+                }
+            ],
+            "ChildObjects": [],
+            "InheritanceHashes": [],
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "Owns",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "62C26D4FB3FF64505B03CDD35D648DFBC6C157CC",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "6E87FAB6-8C5E-4FDD-BEC8-8B4A521E37B9",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "S-1-5-21-4223565575-3842095293-1677691473",
+                "ObjectType": "Domain"
+            }
+        }
+    ],
+    "meta": {
+        "methods": 32502783,
+        "type": "ous",
+        "count": 9,
+        "version": 6,
+        "collectorversion": "2.17.0.0"
+    }
+}

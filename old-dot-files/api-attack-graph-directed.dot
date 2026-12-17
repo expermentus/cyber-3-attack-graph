@@ -1,0 +1,6 @@
+digraph attack_paths {
+  rankdir=LR;
+  node [shape=ellipse, fontsize=9, style=filled];
+
+
+}

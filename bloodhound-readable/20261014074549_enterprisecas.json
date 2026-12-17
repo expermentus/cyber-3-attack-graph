@@ -1,0 +1,390 @@
+{
+    "data": [
+        {
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "SEVENKINGDOMS-CA@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "CN=SEVENKINGDOMS-CA,CN=ENROLLMENT SERVICES,CN=PUBLIC KEY SERVICES,CN=SERVICES,CN=CONFIGURATION,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "pKIEnrollmentService"
+                ],
+                "whencreated": 1727962640,
+                "objectguid": "63614D79-29BB-4179-8E4C-322251C7E18A",
+                "flags": "SUPPORTS_NT_AUTHENTICATION, CA_SERVERTYPE_ADVANCED",
+                "caname": "SEVENKINGDOMS-CA",
+                "dnshostname": "kingslanding.sevenkingdoms.local",
+                "certthumbprint": "C36497CA3DF180E478DEA41B3103DC542846EFD5",
+                "certname": "C36497CA3DF180E478DEA41B3103DC542846EFD5",
+                "certchain": [
+                    "C36497CA3DF180E478DEA41B3103DC542846EFD5"
+                ],
+                "hasbasicconstraints": false,
+                "basicconstraintpathlength": 0,
+                "unresolvedpublishedtemplates": [],
+                "casecuritycollected": true,
+                "enrollmentagentrestrictionscollected": true,
+                "isuserspecifiessanenabledcollected": true,
+                "roleseparationenabledcollected": true
+            },
+            "HostingComputer": "S-1-5-21-4223565575-3842095293-1677691473-1002",
+            "CARegistryData": {
+                "CASecurity": {
+                    "Data": [
+                        {
+                            "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                            "PrincipalType": "Group",
+                            "RightName": "Owns",
+                            "IsInherited": false,
+                            "InheritanceHash": null,
+                            "IsPermissionForOwnerRightsSid": false,
+                            "IsInheritedPermissionForOwnerRightsSid": false
+                        },
+                        {
+                            "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-11",
+                            "PrincipalType": "Group",
+                            "RightName": "Enroll",
+                            "IsInherited": false,
+                            "InheritanceHash": null,
+                            "IsPermissionForOwnerRightsSid": false,
+                            "IsInheritedPermissionForOwnerRightsSid": false
+                        },
+                        {
+                            "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                            "PrincipalType": "Group",
+                            "RightName": "ManageCA",
+                            "IsInherited": false,
+                            "InheritanceHash": null,
+                            "IsPermissionForOwnerRightsSid": false,
+                            "IsInheritedPermissionForOwnerRightsSid": false
+                        },
+                        {
+                            "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                            "PrincipalType": "Group",
+                            "RightName": "ManageCertificates",
+                            "IsInherited": false,
+                            "InheritanceHash": null,
+                            "IsPermissionForOwnerRightsSid": false,
+                            "IsInheritedPermissionForOwnerRightsSid": false
+                        },
+                        {
+                            "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                            "PrincipalType": "Group",
+                            "RightName": "ManageCA",
+                            "IsInherited": false,
+                            "InheritanceHash": null,
+                            "IsPermissionForOwnerRightsSid": false,
+                            "IsInheritedPermissionForOwnerRightsSid": false
+                        },
+                        {
+                            "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                            "PrincipalType": "Group",
+                            "RightName": "ManageCertificates",
+                            "IsInherited": false,
+                            "InheritanceHash": null,
+                            "IsPermissionForOwnerRightsSid": false,
+                            "IsInheritedPermissionForOwnerRightsSid": false
+                        },
+                        {
+                            "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                            "PrincipalType": "Group",
+                            "RightName": "ManageCA",
+                            "IsInherited": false,
+                            "InheritanceHash": null,
+                            "IsPermissionForOwnerRightsSid": false,
+                            "IsInheritedPermissionForOwnerRightsSid": false
+                        },
+                        {
+                            "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                            "PrincipalType": "Group",
+                            "RightName": "ManageCertificates",
+                            "IsInherited": false,
+                            "InheritanceHash": null,
+                            "IsPermissionForOwnerRightsSid": false,
+                            "IsInheritedPermissionForOwnerRightsSid": false
+                        }
+                    ],
+                    "Collected": true,
+                    "FailureReason": null
+                },
+                "EnrollmentAgentRestrictions": {
+                    "Restrictions": [],
+                    "Collected": true,
+                    "FailureReason": null
+                },
+                "IsUserSpecifiesSanEnabled": {
+                    "Value": false,
+                    "Collected": true,
+                    "FailureReason": null
+                },
+                "RoleSeparationEnabled": {
+                    "Value": false,
+                    "Collected": true,
+                    "FailureReason": null
+                }
+            },
+            "EnabledCertTemplates": [
+                {
+                    "ObjectIdentifier": "486E8395-71F2-4E88-AF02-EAB63F780AC6",
+                    "ObjectType": "CertTemplate"
+                },
+                {
+                    "ObjectIdentifier": "6E7100B9-8B0B-4922-A5C2-40C5C32F5703",
+                    "ObjectType": "CertTemplate"
+                },
+                {
+                    "ObjectIdentifier": "838081F8-8D91-4BB7-8659-51074409AC21",
+                    "ObjectType": "CertTemplate"
+                },
+                {
+                    "ObjectIdentifier": "AEBB5220-0EB0-4E27-8CF0-88DE43315A87",
+                    "ObjectType": "CertTemplate"
+                },
+                {
+                    "ObjectIdentifier": "4509BFE4-24D3-49BB-8008-29479CF02BC1",
+                    "ObjectType": "CertTemplate"
+                },
+                {
+                    "ObjectIdentifier": "34AFA663-E306-4CC4-8A09-B0089EFC32F9",
+                    "ObjectType": "CertTemplate"
+                },
+                {
+                    "ObjectIdentifier": "CDD51CF2-9E4A-4AA0-A6E2-F128B1D4263E",
+                    "ObjectType": "CertTemplate"
+                },
+                {
+                    "ObjectIdentifier": "9E403FF6-D82A-43C5-AFE2-0226C18D56A2",
+                    "ObjectType": "CertTemplate"
+                },
+                {
+                    "ObjectIdentifier": "14E6ECCA-7368-4E13-9819-98BBAF9CCF14",
+                    "ObjectType": "CertTemplate"
+                },
+                {
+                    "ObjectIdentifier": "4BF1E35B-B11F-44A0-B6BB-64881CC92C64",
+                    "ObjectType": "CertTemplate"
+                },
+                {
+                    "ObjectIdentifier": "396A8BE2-A2E6-407B-9B0B-BBB610E60710",
+                    "ObjectType": "CertTemplate"
+                }
+            ],
+            "HttpEnrollmentEndpoints": [
+                {
+                    "Result": {
+                        "Url": "http://kingslanding.sevenkingdoms.local/certsrv/",
+                        "Type": "WebEnrollmentApplication",
+                        "Status": "Vulnerable_NtlmHttpEndpoint",
+                        "ADCSWebEnrollmentHTTP": true,
+                        "ADCSWebEnrollmentHTTPS": false,
+                        "ADCSWebEnrollmentEPA": false
+                    },
+                    "Collected": true,
+                    "FailureReason": null
+                },
+                {
+                    "Result": {
+                        "Url": "https://kingslanding.sevenkingdoms.local/certsrv/",
+                        "Type": "WebEnrollmentApplication",
+                        "Status": "NotVulnerable_PortInaccessible",
+                        "ADCSWebEnrollmentHTTP": false,
+                        "ADCSWebEnrollmentHTTPS": false,
+                        "ADCSWebEnrollmentEPA": false
+                    },
+                    "Collected": true,
+                    "FailureReason": null
+                },
+                {
+                    "Result": null,
+                    "Collected": false,
+                    "FailureReason": "HttpRequestException occurred checking NTLM accessibility for URL: http://kingslanding.sevenkingdoms.local/SEVENKINGDOMS-CA_CES_Kerberos/service.svc. Exception: Response status code does not indicate success: 404 (Not Found)."
+                },
+                {
+                    "Result": {
+                        "Url": "https://kingslanding.sevenkingdoms.local/SEVENKINGDOMS-CA_CES_Kerberos/service.svc",
+                        "Type": "EnrollmentWebService",
+                        "Status": "NotVulnerable_PortInaccessible",
+                        "ADCSWebEnrollmentHTTP": false,
+                        "ADCSWebEnrollmentHTTPS": false,
+                        "ADCSWebEnrollmentEPA": false
+                    },
+                    "Collected": true,
+                    "FailureReason": null
+                }
+            ],
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "Owns",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "ManageCA",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "ManageCertificates",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-1002",
+                    "PrincipalType": "Computer",
+                    "RightName": "WriteDacl",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-1002",
+                    "PrincipalType": "Computer",
+                    "RightName": "WriteOwner",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-1002",
+                    "PrincipalType": "Computer",
+                    "RightName": "GenericWrite",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-1002",
+                    "PrincipalType": "Computer",
+                    "RightName": "ManageCA",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-1002",
+                    "PrincipalType": "Computer",
+                    "RightName": "ManageCertificates",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-11",
+                    "PrincipalType": "Group",
+                    "RightName": "Enroll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "FEFA1BD9093150DC8800A73B689355F594A19115",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "FEFA1BD9093150DC8800A73B689355F594A19115",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "FEFA1BD9093150DC8800A73B689355F594A19115",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "ManageCA",
+                    "IsInherited": true,
+                    "InheritanceHash": "FEFA1BD9093150DC8800A73B689355F594A19115",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "63614D79-29BB-4179-8E4C-322251C7E18A",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "7CE2A446-276C-4BF2-A064-55D615B070B9",
+                "ObjectType": "Container"
+            }
+        }
+    ],
+    "meta": {
+        "methods": 32502783,
+        "type": "enterprisecas",
+        "count": 1,
+        "version": 6,
+        "collectorversion": "2.17.0.0"
+    }
+}

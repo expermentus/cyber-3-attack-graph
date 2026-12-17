@@ -1,0 +1,66 @@
+network, identity (ad, cloud)
+
+goad data from volo
+
+
+Local device
+
+threat vectors:
+network vectors
+    Local
+    internet
+Local device
+    local vuln
+    local misconfig
+identity
+    ad
+    cloud
+        
+artifacts
+    csam/vmdr
+    pingcastle
+    entrahound
+
+
+INTERNET -> 192.168.253.151 -> 192.168.252.1 -> 10.3.0.4 -> default [phish-vnet] -> 10.1.0.4
+Explain the edges to mimic the conversation we had
+
+consider av:l for advancing within an asset e.g. escelating privilegdes making pr:l possible
+
+
+all domain controllers:
+Get-ADDomainController -Filter *
+
+all recent ad users (30 days):
+$30DaysAgo = (Get-Date).AddDays(-30)
+Get-ADUser -Filter "LastLogonDate -ge '$30DaysAgo'" -Properties LastLogonDate | 
+    Select-Object Name, SamAccountName, UserPrincipalName, LastLogonDate | 
+    Sort-Object LastLogonDate -Descending
+
+
+aduser.ps1 
+so this script currently when run take a snapshot of the succesfull logons within winevents
+
+do we want a script the is a run fetch structure or a ongoing push in device
+
+xdr
+DeviceLogonEvents
+| where Timestamp > ago(30d) and ActionType == "LogonSuccess"
+| where LogonType in ("Interactive", "Network", "RemoteInteractive", "CachedInteractive")
+| where AccountDomain !in~ ("nt authority", "window manager", "font driver host")
+| where not(AccountName endswith "$") and AccountDomain !~ tostring(split(DeviceName, ".")[0])
+| summarize Types = make_set(LogonType), arg_max(Timestamp, RemoteIP, AccountDomain, AccountName) by DeviceName, AccountSid
+| project DeviceName, User = strcat(AccountDomain, "\\", AccountName), AccountSid, Types, LastLogon = Timestamp, LastFromIP = RemoteIP
+
+sentinel
+SecurityEvent
+| where TimeGenerated > ago(30d) and EventID == 4624 and LogonType in (2, 3, 10, 11)
+| where TargetDomainName !in~ ("NT AUTHORITY", "Window Manager", "Font Driver Host")
+| where not(TargetUserName endswith "$") and TargetDomainName !~ tostring(split(Computer, ".")[0])
+| summarize Types = make_set(LogonType), arg_max(TimeGenerated, IpAddress, TargetDomainName, TargetUserName) by Computer, TargetUserSid
+
+
+
+
+
+cost of 0 is confusing the the asset to qid to asset

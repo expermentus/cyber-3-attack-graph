@@ -1,0 +1,199 @@
+== INTERNET -> targets (both layers), up to 5 path(s) each ==
+  host 10.1.0.4  #1: cost 18.13  layers ad+cross+host+network  layer crossings 2, 19 steps
+      [network] INTERNET  --entry (0)-->  [QID 387166: CVE-2022-37454 on 192.168.1.67]
+      [network] [QID 387166: CVE-2022-37454 on 192.168.1.67]  --exploit (1.54111)-->  host 192.168.1.67
+      [host   ] host 192.168.1.67  --LocalAccess (0)-->  [QID 105484 on 192.168.1.67, local privilege escalation]   ; attacker runs code on the host as user (required by PR:L, AV:L)
+      [host   ] [QID 105484 on 192.168.1.67, local privilege escalation]  --LocalPrivEsc (8.20552)-->  SYSTEM on host 192.168.1.67   ; QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+      [cross  ] SYSTEM on host 192.168.1.67  --SameMachine (0)-->  computer HIGHGARDEN.SEVENKINGDOMS.LOCAL   ; same machine (matched by fqdn): SYSTEM on the host = computer account
+      [ad     ] computer HIGHGARDEN.SEVENKINGDOMS.LOCAL  --HasSession (0.9318)-->  user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL  --ForceChangePassword (0.9318)-->  user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL  --GenericWrite (0.9318)-->  user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL  --WriteDacl (0.9318)-->  user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL  --AddSelf (0.9318)-->  group SMALL COUNCIL@SEVENKINGDOMS.LOCAL
+      [ad     ] group SMALL COUNCIL@SEVENKINGDOMS.LOCAL  --AddMember (0.9318)-->  group DRAGONSTONE@SEVENKINGDOMS.LOCAL
+      [ad     ] group DRAGONSTONE@SEVENKINGDOMS.LOCAL  --WriteOwner (0.9318)-->  group KINGSGUARD@SEVENKINGDOMS.LOCAL
+      [ad     ] group KINGSGUARD@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  computer KINGSLANDING.SEVENKINGDOMS.LOCAL
+      [ad     ] computer KINGSLANDING.SEVENKINGDOMS.LOCAL  --DCFor (0)-->  domain SEVENKINGDOMS.LOCAL
+      [ad     ] domain SEVENKINGDOMS.LOCAL  --Contains (0)-->  container COMPUTERS@SEVENKINGDOMS.LOCAL
+      [ad     ] container COMPUTERS@SEVENKINGDOMS.LOCAL  --Contains (0)-->  computer CASTERLYROCK.SEVENKINGDOMS.LOCAL
+      [cross  ] computer CASTERLYROCK.SEVENKINGDOMS.LOCAL  --SameMachine (0)-->  SYSTEM on host 10.1.0.4   ; control of the AD computer object = SYSTEM on the host
+      [host   ] SYSTEM on host 10.1.0.4  --UserLevel (0)-->  host 10.1.0.4   ; SYSTEM can do everything a user can (pivot to the segment, ...)
+  host 10.1.0.4  #2: cost 19.06  layers ad+cross+host+network  layer crossings 2, 20 steps
+      [network] INTERNET  --entry (0)-->  [QID 387166: CVE-2022-37454 on 192.168.1.67]
+      [network] [QID 387166: CVE-2022-37454 on 192.168.1.67]  --exploit (1.54111)-->  host 192.168.1.67
+      [host   ] host 192.168.1.67  --LocalAccess (0)-->  [QID 105484 on 192.168.1.67, local privilege escalation]   ; attacker runs code on the host as user (required by PR:L, AV:L)
+      [host   ] [QID 105484 on 192.168.1.67, local privilege escalation]  --LocalPrivEsc (8.20552)-->  SYSTEM on host 192.168.1.67   ; QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+      [cross  ] SYSTEM on host 192.168.1.67  --SameMachine (0)-->  computer HIGHGARDEN.SEVENKINGDOMS.LOCAL   ; same machine (matched by fqdn): SYSTEM on the host = computer account
+      [ad     ] computer HIGHGARDEN.SEVENKINGDOMS.LOCAL  --HasSession (0.9318)-->  user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL  --ForceChangePassword (0.9318)-->  user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL  --GenericWrite (0.9318)-->  user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL  --WriteDacl (0.9318)-->  user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL  --AddSelf (0.9318)-->  group SMALL COUNCIL@SEVENKINGDOMS.LOCAL
+      [ad     ] group SMALL COUNCIL@SEVENKINGDOMS.LOCAL  --AddMember (0.9318)-->  group DRAGONSTONE@SEVENKINGDOMS.LOCAL
+      [ad     ] group DRAGONSTONE@SEVENKINGDOMS.LOCAL  --WriteOwner (0.9318)-->  group KINGSGUARD@SEVENKINGDOMS.LOCAL
+      [ad     ] group KINGSGUARD@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  computer KINGSLANDING.SEVENKINGDOMS.LOCAL
+      [ad     ] computer KINGSLANDING.SEVENKINGDOMS.LOCAL  --DCFor (0)-->  domain SEVENKINGDOMS.LOCAL
+      [ad     ] domain SEVENKINGDOMS.LOCAL  --Contains (0)-->  container USERS@SEVENKINGDOMS.LOCAL
+      [ad     ] container USERS@SEVENKINGDOMS.LOCAL  --Contains (0)-->  group KEY ADMINS@SEVENKINGDOMS.LOCAL
+      [ad     ] group KEY ADMINS@SEVENKINGDOMS.LOCAL  --AddKeyCredentialLink (0.9318)-->  computer CASTERLYROCK.SEVENKINGDOMS.LOCAL
+      [cross  ] computer CASTERLYROCK.SEVENKINGDOMS.LOCAL  --SameMachine (0)-->  SYSTEM on host 10.1.0.4   ; control of the AD computer object = SYSTEM on the host
+      [host   ] SYSTEM on host 10.1.0.4  --UserLevel (0)-->  host 10.1.0.4   ; SYSTEM can do everything a user can (pivot to the segment, ...)
+  host 10.1.0.4  #3: cost 19.06  layers ad+cross+host+network  layer crossings 2, 20 steps
+      [network] INTERNET  --entry (0)-->  [QID 387166: CVE-2022-37454 on 192.168.1.67]
+      [network] [QID 387166: CVE-2022-37454 on 192.168.1.67]  --exploit (1.54111)-->  host 192.168.1.67
+      [host   ] host 192.168.1.67  --LocalAccess (0)-->  [QID 105484 on 192.168.1.67, local privilege escalation]   ; attacker runs code on the host as user (required by PR:L, AV:L)
+      [host   ] [QID 105484 on 192.168.1.67, local privilege escalation]  --LocalPrivEsc (8.20552)-->  SYSTEM on host 192.168.1.67   ; QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+      [cross  ] SYSTEM on host 192.168.1.67  --SameMachine (0)-->  computer HIGHGARDEN.SEVENKINGDOMS.LOCAL   ; same machine (matched by fqdn): SYSTEM on the host = computer account
+      [ad     ] computer HIGHGARDEN.SEVENKINGDOMS.LOCAL  --HasSession (0.9318)-->  user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL  --ForceChangePassword (0.9318)-->  user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL  --GenericWrite (0.9318)-->  user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL  --WriteDacl (0.9318)-->  user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL  --AddSelf (0.9318)-->  group SMALL COUNCIL@SEVENKINGDOMS.LOCAL
+      [ad     ] group SMALL COUNCIL@SEVENKINGDOMS.LOCAL  --AddMember (0.9318)-->  group DRAGONSTONE@SEVENKINGDOMS.LOCAL
+      [ad     ] group DRAGONSTONE@SEVENKINGDOMS.LOCAL  --WriteOwner (0.9318)-->  group KINGSGUARD@SEVENKINGDOMS.LOCAL
+      [ad     ] group KINGSGUARD@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  computer KINGSLANDING.SEVENKINGDOMS.LOCAL
+      [ad     ] computer KINGSLANDING.SEVENKINGDOMS.LOCAL  --DCFor (0)-->  domain SEVENKINGDOMS.LOCAL
+      [ad     ] domain SEVENKINGDOMS.LOCAL  --Contains (0)-->  container BUILTIN@SEVENKINGDOMS.LOCAL
+      [ad     ] container BUILTIN@SEVENKINGDOMS.LOCAL  --Contains (0)-->  group ACCOUNT OPERATORS@SEVENKINGDOMS.LOCAL
+      [ad     ] group ACCOUNT OPERATORS@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  computer CASTERLYROCK.SEVENKINGDOMS.LOCAL
+      [cross  ] computer CASTERLYROCK.SEVENKINGDOMS.LOCAL  --SameMachine (0)-->  SYSTEM on host 10.1.0.4   ; control of the AD computer object = SYSTEM on the host
+      [host   ] SYSTEM on host 10.1.0.4  --UserLevel (0)-->  host 10.1.0.4   ; SYSTEM can do everything a user can (pivot to the segment, ...)
+  host 10.1.0.4  #4: cost 19.06  layers ad+cross+host+network  layer crossings 2, 20 steps
+      [network] INTERNET  --entry (0)-->  [QID 387166: CVE-2022-37454 on 192.168.1.67]
+      [network] [QID 387166: CVE-2022-37454 on 192.168.1.67]  --exploit (1.54111)-->  host 192.168.1.67
+      [host   ] host 192.168.1.67  --LocalAccess (0)-->  [QID 105484 on 192.168.1.67, local privilege escalation]   ; attacker runs code on the host as user (required by PR:L, AV:L)
+      [host   ] [QID 105484 on 192.168.1.67, local privilege escalation]  --LocalPrivEsc (8.20552)-->  SYSTEM on host 192.168.1.67   ; QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+      [cross  ] SYSTEM on host 192.168.1.67  --SameMachine (0)-->  computer HIGHGARDEN.SEVENKINGDOMS.LOCAL   ; same machine (matched by fqdn): SYSTEM on the host = computer account
+      [ad     ] computer HIGHGARDEN.SEVENKINGDOMS.LOCAL  --HasSession (0.9318)-->  user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL  --ForceChangePassword (0.9318)-->  user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL  --GenericWrite (0.9318)-->  user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL  --WriteDacl (0.9318)-->  user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL  --AddSelf (0.9318)-->  group SMALL COUNCIL@SEVENKINGDOMS.LOCAL
+      [ad     ] group SMALL COUNCIL@SEVENKINGDOMS.LOCAL  --AddMember (0.9318)-->  group DRAGONSTONE@SEVENKINGDOMS.LOCAL
+      [ad     ] group DRAGONSTONE@SEVENKINGDOMS.LOCAL  --WriteOwner (0.9318)-->  group KINGSGUARD@SEVENKINGDOMS.LOCAL
+      [ad     ] group KINGSGUARD@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  computer KINGSLANDING.SEVENKINGDOMS.LOCAL
+      [ad     ] computer KINGSLANDING.SEVENKINGDOMS.LOCAL  --DCFor (0)-->  domain SEVENKINGDOMS.LOCAL
+      [ad     ] domain SEVENKINGDOMS.LOCAL  --Contains (0)-->  container USERS@SEVENKINGDOMS.LOCAL
+      [ad     ] container USERS@SEVENKINGDOMS.LOCAL  --Contains (0)-->  group ENTERPRISE KEY ADMINS@SEVENKINGDOMS.LOCAL
+      [ad     ] group ENTERPRISE KEY ADMINS@SEVENKINGDOMS.LOCAL  --AddKeyCredentialLink (0.9318)-->  computer CASTERLYROCK.SEVENKINGDOMS.LOCAL
+      [cross  ] computer CASTERLYROCK.SEVENKINGDOMS.LOCAL  --SameMachine (0)-->  SYSTEM on host 10.1.0.4   ; control of the AD computer object = SYSTEM on the host
+      [host   ] SYSTEM on host 10.1.0.4  --UserLevel (0)-->  host 10.1.0.4   ; SYSTEM can do everything a user can (pivot to the segment, ...)
+  host 10.1.0.4  #5: cost 19.06  layers ad+cross+host+network  layer crossings 2, 21 steps
+      [network] INTERNET  --entry (0)-->  [QID 387166: CVE-2022-37454 on 192.168.1.67]
+      [network] [QID 387166: CVE-2022-37454 on 192.168.1.67]  --exploit (1.54111)-->  host 192.168.1.67
+      [host   ] host 192.168.1.67  --LocalAccess (0)-->  [QID 105484 on 192.168.1.67, local privilege escalation]   ; attacker runs code on the host as user (required by PR:L, AV:L)
+      [host   ] [QID 105484 on 192.168.1.67, local privilege escalation]  --LocalPrivEsc (8.20552)-->  SYSTEM on host 192.168.1.67   ; QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+      [cross  ] SYSTEM on host 192.168.1.67  --SameMachine (0)-->  computer HIGHGARDEN.SEVENKINGDOMS.LOCAL   ; same machine (matched by fqdn): SYSTEM on the host = computer account
+      [ad     ] computer HIGHGARDEN.SEVENKINGDOMS.LOCAL  --HasSession (0.9318)-->  user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL  --ForceChangePassword (0.9318)-->  user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL  --GenericWrite (0.9318)-->  user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL  --WriteDacl (0.9318)-->  user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL  --AddSelf (0.9318)-->  group SMALL COUNCIL@SEVENKINGDOMS.LOCAL
+      [ad     ] group SMALL COUNCIL@SEVENKINGDOMS.LOCAL  --AddMember (0.9318)-->  group DRAGONSTONE@SEVENKINGDOMS.LOCAL
+      [ad     ] group DRAGONSTONE@SEVENKINGDOMS.LOCAL  --WriteOwner (0.9318)-->  group KINGSGUARD@SEVENKINGDOMS.LOCAL
+      [ad     ] group KINGSGUARD@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  computer KINGSLANDING.SEVENKINGDOMS.LOCAL
+      [ad     ] computer KINGSLANDING.SEVENKINGDOMS.LOCAL  --DCFor (0)-->  domain SEVENKINGDOMS.LOCAL
+      [ad     ] domain SEVENKINGDOMS.LOCAL  --Contains (0)-->  ou CROWNLANDS@SEVENKINGDOMS.LOCAL
+      [ad     ] ou CROWNLANDS@SEVENKINGDOMS.LOCAL  --Contains (0)-->  user CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL  --MemberOf (0)-->  group DOMAIN ADMINS@SEVENKINGDOMS.LOCAL
+      [ad     ] group DOMAIN ADMINS@SEVENKINGDOMS.LOCAL  --Owns (0.9318)-->  computer CASTERLYROCK.SEVENKINGDOMS.LOCAL
+      [cross  ] computer CASTERLYROCK.SEVENKINGDOMS.LOCAL  --SameMachine (0)-->  SYSTEM on host 10.1.0.4   ; control of the AD computer object = SYSTEM on the host
+      [host   ] SYSTEM on host 10.1.0.4  --UserLevel (0)-->  host 10.1.0.4   ; SYSTEM can do everything a user can (pivot to the segment, ...)
+  domain SEVENKINGDOMS.LOCAL  #1: cost 18.13  layers ad+cross+host+network  layer crossings 1, 15 steps
+      [network] INTERNET  --entry (0)-->  [QID 387166: CVE-2022-37454 on 192.168.1.67]
+      [network] [QID 387166: CVE-2022-37454 on 192.168.1.67]  --exploit (1.54111)-->  host 192.168.1.67
+      [host   ] host 192.168.1.67  --LocalAccess (0)-->  [QID 105484 on 192.168.1.67, local privilege escalation]   ; attacker runs code on the host as user (required by PR:L, AV:L)
+      [host   ] [QID 105484 on 192.168.1.67, local privilege escalation]  --LocalPrivEsc (8.20552)-->  SYSTEM on host 192.168.1.67   ; QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+      [cross  ] SYSTEM on host 192.168.1.67  --SameMachine (0)-->  computer HIGHGARDEN.SEVENKINGDOMS.LOCAL   ; same machine (matched by fqdn): SYSTEM on the host = computer account
+      [ad     ] computer HIGHGARDEN.SEVENKINGDOMS.LOCAL  --HasSession (0.9318)-->  user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL  --ForceChangePassword (0.9318)-->  user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL  --GenericWrite (0.9318)-->  user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL  --WriteDacl (0.9318)-->  user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL  --AddSelf (0.9318)-->  group SMALL COUNCIL@SEVENKINGDOMS.LOCAL
+      [ad     ] group SMALL COUNCIL@SEVENKINGDOMS.LOCAL  --AddMember (0.9318)-->  group DRAGONSTONE@SEVENKINGDOMS.LOCAL
+      [ad     ] group DRAGONSTONE@SEVENKINGDOMS.LOCAL  --WriteOwner (0.9318)-->  group KINGSGUARD@SEVENKINGDOMS.LOCAL
+      [ad     ] group KINGSGUARD@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  computer KINGSLANDING.SEVENKINGDOMS.LOCAL
+      [ad     ] computer KINGSLANDING.SEVENKINGDOMS.LOCAL  --DCFor (0)-->  domain SEVENKINGDOMS.LOCAL
+
+== Assume breach: the 2 worst segment(s) to have a host breached in (8 / 64 hosts, in 2 segment group(s), have a path to a domain) ==
+  #1 host 192.168.252.50 -> domain SEVENKINGDOMS.LOCAL  (segment 192.168.252.1: applies to 1 host(s) at this cost): cost 1.83  layers ad+cross+host  layer crossings 1, 4 steps
+      [host   ] host 192.168.252.50  --LocalAccess (0)-->  [QID 92413: CVE-2026-50656, CVE-2026-55011 +1 on 192.168.252.50, local privilege escalation]   ; attacker runs code on the host as user (required by PR:N, AV:L)
+      [host   ] [QID 92413: CVE-2026-50656, CVE-2026-55011 +1 on 192.168.252.50, local privilege escalation]  --LocalPrivEsc (1.82853)-->  SYSTEM on host 192.168.252.50   ; QID 92413: CVE-2026-50656, CVE-2026-55011 +1 (AV:L, PR:N, CVSS temporal 7.2): threat-intel label Privilege_Escalation
+      [cross  ] SYSTEM on host 192.168.252.50  --SameMachine (0)-->  computer KINGSLANDING.SEVENKINGDOMS.LOCAL   ; same machine (matched by fqdn): SYSTEM on the host = computer account
+      [ad     ] computer KINGSLANDING.SEVENKINGDOMS.LOCAL  --DCFor (0)-->  domain SEVENKINGDOMS.LOCAL
+  #2 host 192.168.1.67 -> domain SEVENKINGDOMS.LOCAL  (segment 192.168.1.1: applies to 1 host(s) at this cost): cost 16.59  layers ad+cross+host  layer crossings 1, 13 steps
+      [host   ] host 192.168.1.67  --LocalAccess (0)-->  [QID 105484 on 192.168.1.67, local privilege escalation]   ; attacker runs code on the host as user (required by PR:L, AV:L)
+      [host   ] [QID 105484 on 192.168.1.67, local privilege escalation]  --LocalPrivEsc (8.20552)-->  SYSTEM on host 192.168.1.67   ; QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+      [cross  ] SYSTEM on host 192.168.1.67  --SameMachine (0)-->  computer HIGHGARDEN.SEVENKINGDOMS.LOCAL   ; same machine (matched by fqdn): SYSTEM on the host = computer account
+      [ad     ] computer HIGHGARDEN.SEVENKINGDOMS.LOCAL  --HasSession (0.9318)-->  user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL  --ForceChangePassword (0.9318)-->  user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user JAIME.LANNISTER@SEVENKINGDOMS.LOCAL  --GenericWrite (0.9318)-->  user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL  --WriteDacl (0.9318)-->  user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL
+      [ad     ] user TYRON.LANNISTER@SEVENKINGDOMS.LOCAL  --AddSelf (0.9318)-->  group SMALL COUNCIL@SEVENKINGDOMS.LOCAL
+      [ad     ] group SMALL COUNCIL@SEVENKINGDOMS.LOCAL  --AddMember (0.9318)-->  group DRAGONSTONE@SEVENKINGDOMS.LOCAL
+      [ad     ] group DRAGONSTONE@SEVENKINGDOMS.LOCAL  --WriteOwner (0.9318)-->  group KINGSGUARD@SEVENKINGDOMS.LOCAL
+      [ad     ] group KINGSGUARD@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL
+      [ad     ] user STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL  --GenericAll (0.9318)-->  computer KINGSLANDING.SEVENKINGDOMS.LOCAL
+      [ad     ] computer KINGSLANDING.SEVENKINGDOMS.LOCAL  --DCFor (0)-->  domain SEVENKINGDOMS.LOCAL
+
+== Credential edges dropped: account is in Protected Users ==
+  none
+
+== AD layer only: enabled users that reach a domain (no network position) ==
+  ADMINISTRATOR@SEVENKINGDOMS.LOCAL             cost 0.93  (Tier-0)
+  ANSIBLE@SEVENKINGDOMS.LOCAL                   cost 0.93  (Tier-0)
+  BLOODHOUND-SRV@SEVENKINGDOMS.LOCAL            cost 9.32
+  CERSEI.LANNISTER@SEVENKINGDOMS.LOCAL          cost 0.93  (Tier-0)
+  ESSOS$@SEVENKINGDOMS.LOCAL                    cost 9.32
+  GOADMIN@SEVENKINGDOMS.LOCAL                   cost 0.93  (Tier-0)
+  JAIME.LANNISTER@SEVENKINGDOMS.LOCAL           cost 6.52
+  JOFFREY.BARATHEON@SEVENKINGDOMS.LOCAL         cost 5.59
+  LORD.VARYS@SEVENKINGDOMS.LOCAL                cost 1.86
+  MAESTER.PYCELLE@SEVENKINGDOMS.LOCAL           cost 3.73
+  MDISVC-SK$@SEVENKINGDOMS.LOCAL                cost 9.32
+  NORTH$@SEVENKINGDOMS.LOCAL                    cost 9.32
+  PETYER.BAELISH@SEVENKINGDOMS.LOCAL            cost 3.73
+  RENLY.BARATHEON@SEVENKINGDOMS.LOCAL           cost 1.86
+  ROBERT.BARATHEON@SEVENKINGDOMS.LOCAL          cost 0.93  (Tier-0)
+  SECRETHOUND-SRV@SEVENKINGDOMS.LOCAL           cost 9.32
+  STANNIS.BARATHEON@SEVENKINGDOMS.LOCAL         cost 0.93
+  TYRON.LANNISTER@SEVENKINGDOMS.LOCAL           cost 4.66
+  TYWIN.LANNISTER@SEVENKINGDOMS.LOCAL           cost 7.45
+
+== Privilege on hosts (user -> SYSTEM; identity-linked hosts and hosts with a way to SYSTEM) ==
+  host 10.0.0.28: 
+      ExploitToSystem (0.58) via [QID 388123: CVE-2026-43819, CVE-2026-43749 +153 on 10.0.0.28]: exploit gives SYSTEM / admin: threat-intel label Privilege_Escalation
+      LocalPrivEsc (2.26) via [QID 387295: CVE-2026-28991, CVE-2026-28988 +85 on 10.0.0.28, local privilege escalation]: QID 387295: CVE-2026-28991, CVE-2026-28988 +85 (AV:L, PR:L, CVSS temporal 7.9): threat-intel label Privilege_Escalation
+      ExploitToSystem (6.04) via [QID 387749: CVE-2026-43743, CVE-2026-43724 +36 on 10.0.0.28]: exploit gives SYSTEM / admin: threat-intel label Privilege_Escalation
+  host 10.1.0.4 (identity-linked): no way to SYSTEM from Qualys data (only AdminTo / other AD control of the computer)
+  host 10.255.132.187: 
+      ExploitToSystem (6.12) via [QID 106331 on 10.255.132.187]: exploit gives SYSTEM / admin: threat-intel label Privilege_Escalation
+  host 172.20.10.2: 
+      LocalPrivEsc (8.21) via [QID 105484 on 172.20.10.2, local privilege escalation]: QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+  host 192.168.0.245: 
+      LocalPrivEsc (8.21) via [QID 105484 on 192.168.0.245, local privilege escalation]: QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+  host 192.168.1.212: 
+      LocalPrivEsc (8.26) via [QID 105484 on 192.168.1.212, local privilege escalation]: QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+  host 192.168.1.36: 
+      LocalPrivEsc (8.21) via [QID 105484 on 192.168.1.36, local privilege escalation]: QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+  host 192.168.1.67 (identity-linked): 
+      LocalPrivEsc (8.21) via [QID 105484 on 192.168.1.67, local privilege escalation]: QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+  host 192.168.252.50 (identity-linked): 
+      LocalPrivEsc (1.83) via [QID 92413: CVE-2026-50656, CVE-2026-55011 +1 on 192.168.252.50, local privilege escalation]: QID 92413: CVE-2026-50656, CVE-2026-55011 +1 (AV:L, PR:N, CVSS temporal 7.2): threat-intel label Privilege_Escalation
+  host 192.168.253.151: 
+      ExploitToSystem (5.85) via [QID 388376: CVE-2026-74967, CVE-2026-74990 +56 on 192.168.253.151]: exploit gives SYSTEM / admin: threat-intel label Privilege_Escalation
+      LocalPrivEsc (7.99) via [QID 92441: CVE-2026-70336, CVE-2026-70335 +8 on 192.168.253.151, local privilege escalation]: QID 92441: CVE-2026-70336, CVE-2026-70335 +8 (AV:N, PR:L, CVSS temporal 7.7): threat-intel label Privilege_Escalation
+      LocalPrivEsc (8.21) via [QID 105484 on 192.168.253.151, local privilege escalation]: QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+      ExploitToSystem (10.32) via [QID 388592: CVE-2026-84141, CVE-2026-84124 +27 on 192.168.253.151]: exploit gives SYSTEM / admin: threat-intel label Privilege_Escalation
+  host 192.168.50.77: 
+      LocalPrivEsc (8.21) via [QID 105484 on 192.168.50.77, local privilege escalation]: QID 105484 (AV:L, PR:L, CVSS temporal 7.6): threat-intel label Privilege_Escalation
+  host 192.168.253.204: QID 388367 never a step: needs user (PR:N, AV:L), gives user
+
+== Network gating of remote AD actions ==
+  off (C.NETWORK_GATING): AD actions need no network access

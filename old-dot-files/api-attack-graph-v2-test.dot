@@ -1,0 +1,282 @@
+digraph attack_graph {
+  rankdir=LR;
+  compound=true;
+  node [shape=ellipse, fontsize=10];
+  edge [fontsize=8];
+
+  "__INTERNET__" [label="INTERNET", shape=doubleoctagon, style=filled, fillcolor="#333333", fontcolor=white];
+
+  subgraph cluster_1 {
+    label="Subnet 1: default  [HIGH-VALUE TARGET INSIDE]";
+    fontsize=12;
+    color="gold";
+    "id:377904534" [label="10.0.0.4 [a]\nexploit 0.0", style="filled", fillcolor="#ffffff", color="green", penwidth=2];
+    "id:377905486" [label="10.0.0.4 [b]\nexploit 0.0", style="filled", fillcolor="#ffffff", color="green", penwidth=2];
+    "id:377906251" [label="10.0.0.4 [c]\nexploit 0.0", style="filled", fillcolor="#ffffff", color="green", penwidth=2];
+    "id:377906593" [label="10.0.0.5 [b]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:448604279" [label="10.1.0.4\nexploit 0.0  ACS 5.0", style="filled,bold", fillcolor="#ffffff", color="gold", penwidth=4, peripheries=2, fontsize=11];
+    "id:377907394" [label="10.2.0.4\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377907594" [label="10.3.0.4\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "gw:default" [label="default", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_2 {
+    label="Component 2: 192.168.73.1";
+    fontsize=12;
+    color="black";
+    "id:457162206" [label="192.168.73.17\nexploit 10.0", style="filled", fillcolor="#ff5c5c", color="green", penwidth=2];
+    "gw:192.168.73.1" [label="192.168.73.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_3 {
+    label="Component 3: 192.168.252.1";
+    fontsize=12;
+    color="black";
+    "id:350894185" [label="10.228.243.22\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:452793342" [label="192.168.1.101\nexploit 10.0", style="filled", fillcolor="#ff5c5c", color="green", penwidth=2];
+    "id:466045130" [label="192.168.1.212\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:438447895" [label="192.168.252.252\nexploit 0.0", style="filled", fillcolor="#ffffff", color="green", penwidth=2];
+    "id:457075255" [label="192.168.252.50\nexploit 1.5", style="filled", fillcolor="#ffe7e7"];
+    "id:514179574" [label="192.168.253.0\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:430834525" [label="192.168.253.151\nexploit 4.5", style="filled", fillcolor="#ffb6b6"];
+    "id:456315946" [label="192.168.253.204\nexploit 10.0", style="filled", fillcolor="#ff5c5c", color="green", penwidth=2];
+    "gw:192.168.252.1" [label="192.168.252.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_4 {
+    label="Subnet 4: snet-westeurope-1";
+    fontsize=12;
+    color="black";
+    "id:508012116" [label="172.16.0.4 [a]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:425158071" [label="172.16.0.4 [b]\nexploit 0.0", style="filled", fillcolor="#ffffff", color="green", penwidth=2];
+    "gw:snet-westeurope-1" [label="snet-westeurope-1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_5 {
+    label="Component 5: 192.168.88.1";
+    fontsize=12;
+    color="black";
+    "id:446838322" [label="192.168.88.22\nexploit 10.0", style="filled", fillcolor="#ff5c5c"];
+    "gw:192.168.88.1" [label="192.168.88.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_6 {
+    label="Subnet 6: goat-vm-subnet";
+    fontsize=12;
+    color="black";
+    "id:377905702" [label="192.168.56.10 [a]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377906590" [label="192.168.56.10 [b]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377904736" [label="192.168.56.100 [a]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377906591" [label="192.168.56.100 [b]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377906250" [label="192.168.56.11 [a]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377907593" [label="192.168.56.11 [b]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377903774" [label="192.168.56.12 [a]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377904566" [label="192.168.56.12 [b]\nexploit 0.0", style="filled", fillcolor="#ffffff", color="green", penwidth=2];
+    "id:377905485" [label="192.168.56.22 [a]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377907393" [label="192.168.56.22 [b]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377904565" [label="192.168.56.23 [a]\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377904735" [label="192.168.56.23 [b]\nexploit 0.0", style="filled", fillcolor="#ffffff", color="green", penwidth=2];
+    "id:377902592" [label="192.168.56.31\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377902591" [label="192.168.56.32\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "gw:goat-vm-subnet" [label="goat-vm-subnet", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_7 {
+    label="Component 7: 10.0.0.1";
+    fontsize=12;
+    color="black";
+    "id:468577167" [label="10.0.0.28\nexploit 6.0", style="filled", fillcolor="#ff9d9d"];
+    "gw:10.0.0.1" [label="10.0.0.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_8 {
+    label="Subnet 8: default1";
+    fontsize=12;
+    color="black";
+    "id:377904535" [label="192.168.0.36\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:377904533" [label="192.168.0.4\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "gw:default1" [label="default1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_9 {
+    label="Component 9: 192.168.1.1";
+    fontsize=12;
+    color="black";
+    "id:455313694" [label="192.168.1.107\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:464027654" [label="192.168.1.175\nexploit 10.0", style="filled", fillcolor="#ff5c5c", color="green", penwidth=2];
+    "id:447591960" [label="192.168.1.231\nexploit 10.0", style="filled", fillcolor="#ff5c5c", color="green", penwidth=2];
+    "id:413479531" [label="192.168.1.36\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:504336118" [label="192.168.1.67\nexploit 10.0", style="filled", fillcolor="#ff5c5c", color="green", penwidth=2];
+    "id:468654467" [label="192.168.1.76\nexploit 1.5", style="filled", fillcolor="#ffe7e7"];
+    "id:453354734" [label="192.168.1.86\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "gw:192.168.1.1" [label="192.168.1.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_10 {
+    label="Component 10: 192.168.0.1";
+    fontsize=12;
+    color="black";
+    "id:442834031" [label="192.168.0.205\nexploit 10.0", style="filled", fillcolor="#ff5c5c"];
+    "id:505947224" [label="192.168.0.243\nexploit 0.0", style="filled", fillcolor="#ffffff", color="green", penwidth=2];
+    "id:364001790" [label="192.168.0.245\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:413604021" [label="192.168.0.30\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:504179882" [label="192.168.252.236\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "gw:192.168.0.1" [label="192.168.0.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_11 {
+    label="Component 11: 192.168.8.1";
+    fontsize=12;
+    color="black";
+    "id:500624366" [label="192.168.8.17\nexploit 10.0", style="filled", fillcolor="#ff5c5c"];
+    "gw:192.168.8.1" [label="192.168.8.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_12 {
+    label="Subnet 12: sn-avd";
+    fontsize=12;
+    color="black";
+    "id:420199756" [label="172.31.0.4\nexploit 0.0", style="filled", fillcolor="#ffffff"];
+    "id:420206252" [label="172.31.0.5\nexploit 0.0", style="filled", fillcolor="#ffffff", color="green", penwidth=2];
+    "gw:sn-avd" [label="sn-avd", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  "id:516200971" [label="10.255.132.187\nexploit 1.5", style="filled", fillcolor="#ffe7e7", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:10.255.132.1" [label="10.255.132.1", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:440514435" [label="172.20.10.2\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:172.20.10.1" [label="172.20.10.1", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:469115221" [label="192.168.10.195\nexploit 1.5", style="filled", fillcolor="#ffe7e7", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:192.168.10.1" [label="192.168.10.1", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:413490300" [label="192.168.2.165\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:192.168.2.1" [label="192.168.2.1", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:506726728" [label="192.168.50.77\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:192.168.50.1" [label="192.168.50.1", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:294238366" [label="192.168.68.56\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:192.168.68.1" [label="192.168.68.1", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:515091282" [label="10.0.0.5 [a]\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:poc-vmSubnet" [label="poc-vmSubnet", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:500955003" [label="192.168.255.5\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:sn-avd-sac" [label="sn-avd-sac", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:425794000" [label="172.17.0.4\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:snet-norwayeast-1" [label="snet-norwayeast-1", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:513783104" [label="10.0.1.10\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:snet-vm" [label="snet-vm", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:465400224" [label="10.0.1.4\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:soc-itsm-subnet" [label="soc-itsm-subnet", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:516457966" [label="10.0.0.4 [d]\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "gw:vm-xdr-repackSubnet" [label="vm-xdr-repackSubnet", shape=box, style="filled", fillcolor="#87ceeb", color="gray70", fontsize=8];
+  "id:518568642" [label="192.168.253.16\nexploit 0.0", style="filled", fillcolor="#ffffff", color="gray70", fontsize=8, width=0.3, height=0.2];
+  "net24:192.168.253.0/24" [label="192.168.253.0/24 (heuristic)", shape=box, style="filled", fillcolor="#fff2cc", color="gray70", fontsize=8];
+
+  // -- entry-point edges --
+  "__INTERNET__" -> "id:377904534" [color="green", style=bold];
+  "__INTERNET__" -> "id:377905486" [color="green", style=bold];
+  "__INTERNET__" -> "id:377906251" [color="green", style=bold];
+  "__INTERNET__" -> "id:448604279" [color="orange", penwidth=4];
+  "__INTERNET__" -> "id:425158071" [color="green", style=bold];
+  "__INTERNET__" -> "id:440514435" [color="green", style=bold];
+  "__INTERNET__" -> "id:420206252" [color="green", style=bold];
+  "__INTERNET__" -> "id:505947224" [color="green", style=bold];
+  "__INTERNET__" -> "id:452793342" [color="green", style=bold];
+  "__INTERNET__" -> "id:464027654" [color="green", style=bold];
+  "__INTERNET__" -> "id:447591960" [color="green", style=bold];
+  "__INTERNET__" -> "id:504336118" [color="green", style=bold];
+  "__INTERNET__" -> "id:413490300" [color="green", style=bold];
+  "__INTERNET__" -> "id:438447895" [color="green", style=bold];
+  "__INTERNET__" -> "id:456315946" [color="green", style=bold];
+  "__INTERNET__" -> "id:500955003" [color="green", style=bold];
+  "__INTERNET__" -> "id:377904566" [color="green", style=bold];
+  "__INTERNET__" -> "id:377904735" [color="green", style=bold];
+  "__INTERNET__" -> "id:294238366" [color="green", style=bold];
+  "__INTERNET__" -> "id:457162206" [color="green", style=bold];
+  "__INTERNET__" -> "id:458962061" [color="green", style=bold];
+
+  // -- membership edges (host is on this segment) --
+  "id:468577167" -> "gw:10.0.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377904534" -> "gw:default" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377905486" -> "gw:default" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377906251" -> "gw:default" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:516457966" -> "gw:vm-xdr-repackSubnet" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:515091282" -> "gw:poc-vmSubnet" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:377906593" -> "gw:default" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:513783104" -> "gw:snet-vm" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:465400224" -> "gw:soc-itsm-subnet" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:448604279" -> "gw:default" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377907394" -> "gw:default" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:350894185" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:516200971" -> "gw:10.255.132.1" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:377907594" -> "gw:default" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:508012116" -> "gw:snet-westeurope-1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:425158071" -> "gw:snet-westeurope-1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:425794000" -> "gw:snet-norwayeast-1" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:440514435" -> "gw:172.20.10.1" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:420199756" -> "gw:sn-avd" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:420206252" -> "gw:sn-avd" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:442834031" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:505947224" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:364001790" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:413604021" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377904535" -> "gw:default1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377904533" -> "gw:default1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:452793342" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:455313694" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:464027654" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:466045130" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:447591960" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:413479531" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:504336118" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:468654467" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:453354734" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:469115221" -> "gw:192.168.10.1" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:413490300" -> "gw:192.168.2.1" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:504179882" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:438447895" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:457075255" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:514179574" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:430834525" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:518568642" -> "net24:192.168.253.0/24" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:456315946" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:500955003" -> "gw:sn-avd-sac" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:506726728" -> "gw:192.168.50.1" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:377905702" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377906590" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377904736" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377906591" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377906250" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377907593" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377903774" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377904566" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377905485" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377907393" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377904565" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377904735" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377902592" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:377902591" -> "gw:goat-vm-subnet" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:294238366" -> "gw:192.168.68.1" [color="gray85", penwidth=1, dir=none, style=dashed];
+  "id:457162206" -> "gw:192.168.73.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:500624366" -> "gw:192.168.8.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:446838322" -> "gw:192.168.88.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+
+  // -- attack edges (segment reaches an exploitable host) --
+  "gw:10.0.0.1" -> "id:468577167" [label="4 unscored detection(s)", color="red", penwidth=4.0];
+  "gw:192.168.0.1" -> "id:442834031" [label="10 unscored detection(s)", color="red", penwidth=5.333333333333334];
+  "gw:192.168.252.1" -> "id:452793342" [label="9 unscored detection(s)", color="red", penwidth=5.333333333333334];
+  "gw:192.168.1.1" -> "id:464027654" [label="10 unscored detection(s)", color="red", penwidth=5.333333333333334];
+  "gw:192.168.1.1" -> "id:447591960" [label="10 unscored detection(s)", color="red", penwidth=5.333333333333334];
+  "gw:192.168.1.1" -> "id:504336118" [label="9 unscored detection(s)", color="red", penwidth=5.333333333333334];
+  "gw:192.168.252.1" -> "id:456315946" [label="12 unscored detection(s)", color="red", penwidth=5.333333333333334];
+  "gw:192.168.73.1" -> "id:457162206" [label="11 unscored detection(s)", color="red", penwidth=5.333333333333334];
+  "gw:192.168.8.1" -> "id:500624366" [label="10 unscored detection(s)", color="red", penwidth=5.333333333333334];
+  "gw:192.168.88.1" -> "id:446838322" [label="10 unscored detection(s)", color="red", penwidth=5.333333333333334];
+
+  subgraph cluster_legend {
+    label="Legend"; fontsize=12; color="black"; style=dashed;
+    legend_internet [label="INTERNET", shape=doubleoctagon, style=filled, fillcolor="#333333", fontcolor=white];
+    legend_entry [label="Entry-point host", style=filled, fillcolor="#ffffff", color="green", penwidth=2];
+    legend_hv [label="High-value target", style="filled,bold", fillcolor="#ffffff", color="gold", penwidth=4, peripheries=2];
+    legend_seg [label="Segment / subnet", shape=box, style=filled, fillcolor="#87ceeb"];
+    legend_internet -> legend_entry [label="attacker reaches", color="green"];
+    legend_entry -> legend_seg [label="on same wire", dir=none, style=dashed, color="gray50"];
+    legend_seg -> legend_hv [label="exploitable CVE/QID", color="red"];
+  }
+}

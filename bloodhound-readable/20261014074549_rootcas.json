@@ -1,0 +1,126 @@
+{
+    "data": [
+        {
+            "Properties": {
+                "domain": "SEVENKINGDOMS.LOCAL",
+                "name": "SEVENKINGDOMS-CA@SEVENKINGDOMS.LOCAL",
+                "distinguishedname": "CN=SEVENKINGDOMS-CA,CN=CERTIFICATION AUTHORITIES,CN=PUBLIC KEY SERVICES,CN=SERVICES,CN=CONFIGURATION,DC=SEVENKINGDOMS,DC=LOCAL",
+                "domainsid": "S-1-5-21-4223565575-3842095293-1677691473",
+                "doesanyacegrantownerrights": false,
+                "doesanyinheritedacegrantownerrights": false,
+                "isaclprotected": false,
+                "objectclass": [
+                    "top",
+                    "certificationAuthority"
+                ],
+                "whencreated": 1727962640,
+                "objectguid": "D1A6AF79-5401-4502-B261-1191345C43C4",
+                "certthumbprint": "C36497CA3DF180E478DEA41B3103DC542846EFD5",
+                "certname": "C36497CA3DF180E478DEA41B3103DC542846EFD5",
+                "certchain": [
+                    "C36497CA3DF180E478DEA41B3103DC542846EFD5"
+                ],
+                "hasbasicconstraints": false,
+                "basicconstraintpathlength": 0
+            },
+            "DomainSID": "S-1-5-21-4223565575-3842095293-1677691473",
+            "Aces": [
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "Owns",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "SEVENKINGDOMS.LOCAL-S-1-5-32-544",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-517",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": false,
+                    "InheritanceHash": "",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-519",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericAll",
+                    "IsInherited": true,
+                    "InheritanceHash": "93B67EDA3CA9ECC9FA09B7A394C9624FFF42AA79",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteDacl",
+                    "IsInherited": true,
+                    "InheritanceHash": "FEFA1BD9093150DC8800A73B689355F594A19115",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "WriteOwner",
+                    "IsInherited": true,
+                    "InheritanceHash": "FEFA1BD9093150DC8800A73B689355F594A19115",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                },
+                {
+                    "PrincipalSID": "S-1-5-21-4223565575-3842095293-1677691473-512",
+                    "PrincipalType": "Group",
+                    "RightName": "GenericWrite",
+                    "IsInherited": true,
+                    "InheritanceHash": "FEFA1BD9093150DC8800A73B689355F594A19115",
+                    "IsPermissionForOwnerRightsSid": false,
+                    "IsInheritedPermissionForOwnerRightsSid": false
+                }
+            ],
+            "ObjectIdentifier": "D1A6AF79-5401-4502-B261-1191345C43C4",
+            "IsDeleted": false,
+            "IsACLProtected": false,
+            "ContainedBy": {
+                "ObjectIdentifier": "BDD76B3B-B8A4-4ACB-BE72-D317C8EF7B98",
+                "ObjectType": "Container"
+            }
+        }
+    ],
+    "meta": {
+        "methods": 32502783,
+        "type": "rootcas",
+        "count": 1,
+        "version": 6,
+        "collectorversion": "2.17.0.0"
+    }
+}

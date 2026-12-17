@@ -1,0 +1,209 @@
+digraph attack_graph {
+  rankdir=LR;
+  compound=true;
+  node [shape=ellipse, fontsize=11];
+  edge [fontsize=10];
+
+  "__INTERNET__" [label="INTERNET", shape=doubleoctagon, style=filled, fillcolor="#333333", fontcolor=white];
+
+  subgraph cluster_1 {
+    label="Subnet 1: default [phish-vnet]  [HIGH-VALUE TARGET INSIDE]";
+    fontsize=12;
+    color="gold";
+    "id:448604279" [label="10.1.0.4\nexploit 6.8  ACS 5\npath value 11.12", style="filled,bold", fillcolor="#ff9090", tooltip="10.1.0.4 | exploit 6.8 | ACS 5 | path value 11.12", color="gold", penwidth=4, peripheries=2, fontsize=12];
+    "gw:phish-vnet|default" [label="default [phish-vnet]", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_2 {
+    label="Component 2: 10.0.0.1";
+    fontsize=12;
+    color="black";
+    "id:468577167" [label="10.0.0.28\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="10.0.0.28 | exploit 8.8 | ACS 3", color="green", penwidth=2];
+    "gw:10.0.0.1" [label="10.0.0.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_3 {
+    label="Component 3: 192.168.0.1";
+    fontsize=12;
+    color="black";
+    "id:442834031" [label="192.168.0.205\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="192.168.0.205 | exploit 8.8 | ACS 3", color="green", penwidth=2];
+    "id:505947224" [label="192.168.0.243\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.0.243 | exploit 0.0 | ACS 2"];
+    "id:364001790" [label="192.168.0.245\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.0.245 | exploit 0.0 | ACS 3"];
+    "id:413604021" [label="192.168.0.30\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.0.30 | exploit 0.0 | ACS 3"];
+    "id:504179882" [label="192.168.252.236\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.252.236 | exploit 0.0 | ACS 2"];
+    "gw:192.168.0.1" [label="192.168.0.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_4 {
+    label="Component 4: 192.168.1.1";
+    fontsize=12;
+    color="black";
+    "id:455313694" [label="192.168.1.107\nexploit 0.0\ncompromised 6.2/10", style="filled", fillcolor="#ffffff", tooltip="192.168.1.107 | exploit 0.0 | ACS 3 | compromised 6.2/10 (raw 8.93, cost 5.60) -> 10.1.0.4"];
+    "id:464027654" [label="192.168.1.175\nexploit 8.8\ncompromised 6.2/10", style="filled", fillcolor="#ff7070", tooltip="192.168.1.175 | exploit 8.8 | ACS 3 | compromised 6.2/10 (raw 8.93, cost 5.60) -> 10.1.0.4", color="green", penwidth=2];
+    "id:447591960" [label="192.168.1.231\nexploit 8.8\ncompromised 6.2/10", style="filled", fillcolor="#ff7070", tooltip="192.168.1.231 | exploit 8.8 | ACS 2 | compromised 6.2/10 (raw 8.93, cost 5.60) -> 10.1.0.4", color="green", penwidth=2];
+    "id:413479531" [label="192.168.1.36\nexploit 0.0\ncompromised 6.2/10", style="filled", fillcolor="#ffffff", tooltip="192.168.1.36 | exploit 0.0 | ACS 3 | compromised 6.2/10 (raw 8.93, cost 5.60) -> 10.1.0.4"];
+    "id:504336118" [label="192.168.1.67\nexploit 8.8\ncompromised 6.2/10", style="filled", fillcolor="#ff7070", tooltip="192.168.1.67 | exploit 8.8 | ACS 2 | compromised 6.2/10 (raw 8.93, cost 5.60) -> 10.1.0.4", color="green", penwidth=2];
+    "id:468654467" [label="192.168.1.76\nexploit 3.8\ncompromised 6.2/10", style="filled", fillcolor="#ffc1c1", tooltip="192.168.1.76 | exploit 3.8 | ACS 3 | compromised 6.2/10 (raw 8.93, cost 5.60) -> 10.1.0.4", color="green", penwidth=2];
+    "id:453354734" [label="192.168.1.86\nexploit 0.0\ncompromised 6.2/10", style="filled", fillcolor="#ffffff", tooltip="192.168.1.86 | exploit 0.0 | ACS 3 | compromised 6.2/10 (raw 8.93, cost 5.60) -> 10.1.0.4"];
+    "gw:192.168.1.1" [label="192.168.1.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_5 {
+    label="Component 5: 192.168.10.1";
+    fontsize=12;
+    color="black";
+    "id:469115221" [label="192.168.10.195\nexploit 3.8", style="filled", fillcolor="#ffc1c1", tooltip="192.168.10.195 | exploit 3.8 | ACS 3", color="green", penwidth=2];
+    "gw:192.168.10.1" [label="192.168.10.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_6 {
+    label="Component 6: 192.168.252.1";
+    fontsize=12;
+    color="black";
+    "id:350894185" [label="10.228.243.22\nexploit 0.0\ncompromised 7.5/10", style="filled", fillcolor="#ffffff", tooltip="10.228.243.22 | exploit 0.0 | ACS 3 | compromised 7.5/10 (raw 15.33, cost 3.26) -> 10.1.0.4"];
+    "id:452793342" [label="192.168.1.101\nexploit 8.8\ncompromised 7.5/10", style="filled", fillcolor="#ff7070", tooltip="192.168.1.101 | exploit 8.8 | ACS 3 | compromised 7.5/10 (raw 15.33, cost 3.26) -> 10.1.0.4", color="green", penwidth=2];
+    "id:466045130" [label="192.168.1.212\nexploit 0.0\ncompromised 7.5/10", style="filled", fillcolor="#ffffff", tooltip="192.168.1.212 | exploit 0.0 | ACS 3 | compromised 7.5/10 (raw 15.33, cost 3.26) -> 10.1.0.4"];
+    "id:438447895" [label="192.168.252.252\nexploit 0.0\ncompromised 7.5/10", style="filled", fillcolor="#ffffff", tooltip="192.168.252.252 | exploit 0.0 | ACS 3 | compromised 7.5/10 (raw 15.33, cost 3.26) -> 10.1.0.4"];
+    "id:457075255" [label="192.168.252.50\nexploit 3.3\ncompromised 7.5/10", style="filled", fillcolor="#ffc9c9", tooltip="192.168.252.50 | exploit 3.3 | ACS 3 | compromised 7.5/10 (raw 15.33, cost 3.26) -> 10.1.0.4", color="green", penwidth=2];
+    "id:514179574" [label="192.168.253.0\nexploit 0.0\ncompromised 7.5/10", style="filled", fillcolor="#ffffff", tooltip="192.168.253.0 | exploit 0.0 | ACS 3 | compromised 7.5/10 (raw 15.33, cost 3.26) -> 10.1.0.4"];
+    "id:430834525" [label="192.168.253.151\nexploit 9.0\ncompromised 7.5/10", style="filled", fillcolor="#ff6c6c", tooltip="192.168.253.151 | exploit 9.0 | ACS 3 | compromised 7.5/10 (raw 15.33, cost 3.26) -> 10.1.0.4", color="green", penwidth=2];
+    "id:456315946" [label="192.168.253.204\nexploit 8.8\ncompromised 7.5/10", style="filled", fillcolor="#ff7070", tooltip="192.168.253.204 | exploit 8.8 | ACS 3 | compromised 7.5/10 (raw 15.33, cost 3.26) -> 10.1.0.4", color="green", penwidth=2];
+    "gw:192.168.252.1" [label="192.168.252.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_7 {
+    label="Component 7: 192.168.73.1";
+    fontsize=12;
+    color="black";
+    "id:457162206" [label="192.168.73.17\nexploit 8.8\ncompromised 6.2/10", style="filled", fillcolor="#ff7070", tooltip="192.168.73.17 | exploit 8.8 | ACS 3 | compromised 6.2/10 (raw 8.93, cost 5.60) -> 10.1.0.4", color="green", penwidth=2];
+    "gw:192.168.73.1" [label="192.168.73.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_8 {
+    label="Component 8: 192.168.88.1";
+    fontsize=12;
+    color="black";
+    "id:446838322" [label="192.168.88.22\nexploit 8.8\ncompromised 6.2/10", style="filled", fillcolor="#ff7070", tooltip="192.168.88.22 | exploit 8.8 | ACS 3 | compromised 6.2/10 (raw 8.93, cost 5.60) -> 10.1.0.4", color="green", penwidth=2];
+    "gw:192.168.88.1" [label="192.168.88.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_9 {
+    label="Component 9: 10.255.132.1";
+    fontsize=12;
+    color="black";
+    "id:516200971" [label="10.255.132.187\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="10.255.132.187 | exploit 8.8 | ACS 2", color="green", penwidth=2];
+    "gw:10.255.132.1" [label="10.255.132.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_10 {
+    label="Component 10: 192.168.8.1";
+    fontsize=12;
+    color="black";
+    "id:500624366" [label="192.168.8.17\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="192.168.8.17 | exploit 8.8 | ACS 2", color="green", penwidth=2];
+    "gw:192.168.8.1" [label="192.168.8.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+
+  // -- entry edges (label only on highlighted paths; hover for detail) --
+  "__INTERNET__" -> "id:468577167" [color="green", style=bold, tooltip="QID 387749: CVE-2026-43743, CVE-2026-43724 +36  (+2 more)  cost 1.29"];
+  "__INTERNET__" -> "id:516200971" [color="green", style=bold, tooltip="QID 106331  cost 1.29"];
+  "__INTERNET__" -> "id:442834031" [color="green", style=bold, tooltip="QID 387166: CVE-2022-37454  (+8 more)  cost 1.29"];
+  "__INTERNET__" -> "id:452793342" [color="green", style=bold, tooltip="QID 387166: CVE-2022-37454  (+8 more)  cost 1.29"];
+  "__INTERNET__" -> "id:464027654" [color="green", style=bold, tooltip="QID 387166: CVE-2022-37454  (+8 more)  cost 1.29"];
+  "__INTERNET__" -> "id:447591960" [color="green", style=bold, tooltip="QID 387166: CVE-2022-37454  (+9 more)  cost 1.29"];
+  "__INTERNET__" -> "id:504336118" [color="green", style=bold, tooltip="QID 387166: CVE-2022-37454  (+8 more)  cost 1.29"];
+  "__INTERNET__" -> "id:468654467" [color="green", style=bold, tooltip="QID 387100: CVE-2025-46316  cost 6.93"];
+  "__INTERNET__" -> "id:469115221" [color="green", style=bold, tooltip="QID 387100: CVE-2025-46316  cost 6.93"];
+  "__INTERNET__" -> "id:457075255" [color="green", style=bold, tooltip="QID 105228  cost 9.18"];
+  "__INTERNET__" -> "id:430834525" [color="orange", penwidth=4, label="QID 388376: CVE-2026-74967, CVE-2026-74990 +56  (+2 more)\ncost 1.23", tooltip="QID 388376: CVE-2026-74967, CVE-2026-74990 +56  (+2 more)  cost 1.23"];
+  "__INTERNET__" -> "id:456315946" [color="green", style=bold, tooltip="QID 387166: CVE-2022-37454  (+9 more)  cost 1.29"];
+  "__INTERNET__" -> "id:457162206" [color="green", style=bold, tooltip="QID 387166: CVE-2022-37454  (+9 more)  cost 1.29"];
+  "__INTERNET__" -> "id:500624366" [color="green", style=bold, tooltip="QID 387166: CVE-2022-37454  (+8 more)  cost 1.29"];
+  "__INTERNET__" -> "id:446838322" [color="green", style=bold, tooltip="QID 387166: CVE-2022-37454  (+9 more)  cost 1.29"];
+
+  // -- membership edges --
+  "id:468577167" -> "gw:10.0.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:448604279" -> "gw:phish-vnet|default" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:350894185" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:516200971" -> "gw:10.255.132.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:442834031" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:505947224" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:364001790" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:413604021" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:452793342" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:455313694" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:464027654" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:466045130" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:447591960" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:413479531" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:504336118" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:468654467" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:453354734" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:469115221" -> "gw:192.168.10.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:504179882" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:438447895" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:457075255" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:514179574" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:430834525" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:456315946" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:457162206" -> "gw:192.168.73.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:500624366" -> "gw:192.168.8.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:446838322" -> "gw:192.168.88.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+
+  // -- bridge edges (multi-homed host) --
+
+  // -- routed edges (--reachability; allowed ports shown) --
+  "gw:10.0.0.1" -> "gw:10.255.132.1" [label="routed ports 22,443", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:10.255.132.1" -> "gw:10.0.0.1" [label="routed ports 22,443", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:10.255.132.1" -> "gw:192.168.1.1" [label="routed ports 443", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.1.1" -> "gw:192.168.252.1" [label="routed ports 443,445", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.1.1" -> "gw:192.168.8.1" [label="routed ports 443", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.252.1" -> "gw:192.168.0.1" [label="routed ports 135,445,3389", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.252.1" -> "gw:192.168.1.1" [label="routed ports 443,445", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.252.1" -> "gw:phish-vnet|default" [label="routed ports 443", color="orange", fontcolor="steelblue4", penwidth=4, style=dotted];
+  "gw:192.168.73.1" -> "gw:192.168.252.1" [label="routed ports 445", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.8.1" -> "gw:192.168.1.1" [label="routed ports 443", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.88.1" -> "gw:192.168.252.1" [label="routed ports 445", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:phish-vnet|default" -> "gw:192.168.252.1" [label="routed ports 443", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+
+  // -- attack edges, same segment (label only on highlighted paths) --
+  "gw:10.0.0.1" -> "id:468577167" [color="red", penwidth=3.20, tooltip="QID 387749: CVE-2026-43743, CVE-2026-43724 +36  (+2 more)  cost 1.29"];
+  "gw:phish-vnet|default" -> "id:448604279" [color="red", penwidth=2.70, tooltip="QID 90043: CVE-2026-68821  cost 2.16"];
+  "gw:10.255.132.1" -> "id:516200971" [color="red", penwidth=3.20, tooltip="QID 106331  cost 1.29"];
+  "gw:192.168.0.1" -> "id:442834031" [color="red", penwidth=3.20, tooltip="QID 387166: CVE-2022-37454  (+8 more)  cost 1.29"];
+  "gw:192.168.252.1" -> "id:452793342" [color="red", penwidth=3.20, tooltip="QID 387166: CVE-2022-37454  (+8 more)  cost 1.29"];
+  "gw:192.168.1.1" -> "id:464027654" [color="red", penwidth=3.20, tooltip="QID 387166: CVE-2022-37454  (+8 more)  cost 1.29"];
+  "gw:192.168.1.1" -> "id:447591960" [color="red", penwidth=3.20, tooltip="QID 387166: CVE-2022-37454  (+9 more)  cost 1.29"];
+  "gw:192.168.1.1" -> "id:504336118" [color="red", penwidth=3.20, tooltip="QID 387166: CVE-2022-37454  (+8 more)  cost 1.29"];
+  "gw:192.168.1.1" -> "id:468654467" [color="red", penwidth=1.95, tooltip="QID 387100: CVE-2025-46316  cost 6.93"];
+  "gw:192.168.10.1" -> "id:469115221" [color="red", penwidth=1.95, tooltip="QID 387100: CVE-2025-46316  cost 6.93"];
+  "gw:192.168.252.1" -> "id:457075255" [color="red", penwidth=1.82, tooltip="QID 105228  cost 9.18"];
+  "gw:192.168.252.1" -> "id:430834525" [color="red", penwidth=3.25, tooltip="QID 388376: CVE-2026-74967, CVE-2026-74990 +56  (+2 more)  cost 1.23"];
+  "gw:192.168.252.1" -> "id:456315946" [color="red", penwidth=3.20, tooltip="QID 387166: CVE-2022-37454  (+9 more)  cost 1.29"];
+  "gw:192.168.73.1" -> "id:457162206" [color="red", penwidth=3.20, tooltip="QID 387166: CVE-2022-37454  (+9 more)  cost 1.29"];
+  "gw:192.168.8.1" -> "id:500624366" [color="red", penwidth=3.20, tooltip="QID 387166: CVE-2022-37454  (+8 more)  cost 1.29"];
+  "gw:192.168.88.1" -> "id:446838322" [color="red", penwidth=3.20, tooltip="QID 387166: CVE-2022-37454  (+9 more)  cost 1.29"];
+
+  // -- attack edges, across a route (C.DRAW_ROUTED_EXPLOITS=path) --
+  "gw:192.168.252.1" -> "id:448604279" [color="orange", style=dashed, penwidth=5.20, tooltip="QID 90043: CVE-2026-68821  [port ?]  cost 3.16 (incl. route 1)", label="QID 90043: CVE-2026-68821  [port ?]\ncost 3.16 (incl. route 1)"];
+
+  subgraph cluster_legend {
+    label="Legend"; fontsize=12; color="black"; style=dashed;
+    legend_internet [label="INTERNET", shape=doubleoctagon, style=filled, fillcolor="#333333", fontcolor=white];
+    legend_entry [label="Entry-point host\n(externalAttack + AV:N detection)", style=filled, fillcolor="#ffffff", color="green", penwidth=2];
+    legend_hv [label="High-value target\n(path value = ACS / cost x 10)", style="filled,bold", fillcolor="#ffffff", color="gold", penwidth=4, peripheries=2];
+    legend_x10 [label="exploit 10\n(easily exploitable)", style=filled, fillcolor="#ff5c5c"];
+    legend_x5 [label="exploit 5", style=filled, fillcolor="#ffaeae"];
+    legend_x0 [label="exploit 0\n(nothing usable)", style=filled, fillcolor="#ffffff"];
+    legend_comp [label="10.0.0.5\nexploit 8.8\ncompromised 6.2/10\n(non-VM host that can reach a\nhigh-value asset; 10 = trivially)", style=filled, fillcolor="#ff7070"];
+    legend_seg [label="Segment / subnet", shape=box, style=filled, fillcolor="#87ceeb"];
+    legend_bridge [label="Multi-homed bridge", shape=box, style=filled, fillcolor="#87ceeb"];
+    legend_route [label="Routed segment\n(from --reachability)", shape=box, style=filled, fillcolor="#87ceeb"];
+    legend_internet -> legend_entry [label="exploit AV:N detection\n(orange = shortest path;\nhover any edge for QID/cost)", color="green"];
+    legend_entry -> legend_seg [label="on same wire", dir=none, style=dashed, color="gray50"];
+    legend_seg -> legend_hv [label="same-segment exploit", color="red"];
+    legend_seg -> legend_bridge [label="via multi-homed host", dir=both, color="purple", style=dotted];
+    legend_seg -> legend_route [label="route (ports allowed)", color="steelblue", style=dotted];
+    legend_route -> legend_hv [label="exploit across a route\n(drawn on highlighted paths)", color="firebrick", style=dashed];
+  }
+}

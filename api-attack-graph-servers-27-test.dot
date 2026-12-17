@@ -1,0 +1,343 @@
+digraph attack_graph {
+  rankdir=LR;
+  compound=true;
+  forcelabels=true;
+  node [shape=ellipse, fontsize=11];
+  edge [fontsize=10];
+
+  "__INTERNET__" [label="INTERNET", shape=doubleoctagon, style=filled, fillcolor="#333333", fontcolor=white];
+
+  subgraph cluster_1 {
+    label="Subnet 1: default [phish-vnet]  [HIGH-VALUE TARGET INSIDE - NOT REACHABLE IN MODEL]";
+    fontsize=12;
+    color="gold";
+    "id:448604279" [label="10.1.0.4\nexploit 6.8  ACS 5\nNO PATH IN MODEL\nonly AV:A detection(s): cannot\ncross a route", style="filled,bold", fillcolor="#ff9090", tooltip="10.1.0.4 | exploit 6.8 | ACS 5 | no path in model: only AV:A detection(s): cannot cross a route; needs a foothold on its own segment -- and no other host on its segment can be reached as a foothold", color="gold", penwidth=4, peripheries=2, fontsize=12];
+    "vuln:id:448604279|90043" [label="QID 90043\nCVE-2026-68821\nCVSS 6.8  cost 2.16", shape=box, style="rounded,filled", fillcolor="#ff9090", fontsize=9, color="gray30", penwidth=1, tooltip="QID 90043: CVE-2026-68821 on 10.1.0.4 | CVSS temporal 6.8, AV:A (exploitable from the same local network only) | gives control: CVSS impact C:C/I:C/A:N | no port data"];
+    "gw:phish-vnet#subscriptionId=df53b371-530a-422b-93c1-1ce2deeb0395#resourceGroupName=bilal-rg|default" [label="default [phish-vnet]", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_2 {
+    label="Component 2: 10.0.0.1";
+    fontsize=12;
+    color="black";
+    "id:468577167" [label="10.0.0.28\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="10.0.0.28 | exploit 8.8 | ACS 3", color="green", penwidth=2];
+    "vuln:id:468577167|387749" [label="QID 387749\nCVE-2026-43743, CVE-2026-43724 +36\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387749: CVE-2026-43743, CVE-2026-43724 +36 on 10.0.0.28 | Apple macOS Tahoe 26.5.2 Not Installed (127595) | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement, Privilege_Escalation, Remote_Code_Execution | no port data"];
+    "vuln:id:468577167|388123" [label="QID 388123\nCVE-2026-43819, CVE-2026-43749 +153\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 388123: CVE-2026-43819, CVE-2026-43749 +153 on 10.0.0.28 | Apple macOS Tahoe 26.6 Not Installed (128067) | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement, Privilege_Escalation, Remote_Code_Execution | no port data"];
+    "vuln:id:468577167|388357" [label="QID 388357\nCVE-2026-65339, CVE-2026-65347 +26\nCVSS 7.9  cost 1.60", shape=box, style="rounded,filled", fillcolor="#ff7e7e", fontsize=9, color="gray30", penwidth=1, tooltip="QID 388357: CVE-2026-65339, CVE-2026-65347 +26 on 10.0.0.28 | Apple macOS Tahoe 26.6.2 Not Installed (148281) | CVSS temporal 7.9, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement, Remote_Code_Execution | no port data"];
+    "gw:10.0.0.1" [label="10.0.0.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_3 {
+    label="Component 3: 192.168.0.1";
+    fontsize=12;
+    color="black";
+    "id:442834031" [label="192.168.0.205\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="192.168.0.205 | exploit 8.8 | ACS 3", color="green", penwidth=2];
+    "vuln:id:442834031|387166" [label="QID 387166\nCVE-2022-37454\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387166: CVE-2022-37454 on 192.168.0.205 | Python 3.10.x Buffer Overflow Vulnerability (CVE-2022-37454) | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label Remote_Code_Execution | port(s) 8000"];
+    "vuln:id:442834031|387154" [label="QID 387154\nCVE-2024-12718, CVE-2025-4138 +2\nCVSS 8.4  cost 1.42", shape=box, style="rounded,filled", fillcolor="#ff7676", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387154: CVE-2024-12718, CVE-2025-4138 +2 on 192.168.0.205 | Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517) | CVSS temporal 8.4, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | port(s) 8000"];
+    "vuln:id:442834031|387170" [label="QID 387170\nCVE-2022-4303, CVE-2023-0286\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387170: CVE-2022-4303, CVE-2023-0286 on 192.168.0.205 | Python 3.10 and 3.11 Multiple Vulnerabilities (CVE-2022-4303,CVE-2023-0286) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | port(s) 8000"];
+    "vuln:id:442834031|387171" [label="QID 387171\nCVE-2023-24329\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387171: CVE-2023-24329 on 192.168.0.205 | Python 3.10 and 3.11 URL Blocklist Bypass Vulnerability (CVE-2023-24329) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | port(s) 8000"];
+    "vuln:id:442834031|387133" [label="QID 387133\nCVE-2026-2297, CVE-2026-3644 +1\nCVSS 6.5  cost 2.37", shape=box, style="rounded,filled", fillcolor="#ff9595", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387133: CVE-2026-2297, CVE-2026-3644 +1 on 192.168.0.205 | Python 3.13.x and 3.14.x Multiple Vulnerabilities (CVE-2026-2297,CVE-2026-3644,CVE-2026-4224) | CVSS temporal 6.5, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | port(s) 8000"];
+    "id:505947224" [label="192.168.0.243\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.0.243 | exploit 0.0 | ACS 2"];
+    "id:364001790" [label="192.168.0.245\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.0.245 | exploit 0.0 | ACS 3"];
+    "id:413604021" [label="192.168.0.30\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.0.30 | exploit 0.0 | ACS 3"];
+    "id:504179882" [label="192.168.252.236\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.252.236 | exploit 0.0 | ACS 2"];
+    "gw:192.168.0.1" [label="192.168.0.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_4 {
+    label="Component 4: 192.168.1.1";
+    fontsize=12;
+    color="black";
+    "id:455313694" [label="192.168.1.107\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.1.107 | exploit 0.0 | ACS 3"];
+    "id:464027654" [label="192.168.1.175\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="192.168.1.175 | exploit 8.8 | ACS 3", color="green", penwidth=2];
+    "vuln:id:464027654|387166" [label="QID 387166\nCVE-2022-37454\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387166: CVE-2022-37454 on 192.168.1.175 | Python 3.10.x Buffer Overflow Vulnerability (CVE-2022-37454) | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label Remote_Code_Execution | no port data"];
+    "vuln:id:464027654|387154" [label="QID 387154\nCVE-2024-12718, CVE-2025-4138 +2\nCVSS 8.4  cost 1.42", shape=box, style="rounded,filled", fillcolor="#ff7676", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387154: CVE-2024-12718, CVE-2025-4138 +2 on 192.168.1.175 | Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517) | CVSS temporal 8.4, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:464027654|387170" [label="QID 387170\nCVE-2022-4303, CVE-2023-0286\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387170: CVE-2022-4303, CVE-2023-0286 on 192.168.1.175 | Python 3.10 and 3.11 Multiple Vulnerabilities (CVE-2022-4303,CVE-2023-0286) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "vuln:id:464027654|387171" [label="QID 387171\nCVE-2023-24329\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387171: CVE-2023-24329 on 192.168.1.175 | Python 3.10 and 3.11 URL Blocklist Bypass Vulnerability (CVE-2023-24329) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:464027654|387133" [label="QID 387133\nCVE-2026-2297, CVE-2026-3644 +1\nCVSS 6.5  cost 2.37", shape=box, style="rounded,filled", fillcolor="#ff9595", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387133: CVE-2026-2297, CVE-2026-3644 +1 on 192.168.1.175 | Python 3.13.x and 3.14.x Multiple Vulnerabilities (CVE-2026-2297,CVE-2026-3644,CVE-2026-4224) | CVSS temporal 6.5, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "id:447591960" [label="192.168.1.231\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.1.231 | exploit 0.0 | ACS 2"];
+    "id:413479531" [label="192.168.1.36\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.1.36 | exploit 0.0 | ACS 3"];
+    "id:504336118" [label="192.168.1.67\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="192.168.1.67 | exploit 8.8 | ACS 2", color="green", penwidth=2];
+    "vuln:id:504336118|387166" [label="QID 387166\nCVE-2022-37454\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387166: CVE-2022-37454 on 192.168.1.67 | Python 3.10.x Buffer Overflow Vulnerability (CVE-2022-37454) | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label Remote_Code_Execution | no port data"];
+    "vuln:id:504336118|387154" [label="QID 387154\nCVE-2024-12718, CVE-2025-4138 +2\nCVSS 8.4  cost 1.42", shape=box, style="rounded,filled", fillcolor="#ff7676", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387154: CVE-2024-12718, CVE-2025-4138 +2 on 192.168.1.67 | Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517) | CVSS temporal 8.4, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:504336118|387170" [label="QID 387170\nCVE-2022-4303, CVE-2023-0286\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387170: CVE-2022-4303, CVE-2023-0286 on 192.168.1.67 | Python 3.10 and 3.11 Multiple Vulnerabilities (CVE-2022-4303,CVE-2023-0286) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "vuln:id:504336118|387171" [label="QID 387171\nCVE-2023-24329\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387171: CVE-2023-24329 on 192.168.1.67 | Python 3.10 and 3.11 URL Blocklist Bypass Vulnerability (CVE-2023-24329) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:504336118|387133" [label="QID 387133\nCVE-2026-2297, CVE-2026-3644 +1\nCVSS 6.5  cost 2.37", shape=box, style="rounded,filled", fillcolor="#ff9595", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387133: CVE-2026-2297, CVE-2026-3644 +1 on 192.168.1.67 | Python 3.13.x and 3.14.x Multiple Vulnerabilities (CVE-2026-2297,CVE-2026-3644,CVE-2026-4224) | CVSS temporal 6.5, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "id:468654467" [label="192.168.1.76\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.1.76 | exploit 0.0 | ACS 3"];
+    "id:453354734" [label="192.168.1.86\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.1.86 | exploit 0.0 | ACS 3"];
+    "gw:192.168.1.1" [label="192.168.1.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_5 {
+    label="Component 5: 192.168.252.1";
+    fontsize=12;
+    color="black";
+    "id:350894185" [label="10.228.243.22\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="10.228.243.22 | exploit 0.0 | ACS 3"];
+    "id:452793342" [label="192.168.1.101\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="192.168.1.101 | exploit 8.8 | ACS 3", color="green", penwidth=2];
+    "vuln:id:452793342|387166" [label="QID 387166\nCVE-2022-37454\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387166: CVE-2022-37454 on 192.168.1.101 | Python 3.10.x Buffer Overflow Vulnerability (CVE-2022-37454) | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label Remote_Code_Execution | no port data"];
+    "vuln:id:452793342|387154" [label="QID 387154\nCVE-2024-12718, CVE-2025-4138 +2\nCVSS 8.4  cost 1.42", shape=box, style="rounded,filled", fillcolor="#ff7676", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387154: CVE-2024-12718, CVE-2025-4138 +2 on 192.168.1.101 | Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517) | CVSS temporal 8.4, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:452793342|387170" [label="QID 387170\nCVE-2022-4303, CVE-2023-0286\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387170: CVE-2022-4303, CVE-2023-0286 on 192.168.1.101 | Python 3.10 and 3.11 Multiple Vulnerabilities (CVE-2022-4303,CVE-2023-0286) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "vuln:id:452793342|387171" [label="QID 387171\nCVE-2023-24329\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387171: CVE-2023-24329 on 192.168.1.101 | Python 3.10 and 3.11 URL Blocklist Bypass Vulnerability (CVE-2023-24329) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:452793342|387133" [label="QID 387133\nCVE-2026-2297, CVE-2026-3644 +1\nCVSS 6.5  cost 2.37", shape=box, style="rounded,filled", fillcolor="#ff9595", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387133: CVE-2026-2297, CVE-2026-3644 +1 on 192.168.1.101 | Python 3.13.x and 3.14.x Multiple Vulnerabilities (CVE-2026-2297,CVE-2026-3644,CVE-2026-4224) | CVSS temporal 6.5, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "id:466045130" [label="192.168.1.212\nexploit 8.4", style="filled", fillcolor="#ff7676", tooltip="192.168.1.212 | exploit 8.4 | ACS 3", color="green", penwidth=2];
+    "vuln:id:466045130|387154" [label="QID 387154\nCVE-2024-12718, CVE-2025-4138 +2\nCVSS 8.4  cost 1.42", shape=box, style="rounded,filled", fillcolor="#ff7676", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387154: CVE-2024-12718, CVE-2025-4138 +2 on 192.168.1.212 | Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517) | CVSS temporal 8.4, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | port(s) 8000"];
+    "id:438447895" [label="192.168.252.252\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.252.252 | exploit 0.0 | ACS 3"];
+    "id:457075255" [label="192.168.252.50\nexploit 3.3", style="filled", fillcolor="#ffc9c9", tooltip="192.168.252.50 | exploit 3.3 | ACS 3"];
+    "id:514179574" [label="192.168.253.0\nexploit 0.0", style="filled", fillcolor="#ffffff", tooltip="192.168.253.0 | exploit 0.0 | ACS 3"];
+    "id:430834525" [label="192.168.253.151\nexploit 9.0", style="filled", fillcolor="#ff6c6c", tooltip="192.168.253.151 | exploit 9.0 | ACS 3", color="green", penwidth=2];
+    "vuln:id:430834525|388376" [label="QID 388376\nCVE-2026-74967, CVE-2026-74990 +56\nCVSS 9  cost 1.23", shape=box, style="rounded,filled", fillcolor="#ff6c6c", fontsize=9, color="gray30", penwidth=1, tooltip="QID 388376: CVE-2026-74967, CVE-2026-74990 +56 on 192.168.253.151 | Mozilla Firefox Multiple Vulnerabilities (MFSA2026-74) | CVSS temporal 9, AV:N (exploitable over the network) | gives control: threat-intel label Privilege_Escalation, Remote_Code_Execution | no port data"];
+    "vuln:id:430834525|388592" [label="QID 388592\nCVE-2026-84141, CVE-2026-84124 +27\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 388592: CVE-2026-84141, CVE-2026-84124 +27 on 192.168.253.151 | Mozilla Firefox Multiple Vulnerabilities (MFSA2026-82) | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement, Privilege_Escalation, Remote_Code_Execution | no port data"];
+    "vuln:id:430834525|92441" [label="QID 92441\nCVE-2026-70336, CVE-2026-70335 +8\nCVSS 7.7  cost 1.69", shape=box, style="rounded,filled", fillcolor="#ff8181", fontsize=9, color="gray30", penwidth=1, tooltip="QID 92441: CVE-2026-70336, CVE-2026-70335 +8 on 192.168.253.151 | Microsoft Visual Studio Code Vulnerability August 2026 | CVSS temporal 7.7, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement, Privilege_Escalation, Remote_Code_Execution | no port data"];
+    "id:456315946" [label="192.168.253.204\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="192.168.253.204 | exploit 8.8 | ACS 3", color="green", penwidth=2];
+    "vuln:id:456315946|387166" [label="QID 387166\nCVE-2022-37454\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387166: CVE-2022-37454 on 192.168.253.204 | Python 3.10.x Buffer Overflow Vulnerability (CVE-2022-37454) | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label Remote_Code_Execution | no port data"];
+    "vuln:id:456315946|387154" [label="QID 387154\nCVE-2024-12718, CVE-2025-4138 +2\nCVSS 8.4  cost 1.42", shape=box, style="rounded,filled", fillcolor="#ff7676", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387154: CVE-2024-12718, CVE-2025-4138 +2 on 192.168.253.204 | Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517) | CVSS temporal 8.4, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:456315946|387170" [label="QID 387170\nCVE-2022-4303, CVE-2023-0286\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387170: CVE-2022-4303, CVE-2023-0286 on 192.168.253.204 | Python 3.10 and 3.11 Multiple Vulnerabilities (CVE-2022-4303,CVE-2023-0286) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "vuln:id:456315946|387171" [label="QID 387171\nCVE-2023-24329\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387171: CVE-2023-24329 on 192.168.253.204 | Python 3.10 and 3.11 URL Blocklist Bypass Vulnerability (CVE-2023-24329) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:456315946|387133" [label="QID 387133\nCVE-2026-2297, CVE-2026-3644 +1\nCVSS 6.5  cost 2.37", shape=box, style="rounded,filled", fillcolor="#ff9595", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387133: CVE-2026-2297, CVE-2026-3644 +1 on 192.168.253.204 | Python 3.13.x and 3.14.x Multiple Vulnerabilities (CVE-2026-2297,CVE-2026-3644,CVE-2026-4224) | CVSS temporal 6.5, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "gw:192.168.252.1" [label="192.168.252.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_6 {
+    label="Component 6: 192.168.73.1";
+    fontsize=12;
+    color="black";
+    "id:457162206" [label="192.168.73.17\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="192.168.73.17 | exploit 8.8 | ACS 3", color="green", penwidth=2];
+    "vuln:id:457162206|387166" [label="QID 387166\nCVE-2022-37454\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387166: CVE-2022-37454 on 192.168.73.17 | Python 3.10.x Buffer Overflow Vulnerability (CVE-2022-37454) | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label Remote_Code_Execution | no port data"];
+    "vuln:id:457162206|387154" [label="QID 387154\nCVE-2024-12718, CVE-2025-4138 +2\nCVSS 8.4  cost 1.42", shape=box, style="rounded,filled", fillcolor="#ff7676", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387154: CVE-2024-12718, CVE-2025-4138 +2 on 192.168.73.17 | Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517) | CVSS temporal 8.4, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:457162206|387170" [label="QID 387170\nCVE-2022-4303, CVE-2023-0286\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387170: CVE-2022-4303, CVE-2023-0286 on 192.168.73.17 | Python 3.10 and 3.11 Multiple Vulnerabilities (CVE-2022-4303,CVE-2023-0286) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "vuln:id:457162206|387171" [label="QID 387171\nCVE-2023-24329\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387171: CVE-2023-24329 on 192.168.73.17 | Python 3.10 and 3.11 URL Blocklist Bypass Vulnerability (CVE-2023-24329) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:457162206|387133" [label="QID 387133\nCVE-2026-2297, CVE-2026-3644 +1\nCVSS 6.5  cost 2.37", shape=box, style="rounded,filled", fillcolor="#ff9595", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387133: CVE-2026-2297, CVE-2026-3644 +1 on 192.168.73.17 | Python 3.13.x and 3.14.x Multiple Vulnerabilities (CVE-2026-2297,CVE-2026-3644,CVE-2026-4224) | CVSS temporal 6.5, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "gw:192.168.73.1" [label="192.168.73.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_7 {
+    label="Component 7: 192.168.88.1";
+    fontsize=12;
+    color="black";
+    "id:446838322" [label="192.168.88.22\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="192.168.88.22 | exploit 8.8 | ACS 3", color="green", penwidth=2];
+    "vuln:id:446838322|387166" [label="QID 387166\nCVE-2022-37454\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387166: CVE-2022-37454 on 192.168.88.22 | Python 3.10.x Buffer Overflow Vulnerability (CVE-2022-37454) | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label Remote_Code_Execution | no port data"];
+    "vuln:id:446838322|387154" [label="QID 387154\nCVE-2024-12718, CVE-2025-4138 +2\nCVSS 8.4  cost 1.42", shape=box, style="rounded,filled", fillcolor="#ff7676", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387154: CVE-2024-12718, CVE-2025-4138 +2 on 192.168.88.22 | Python 3.10.x to 3.14.x Multiple Vulnerabilities (CVE-2024-12718,CVE-2025-4138,CVE-2025-4330,CVE-2025-4517) | CVSS temporal 8.4, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:446838322|387170" [label="QID 387170\nCVE-2022-4303, CVE-2023-0286\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387170: CVE-2022-4303, CVE-2023-0286 on 192.168.88.22 | Python 3.10 and 3.11 Multiple Vulnerabilities (CVE-2022-4303,CVE-2023-0286) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "vuln:id:446838322|387171" [label="QID 387171\nCVE-2023-24329\nCVSS 6.7  cost 2.23", shape=box, style="rounded,filled", fillcolor="#ff9292", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387171: CVE-2023-24329 on 192.168.88.22 | Python 3.10 and 3.11 URL Blocklist Bypass Vulnerability (CVE-2023-24329) | CVSS temporal 6.7, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement | no port data"];
+    "vuln:id:446838322|387133" [label="QID 387133\nCVE-2026-2297, CVE-2026-3644 +1\nCVSS 6.5  cost 2.37", shape=box, style="rounded,filled", fillcolor="#ff9595", fontsize=9, color="gray30", penwidth=1, tooltip="QID 387133: CVE-2026-2297, CVE-2026-3644 +1 on 192.168.88.22 | Python 3.13.x and 3.14.x Multiple Vulnerabilities (CVE-2026-2297,CVE-2026-3644,CVE-2026-4224) | CVSS temporal 6.5, AV:N (exploitable over the network) | gives control: CVSS impact C:N/I:H/A:N | no port data"];
+    "gw:192.168.88.1" [label="192.168.88.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+  subgraph cluster_8 {
+    label="Component 8: 10.255.132.1";
+    fontsize=12;
+    color="black";
+    "id:516200971" [label="10.255.132.187\nexploit 8.8", style="filled", fillcolor="#ff7070", tooltip="10.255.132.187 | exploit 8.8 | ACS 2", color="green", penwidth=2];
+    "vuln:id:516200971|106331" [label="QID 106331\nCVSS 8.8  cost 1.29", shape=box, style="rounded,filled", fillcolor="#ff7070", fontsize=9, color="gray30", penwidth=1, tooltip="QID 106331 on 10.255.132.187 | EOL/Obsolete Operating System: Microsoft Windows 11 23H2 (Home|Pro|Pro Education|Pro for Workstations|SE) Detected | CVSS temporal 8.8, AV:N (exploitable over the network) | gives control: threat-intel label High_Lateral_Movement, Privilege_Escalation, Remote_Code_Execution | port(s) 123,49666,49678"];
+    "gw:10.255.132.1" [label="10.255.132.1", shape=box, style="filled", fillcolor="#87ceeb"];
+  }
+
+
+  // -- entry access edges: INTERNET -> [vulnerability] (hover for detail) --
+  "__INTERNET__" -> "vuln:id:468577167|387749" [color="green", style=bold, tooltip="from the internet: QID 387749: CVE-2026-43743, CVE-2026-43724 +36  [port ?]"];
+  "__INTERNET__" -> "vuln:id:468577167|388123" [color="green", style=bold, tooltip="from the internet: QID 388123: CVE-2026-43819, CVE-2026-43749 +153  [port ?]"];
+  "__INTERNET__" -> "vuln:id:468577167|388357" [color="green", style=bold, tooltip="from the internet: QID 388357: CVE-2026-65339, CVE-2026-65347 +26  [port ?]"];
+  "__INTERNET__" -> "vuln:id:516200971|106331" [color="green", style=bold, tooltip="from the internet: QID 106331  [port 123,49666,49678 (service match)]"];
+  "__INTERNET__" -> "vuln:id:442834031|387133" [color="green", style=bold, tooltip="from the internet: QID 387133: CVE-2026-2297, CVE-2026-3644 +1  [port 8000 (service match)]"];
+  "__INTERNET__" -> "vuln:id:442834031|387154" [color="green", style=bold, tooltip="from the internet: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port 8000 (service match)]"];
+  "__INTERNET__" -> "vuln:id:442834031|387166" [color="green", style=bold, tooltip="from the internet: QID 387166: CVE-2022-37454  [port 8000 (service match)]"];
+  "__INTERNET__" -> "vuln:id:442834031|387170" [color="green", style=bold, tooltip="from the internet: QID 387170: CVE-2022-4303, CVE-2023-0286  [port 8000 (service match)]"];
+  "__INTERNET__" -> "vuln:id:442834031|387171" [color="green", style=bold, tooltip="from the internet: QID 387171: CVE-2023-24329  [port 8000 (service match)]"];
+  "__INTERNET__" -> "vuln:id:452793342|387133" [color="green", style=bold, tooltip="from the internet: QID 387133: CVE-2026-2297, CVE-2026-3644 +1  [port ?]"];
+  "__INTERNET__" -> "vuln:id:452793342|387154" [color="green", style=bold, tooltip="from the internet: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port ?]"];
+  "__INTERNET__" -> "vuln:id:452793342|387166" [color="green", style=bold, tooltip="from the internet: QID 387166: CVE-2022-37454  [port ?]"];
+  "__INTERNET__" -> "vuln:id:452793342|387170" [color="green", style=bold, tooltip="from the internet: QID 387170: CVE-2022-4303, CVE-2023-0286  [port ?]"];
+  "__INTERNET__" -> "vuln:id:452793342|387171" [color="green", style=bold, tooltip="from the internet: QID 387171: CVE-2023-24329  [port ?]"];
+  "__INTERNET__" -> "vuln:id:464027654|387133" [color="green", style=bold, tooltip="from the internet: QID 387133: CVE-2026-2297, CVE-2026-3644 +1  [port ?]"];
+  "__INTERNET__" -> "vuln:id:464027654|387154" [color="green", style=bold, tooltip="from the internet: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port ?]"];
+  "__INTERNET__" -> "vuln:id:464027654|387166" [color="green", style=bold, tooltip="from the internet: QID 387166: CVE-2022-37454  [port ?]"];
+  "__INTERNET__" -> "vuln:id:464027654|387170" [color="green", style=bold, tooltip="from the internet: QID 387170: CVE-2022-4303, CVE-2023-0286  [port ?]"];
+  "__INTERNET__" -> "vuln:id:464027654|387171" [color="green", style=bold, tooltip="from the internet: QID 387171: CVE-2023-24329  [port ?]"];
+  "__INTERNET__" -> "vuln:id:466045130|387154" [color="green", style=bold, tooltip="from the internet: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port 8000 (service match)]"];
+  "__INTERNET__" -> "vuln:id:504336118|387133" [color="green", style=bold, tooltip="from the internet: QID 387133: CVE-2026-2297, CVE-2026-3644 +1  [port ?]"];
+  "__INTERNET__" -> "vuln:id:504336118|387154" [color="green", style=bold, tooltip="from the internet: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port ?]"];
+  "__INTERNET__" -> "vuln:id:504336118|387166" [color="green", style=bold, tooltip="from the internet: QID 387166: CVE-2022-37454  [port ?]"];
+  "__INTERNET__" -> "vuln:id:504336118|387170" [color="green", style=bold, tooltip="from the internet: QID 387170: CVE-2022-4303, CVE-2023-0286  [port ?]"];
+  "__INTERNET__" -> "vuln:id:504336118|387171" [color="green", style=bold, tooltip="from the internet: QID 387171: CVE-2023-24329  [port ?]"];
+  "__INTERNET__" -> "vuln:id:430834525|388376" [color="green", style=bold, tooltip="from the internet: QID 388376: CVE-2026-74967, CVE-2026-74990 +56  [port ?]"];
+  "__INTERNET__" -> "vuln:id:430834525|388592" [color="green", style=bold, tooltip="from the internet: QID 388592: CVE-2026-84141, CVE-2026-84124 +27  [port ?]"];
+  "__INTERNET__" -> "vuln:id:430834525|92441" [color="green", style=bold, tooltip="from the internet: QID 92441: CVE-2026-70336, CVE-2026-70335 +8  [port ?]"];
+  "__INTERNET__" -> "vuln:id:456315946|387133" [color="green", style=bold, tooltip="from the internet: QID 387133: CVE-2026-2297, CVE-2026-3644 +1  [port ?]"];
+  "__INTERNET__" -> "vuln:id:456315946|387154" [color="green", style=bold, tooltip="from the internet: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port ?]"];
+  "__INTERNET__" -> "vuln:id:456315946|387166" [color="green", style=bold, tooltip="from the internet: QID 387166: CVE-2022-37454  [port ?]"];
+  "__INTERNET__" -> "vuln:id:456315946|387170" [color="green", style=bold, tooltip="from the internet: QID 387170: CVE-2022-4303, CVE-2023-0286  [port ?]"];
+  "__INTERNET__" -> "vuln:id:456315946|387171" [color="green", style=bold, tooltip="from the internet: QID 387171: CVE-2023-24329  [port ?]"];
+  "__INTERNET__" -> "vuln:id:457162206|387133" [color="green", style=bold, tooltip="from the internet: QID 387133: CVE-2026-2297, CVE-2026-3644 +1  [port ?]"];
+  "__INTERNET__" -> "vuln:id:457162206|387154" [color="green", style=bold, tooltip="from the internet: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port ?]"];
+  "__INTERNET__" -> "vuln:id:457162206|387166" [color="green", style=bold, tooltip="from the internet: QID 387166: CVE-2022-37454  [port ?]"];
+  "__INTERNET__" -> "vuln:id:457162206|387170" [color="green", style=bold, tooltip="from the internet: QID 387170: CVE-2022-4303, CVE-2023-0286  [port ?]"];
+  "__INTERNET__" -> "vuln:id:457162206|387171" [color="green", style=bold, tooltip="from the internet: QID 387171: CVE-2023-24329  [port ?]"];
+  "__INTERNET__" -> "vuln:id:446838322|387133" [color="green", style=bold, tooltip="from the internet: QID 387133: CVE-2026-2297, CVE-2026-3644 +1  [port ?]"];
+  "__INTERNET__" -> "vuln:id:446838322|387154" [color="green", style=bold, tooltip="from the internet: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port ?]"];
+  "__INTERNET__" -> "vuln:id:446838322|387166" [color="green", style=bold, tooltip="from the internet: QID 387166: CVE-2022-37454  [port ?]"];
+  "__INTERNET__" -> "vuln:id:446838322|387170" [color="green", style=bold, tooltip="from the internet: QID 387170: CVE-2022-4303, CVE-2023-0286  [port ?]"];
+  "__INTERNET__" -> "vuln:id:446838322|387171" [color="green", style=bold, tooltip="from the internet: QID 387171: CVE-2023-24329  [port ?]"];
+
+  // -- membership edges (orange arrow = pivot step on a highlighted path) --
+  "id:468577167" -> "gw:10.0.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:448604279" -> "gw:phish-vnet#subscriptionId=df53b371-530a-422b-93c1-1ce2deeb0395#resourceGroupName=bilal-rg|default" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:350894185" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:516200971" -> "gw:10.255.132.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:442834031" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:505947224" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:364001790" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:413604021" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:452793342" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:455313694" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:464027654" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:466045130" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:447591960" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:413479531" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:504336118" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:468654467" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:453354734" -> "gw:192.168.1.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:504179882" -> "gw:192.168.0.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:438447895" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:457075255" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:514179574" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:430834525" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:456315946" -> "gw:192.168.252.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:457162206" -> "gw:192.168.73.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+  "id:446838322" -> "gw:192.168.88.1" [color="gray50", penwidth=1, dir=none, style=dashed];
+
+  // -- bridge edges (multi-homed host) --
+
+  // -- routed edges (--reachability; allowed ports shown) --
+  "gw:10.0.0.1" -> "gw:10.255.132.1" [label="routed ports 22,443,8000", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:10.255.132.1" -> "gw:10.0.0.1" [label="routed ports 22,443,8000", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:10.255.132.1" -> "gw:192.168.1.1" [label="routed ports 443,8000", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.1.1" -> "gw:192.168.252.1" [label="routed ports 443,445,8000", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.252.1" -> "gw:192.168.0.1" [label="routed ports 135,445,3389", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.252.1" -> "gw:192.168.1.1" [label="routed ports 443,445,8000", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.252.1" -> "gw:phish-vnet#subscriptionId=df53b371-530a-422b-93c1-1ce2deeb0395#resourceGroupName=bilal-rg|default" [label="routed ports 443,8000", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.73.1" -> "gw:192.168.252.1" [label="routed ports 445,8000", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+  "gw:192.168.88.1" -> "gw:192.168.252.1" [label="routed ports 445,8000", color="steelblue", fontcolor="steelblue4", penwidth=1.5, style=dotted];
+
+  // -- access edges, same segment: segment -> [vulnerability] --
+  "gw:10.0.0.1" -> "vuln:id:468577167|387749" [color="red", penwidth=1, tooltip="same segment: QID 387749: CVE-2026-43743, CVE-2026-43724 +36"];
+  "gw:10.0.0.1" -> "vuln:id:468577167|388123" [color="red", penwidth=1, tooltip="same segment: QID 388123: CVE-2026-43819, CVE-2026-43749 +153"];
+  "gw:10.0.0.1" -> "vuln:id:468577167|388357" [color="red", penwidth=1, tooltip="same segment: QID 388357: CVE-2026-65339, CVE-2026-65347 +26"];
+  "gw:phish-vnet#subscriptionId=df53b371-530a-422b-93c1-1ce2deeb0395#resourceGroupName=bilal-rg|default" -> "vuln:id:448604279|90043" [color="red", penwidth=1, tooltip="same segment: QID 90043: CVE-2026-68821"];
+  "gw:10.255.132.1" -> "vuln:id:516200971|106331" [color="red", penwidth=1, tooltip="same segment: QID 106331"];
+  "gw:192.168.0.1" -> "vuln:id:442834031|387133" [color="red", penwidth=1, tooltip="same segment: QID 387133: CVE-2026-2297, CVE-2026-3644 +1"];
+  "gw:192.168.0.1" -> "vuln:id:442834031|387154" [color="red", penwidth=1, tooltip="same segment: QID 387154: CVE-2024-12718, CVE-2025-4138 +2"];
+  "gw:192.168.0.1" -> "vuln:id:442834031|387166" [color="red", penwidth=1, tooltip="same segment: QID 387166: CVE-2022-37454"];
+  "gw:192.168.0.1" -> "vuln:id:442834031|387170" [color="red", penwidth=1, tooltip="same segment: QID 387170: CVE-2022-4303, CVE-2023-0286"];
+  "gw:192.168.0.1" -> "vuln:id:442834031|387171" [color="red", penwidth=1, tooltip="same segment: QID 387171: CVE-2023-24329"];
+  "gw:192.168.252.1" -> "vuln:id:452793342|387133" [color="red", penwidth=1, tooltip="same segment: QID 387133: CVE-2026-2297, CVE-2026-3644 +1"];
+  "gw:192.168.252.1" -> "vuln:id:452793342|387154" [color="red", penwidth=1, tooltip="same segment: QID 387154: CVE-2024-12718, CVE-2025-4138 +2"];
+  "gw:192.168.252.1" -> "vuln:id:452793342|387166" [color="red", penwidth=1, tooltip="same segment: QID 387166: CVE-2022-37454"];
+  "gw:192.168.252.1" -> "vuln:id:452793342|387170" [color="red", penwidth=1, tooltip="same segment: QID 387170: CVE-2022-4303, CVE-2023-0286"];
+  "gw:192.168.252.1" -> "vuln:id:452793342|387171" [color="red", penwidth=1, tooltip="same segment: QID 387171: CVE-2023-24329"];
+  "gw:192.168.1.1" -> "vuln:id:464027654|387133" [color="red", penwidth=1, tooltip="same segment: QID 387133: CVE-2026-2297, CVE-2026-3644 +1"];
+  "gw:192.168.1.1" -> "vuln:id:464027654|387154" [color="red", penwidth=1, tooltip="same segment: QID 387154: CVE-2024-12718, CVE-2025-4138 +2"];
+  "gw:192.168.1.1" -> "vuln:id:464027654|387166" [color="red", penwidth=1, tooltip="same segment: QID 387166: CVE-2022-37454"];
+  "gw:192.168.1.1" -> "vuln:id:464027654|387170" [color="red", penwidth=1, tooltip="same segment: QID 387170: CVE-2022-4303, CVE-2023-0286"];
+  "gw:192.168.1.1" -> "vuln:id:464027654|387171" [color="red", penwidth=1, tooltip="same segment: QID 387171: CVE-2023-24329"];
+  "gw:192.168.252.1" -> "vuln:id:466045130|387154" [color="red", penwidth=1, tooltip="same segment: QID 387154: CVE-2024-12718, CVE-2025-4138 +2"];
+  "gw:192.168.1.1" -> "vuln:id:504336118|387133" [color="red", penwidth=1, tooltip="same segment: QID 387133: CVE-2026-2297, CVE-2026-3644 +1"];
+  "gw:192.168.1.1" -> "vuln:id:504336118|387154" [color="red", penwidth=1, tooltip="same segment: QID 387154: CVE-2024-12718, CVE-2025-4138 +2"];
+  "gw:192.168.1.1" -> "vuln:id:504336118|387166" [color="red", penwidth=1, tooltip="same segment: QID 387166: CVE-2022-37454"];
+  "gw:192.168.1.1" -> "vuln:id:504336118|387170" [color="red", penwidth=1, tooltip="same segment: QID 387170: CVE-2022-4303, CVE-2023-0286"];
+  "gw:192.168.1.1" -> "vuln:id:504336118|387171" [color="red", penwidth=1, tooltip="same segment: QID 387171: CVE-2023-24329"];
+  "gw:192.168.252.1" -> "vuln:id:430834525|388376" [color="red", penwidth=1, tooltip="same segment: QID 388376: CVE-2026-74967, CVE-2026-74990 +56"];
+  "gw:192.168.252.1" -> "vuln:id:430834525|388592" [color="red", penwidth=1, tooltip="same segment: QID 388592: CVE-2026-84141, CVE-2026-84124 +27"];
+  "gw:192.168.252.1" -> "vuln:id:430834525|92441" [color="red", penwidth=1, tooltip="same segment: QID 92441: CVE-2026-70336, CVE-2026-70335 +8"];
+  "gw:192.168.252.1" -> "vuln:id:456315946|387133" [color="red", penwidth=1, tooltip="same segment: QID 387133: CVE-2026-2297, CVE-2026-3644 +1"];
+  "gw:192.168.252.1" -> "vuln:id:456315946|387154" [color="red", penwidth=1, tooltip="same segment: QID 387154: CVE-2024-12718, CVE-2025-4138 +2"];
+  "gw:192.168.252.1" -> "vuln:id:456315946|387166" [color="red", penwidth=1, tooltip="same segment: QID 387166: CVE-2022-37454"];
+  "gw:192.168.252.1" -> "vuln:id:456315946|387170" [color="red", penwidth=1, tooltip="same segment: QID 387170: CVE-2022-4303, CVE-2023-0286"];
+  "gw:192.168.252.1" -> "vuln:id:456315946|387171" [color="red", penwidth=1, tooltip="same segment: QID 387171: CVE-2023-24329"];
+  "gw:192.168.73.1" -> "vuln:id:457162206|387133" [color="red", penwidth=1, tooltip="same segment: QID 387133: CVE-2026-2297, CVE-2026-3644 +1"];
+  "gw:192.168.73.1" -> "vuln:id:457162206|387154" [color="red", penwidth=1, tooltip="same segment: QID 387154: CVE-2024-12718, CVE-2025-4138 +2"];
+  "gw:192.168.73.1" -> "vuln:id:457162206|387166" [color="red", penwidth=1, tooltip="same segment: QID 387166: CVE-2022-37454"];
+  "gw:192.168.73.1" -> "vuln:id:457162206|387170" [color="red", penwidth=1, tooltip="same segment: QID 387170: CVE-2022-4303, CVE-2023-0286"];
+  "gw:192.168.73.1" -> "vuln:id:457162206|387171" [color="red", penwidth=1, tooltip="same segment: QID 387171: CVE-2023-24329"];
+  "gw:192.168.88.1" -> "vuln:id:446838322|387133" [color="red", penwidth=1, tooltip="same segment: QID 387133: CVE-2026-2297, CVE-2026-3644 +1"];
+  "gw:192.168.88.1" -> "vuln:id:446838322|387154" [color="red", penwidth=1, tooltip="same segment: QID 387154: CVE-2024-12718, CVE-2025-4138 +2"];
+  "gw:192.168.88.1" -> "vuln:id:446838322|387166" [color="red", penwidth=1, tooltip="same segment: QID 387166: CVE-2022-37454"];
+  "gw:192.168.88.1" -> "vuln:id:446838322|387170" [color="red", penwidth=1, tooltip="same segment: QID 387170: CVE-2022-4303, CVE-2023-0286"];
+  "gw:192.168.88.1" -> "vuln:id:446838322|387171" [color="red", penwidth=1, tooltip="same segment: QID 387171: CVE-2023-24329"];
+
+  // -- access edges, across a route: segment -> [vulnerability] --
+  "gw:192.168.1.1" -> "vuln:id:466045130|387154" [color="firebrick", style=dashed, penwidth=1.5, tooltip="across a route: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port 8000 (service match)]  route cost 1"];
+  "gw:192.168.73.1" -> "vuln:id:466045130|387154" [color="firebrick", style=dashed, penwidth=1.5, tooltip="across a route: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port 8000 (service match)]  route cost 1"];
+  "gw:192.168.88.1" -> "vuln:id:466045130|387154" [color="firebrick", style=dashed, penwidth=1.5, tooltip="across a route: QID 387154: CVE-2024-12718, CVE-2025-4138 +2  [port 8000 (service match)]  route cost 1"];
+
+  // -- exploit edges: [vulnerability] -> host it gives control of --
+  "vuln:id:468577167|387749" -> "id:468577167" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 10.0.0.28  cost 1.29"];
+  "vuln:id:468577167|388123" -> "id:468577167" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 10.0.0.28  cost 1.29"];
+  "vuln:id:468577167|388357" -> "id:468577167" [color="darkred", penwidth=2.98, tooltip="exploit gives control of 10.0.0.28  cost 1.60"];
+  "vuln:id:448604279|90043" -> "id:448604279" [color="darkred", penwidth=2.70, tooltip="exploit gives control of 10.1.0.4  cost 2.16"];
+  "vuln:id:516200971|106331" -> "id:516200971" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 10.255.132.187  cost 1.29"];
+  "vuln:id:442834031|387133" -> "id:442834031" [color="darkred", penwidth=2.62, tooltip="exploit gives control of 192.168.0.205  cost 2.37"];
+  "vuln:id:442834031|387154" -> "id:442834031" [color="darkred", penwidth=3.10, tooltip="exploit gives control of 192.168.0.205  cost 1.42"];
+  "vuln:id:442834031|387166" -> "id:442834031" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 192.168.0.205  cost 1.29"];
+  "vuln:id:442834031|387170" -> "id:442834031" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.0.205  cost 2.23"];
+  "vuln:id:442834031|387171" -> "id:442834031" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.0.205  cost 2.23"];
+  "vuln:id:452793342|387133" -> "id:452793342" [color="darkred", penwidth=2.62, tooltip="exploit gives control of 192.168.1.101  cost 2.37"];
+  "vuln:id:452793342|387154" -> "id:452793342" [color="darkred", penwidth=3.10, tooltip="exploit gives control of 192.168.1.101  cost 1.42"];
+  "vuln:id:452793342|387166" -> "id:452793342" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 192.168.1.101  cost 1.29"];
+  "vuln:id:452793342|387170" -> "id:452793342" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.1.101  cost 2.23"];
+  "vuln:id:452793342|387171" -> "id:452793342" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.1.101  cost 2.23"];
+  "vuln:id:464027654|387133" -> "id:464027654" [color="darkred", penwidth=2.62, tooltip="exploit gives control of 192.168.1.175  cost 2.37"];
+  "vuln:id:464027654|387154" -> "id:464027654" [color="darkred", penwidth=3.10, tooltip="exploit gives control of 192.168.1.175  cost 1.42"];
+  "vuln:id:464027654|387166" -> "id:464027654" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 192.168.1.175  cost 1.29"];
+  "vuln:id:464027654|387170" -> "id:464027654" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.1.175  cost 2.23"];
+  "vuln:id:464027654|387171" -> "id:464027654" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.1.175  cost 2.23"];
+  "vuln:id:466045130|387154" -> "id:466045130" [color="darkred", penwidth=3.10, tooltip="exploit gives control of 192.168.1.212  cost 1.42"];
+  "vuln:id:504336118|387133" -> "id:504336118" [color="darkred", penwidth=2.62, tooltip="exploit gives control of 192.168.1.67  cost 2.37"];
+  "vuln:id:504336118|387154" -> "id:504336118" [color="darkred", penwidth=3.10, tooltip="exploit gives control of 192.168.1.67  cost 1.42"];
+  "vuln:id:504336118|387166" -> "id:504336118" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 192.168.1.67  cost 1.29"];
+  "vuln:id:504336118|387170" -> "id:504336118" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.1.67  cost 2.23"];
+  "vuln:id:504336118|387171" -> "id:504336118" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.1.67  cost 2.23"];
+  "vuln:id:430834525|388376" -> "id:430834525" [color="darkred", penwidth=3.25, tooltip="exploit gives control of 192.168.253.151  cost 1.23"];
+  "vuln:id:430834525|388592" -> "id:430834525" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 192.168.253.151  cost 1.29"];
+  "vuln:id:430834525|92441" -> "id:430834525" [color="darkred", penwidth=2.92, tooltip="exploit gives control of 192.168.253.151  cost 1.69"];
+  "vuln:id:456315946|387133" -> "id:456315946" [color="darkred", penwidth=2.62, tooltip="exploit gives control of 192.168.253.204  cost 2.37"];
+  "vuln:id:456315946|387154" -> "id:456315946" [color="darkred", penwidth=3.10, tooltip="exploit gives control of 192.168.253.204  cost 1.42"];
+  "vuln:id:456315946|387166" -> "id:456315946" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 192.168.253.204  cost 1.29"];
+  "vuln:id:456315946|387170" -> "id:456315946" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.253.204  cost 2.23"];
+  "vuln:id:456315946|387171" -> "id:456315946" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.253.204  cost 2.23"];
+  "vuln:id:457162206|387133" -> "id:457162206" [color="darkred", penwidth=2.62, tooltip="exploit gives control of 192.168.73.17  cost 2.37"];
+  "vuln:id:457162206|387154" -> "id:457162206" [color="darkred", penwidth=3.10, tooltip="exploit gives control of 192.168.73.17  cost 1.42"];
+  "vuln:id:457162206|387166" -> "id:457162206" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 192.168.73.17  cost 1.29"];
+  "vuln:id:457162206|387170" -> "id:457162206" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.73.17  cost 2.23"];
+  "vuln:id:457162206|387171" -> "id:457162206" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.73.17  cost 2.23"];
+  "vuln:id:446838322|387133" -> "id:446838322" [color="darkred", penwidth=2.62, tooltip="exploit gives control of 192.168.88.22  cost 2.37"];
+  "vuln:id:446838322|387154" -> "id:446838322" [color="darkred", penwidth=3.10, tooltip="exploit gives control of 192.168.88.22  cost 1.42"];
+  "vuln:id:446838322|387166" -> "id:446838322" [color="darkred", penwidth=3.20, tooltip="exploit gives control of 192.168.88.22  cost 1.29"];
+  "vuln:id:446838322|387170" -> "id:446838322" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.88.22  cost 2.23"];
+  "vuln:id:446838322|387171" -> "id:446838322" [color="darkred", penwidth=2.67, tooltip="exploit gives control of 192.168.88.22  cost 2.23"];
+
+  subgraph cluster_legend {
+    label="Legend"; fontsize=12; color="black"; style=dashed;
+    legend_internet [label="INTERNET", shape=doubleoctagon, style=filled, fillcolor="#333333", fontcolor=white];
+    legend_vuln_e [label="QID 12345\nCVE-2024-0001\nCVSS 9.5  cost 1.11", shape=box, style="rounded,filled", fontsize=9, fillcolor="#ff6464"];
+    legend_entry [label="Entry-point host\n(externalAttack + AV:N detection)", style=filled, fillcolor="#ffffff", color="green", penwidth=2];
+    legend_hv [label="High-value target\n(path value = ACS / cost x 10)", style="filled,bold", fillcolor="#ffffff", color="gold", penwidth=4, peripheries=2];
+    legend_vuln_l [label="Vulnerability\n(one per QID per host)", shape=box, style="rounded,filled", fontsize=9, fillcolor="#ff8d8d"];
+    legend_vuln_r [label="Vulnerability\n(AV:N, allowed port)", shape=box, style="rounded,filled", fontsize=9, fillcolor="#ff7d7d"];
+    legend_x10 [label="exploit 10\n(easily exploitable)", style=filled, fillcolor="#ff5c5c"];
+    legend_x5 [label="exploit 5", style=filled, fillcolor="#ffaeae"];
+    legend_x0 [label="exploit 0\n(nothing usable)", style=filled, fillcolor="#ffffff"];
+    legend_comp [label="10.0.0.5\nexploit 8.8\ncompromised 6.2/10\n(if this host is compromised: how\ncheaply it reaches a high-value asset;\n10 = trivially)", style=filled, fillcolor="#ff7070"];
+    legend_seg [label="Segment / subnet", shape=box, style=filled, fillcolor="#87ceeb"];
+    legend_bridge [label="Multi-homed bridge", shape=box, style=filled, fillcolor="#87ceeb"];
+    legend_route [label="Routed segment\n(from --reachability)", shape=box, style=filled, fillcolor="#87ceeb"];
+    legend_internet -> legend_vuln_e [label="reach AV:N vulnerability\n(orange = shortest path)", color="green"];
+    legend_vuln_e -> legend_entry [label="exploit = control\n(cost on this edge)", color="darkred", penwidth=3];
+    legend_entry -> legend_seg [label="on same wire\n(orange arrow = pivot on a path)", dir=none, style=dashed, color="gray50"];
+    legend_seg -> legend_vuln_l [label="same segment", color="red"];
+    legend_vuln_l -> legend_hv [label="exploit", color="darkred", penwidth=3];
+    legend_seg -> legend_bridge [label="via multi-homed host", dir=both, color="purple", style=dotted];
+    legend_seg -> legend_route [label="route (ports allowed)", color="steelblue", style=dotted];
+    legend_route -> legend_vuln_r [label="across a route:\nAV:N on an allowed port", color="firebrick", style=dashed];
+    legend_vuln_r -> legend_hv [label="exploit", color="darkred", penwidth=3];
+  }
+}

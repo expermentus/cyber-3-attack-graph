@@ -1,0 +1,17 @@
+NETWORK ANALYSIS
+==============================================================================
+
+--- Compromised value analysis ---
+(one analysis per segment: every compromised host first pivots onto its segment, then the same path applies)
+  none (no host can reach a high-value asset in the model)
+
+--- Internet entry analysis ---
+(only analysis the most critical path from entry to high-value targets)
+
+  ==============================================================================
+  Shortest attack paths to high-value targets
+  ==============================================================================
+  (each [QID on host] is one vulnerability node; exploit cost on [vulnerability] -> host = (10 / CVSS temporal)^2 x f(EPSS); High-value target = ACS >= 4; 0.2336 host -> segment, 0.935 per route crossed (segment -> [vulnerability]); path value = ACS / all steps combined cost x 10) ---
+NOTE: no routing data; segments are isolated islands joined only by multi-homed hosts.
+  10.1.0.4: NO PATH IN MODEL (no detection gives control of the host (low impact)) (no pivot in the data -- NOT proof of unreachable)
+
